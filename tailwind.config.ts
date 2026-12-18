@@ -37,7 +37,7 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ["'Pretendard Variable'", "Pretendard", "'Noto Sans KR'", "'Apple SD Gothic Neo'", "system-ui", "sans-serif"],
+        sans: ["'Noto Sans KR'", "'Apple SD Gothic Neo'", "system-ui", "sans-serif"],
         serif: ["'Noto Serif KR'", "AppleMyungjo", "Georgia", "serif"],
       },
       boxShadow: {

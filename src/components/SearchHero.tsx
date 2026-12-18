@@ -68,7 +68,7 @@ export default function SearchHero({
 
         {/* Title & subtitle */}
         <div className="mx-auto max-w-2xl text-center">
-          <h1 className="font-sans text-3xl font-bold tracking-[-0.03em] text-skysoft-900 sm:text-4xl">
+          <h1 className="font-serif text-3xl font-semibold tracking-tight text-skysoft-900 sm:text-4xl">
             {title}
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-ink-700 sm:text-base">
