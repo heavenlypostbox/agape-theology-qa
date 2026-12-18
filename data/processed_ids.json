@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-19T03:33:53+09:00"
+    "lastUpdated": "2026-12-19T04:37:16+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4511,6 +4511,61 @@
       "publishedAt": "2026-12-16",
       "processedAt": "2026-12-19T03:33:53+09:00",
       "qaIds": []
+    },
+    "youtube:5CBtz2IwA70": {
+      "type": "youtube",
+      "title": "제20일 죄악의 루틴을 허물고 생명의 루틴을 세우시는 성령님",
+      "url": "https://www.youtube.com/watch?v=5CBtz2IwA70",
+      "publishedAt": "2026-12-18",
+      "processedAt": "2026-12-19T04:37:16+09:00",
+      "qaIds": [
+        "pneu-041",
+        "anth-065"
+      ]
+    },
+    "youtube:FghTNgJsQng": {
+      "type": "youtube",
+      "title": "모든 염려를 끝내는 단 하나의 정체성 선언! “나는 거듭난 영입니다” (마태복음 6장 19-34절) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=FghTNgJsQng",
+      "publishedAt": "2026-12-17",
+      "processedAt": "2026-12-19T04:37:16+09:00",
+      "qaIds": [
+        "anth-066",
+        "anth-067"
+      ]
+    },
+    "youtube:yag1t6sxoyk": {
+      "type": "youtube",
+      "title": "대림절 묵상 제18일 | 이 땅에 파송된 ‘주지구 천국대사’의 가장 존귀한 사명",
+      "url": "https://www.youtube.com/watch?v=yag1t6sxoyk",
+      "publishedAt": "2026-12-16",
+      "processedAt": "2026-12-19T04:37:16+09:00",
+      "qaIds": [
+        "anth-068",
+        "ecc-046"
+      ]
+    },
+    "youtube:eRzutq-UZJk": {
+      "type": "youtube",
+      "title": "십자가 사랑 안에서 자기 증명을 내려놓으세요! (마태복음 6:1–18) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=eRzutq-UZJk",
+      "publishedAt": "2026-12-16",
+      "processedAt": "2026-12-19T04:37:16+09:00",
+      "qaIds": [
+        "anth-069",
+        "theo-084"
+      ]
+    },
+    "youtube:cpEvklBQHIM": {
+      "type": "youtube",
+      "title": "대림절 묵상 제17일 | 사탄의 조건적 세계관을 이기는 아가페 사랑이 부어지다!",
+      "url": "https://www.youtube.com/watch?v=cpEvklBQHIM",
+      "publishedAt": "2026-12-15",
+      "processedAt": "2026-12-19T04:37:16+09:00",
+      "qaIds": [
+        "theo-085",
+        "pneu-042"
+      ]
     }
   }
 }
