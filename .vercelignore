@@ -1,6 +1,6 @@
-scripts/
-data/
-.github/
+/scripts/
+/data/
+/.github/
 .env.example
 start.sh
 deploy.sh
