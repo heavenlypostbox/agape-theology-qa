@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
-    title: "아가페 Q&A",
+    title: "아가페신학",
     statusBarStyle: "default",
   },
 };
