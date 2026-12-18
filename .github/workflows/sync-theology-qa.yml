@@ -1,0 +1,77 @@
+name: Sync Agape Theology Q&A
+
+on:
+  schedule:
+    # 매일 한국시간(KST) 오전 06:00 = UTC 21:00
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (파일 저장/커밋 없이 테스트)"
+        type: boolean
+        default: false
+      max_items:
+        description: "이번 실행에서 처리할 최대 신규 콘텐츠 수"
+        type: string
+        default: "5"
+      touch_sync_time:
+        description: "신규 항목이 없어도 마지막 동기화 시각 갱신"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "scripts/requirements.txt"
+
+      - name: Install pipeline dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run content sync & AI Q&A extraction
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          NAVER_BLOG_RSS_URL: ${{ vars.NAVER_BLOG_RSS_URL || secrets.NAVER_BLOG_RSS_URL }}
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID || secrets.YOUTUBE_CHANNEL_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          MIN_PUBLISH_YEAR: "2026"
+        run: |
+          ARGS="--max-items ${{ inputs.max_items || '5' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ "${{ inputs.touch_sync_time }}" = "true" ]; then
+            ARGS="$ARGS --touch-sync-time"
+          fi
+          python scripts/sync_content.py $ARGS
+
+      - name: Check for data changes
+        id: git_diff
+        run: |
+          if git diff --quiet src/data/agapeTheologyData.json data/processed_ids.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push updated archive
+        if: steps.git_diff.outputs.changed == 'true' && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/agapeTheologyData.json data/processed_ids.json
+          DATE_KST=$(TZ=Asia/Seoul date "+%Y-%m-%d %H:%M KST")
+          git commit -m "chore(data): sync Agape Theology Q&A ($DATE_KST)"
+          git push

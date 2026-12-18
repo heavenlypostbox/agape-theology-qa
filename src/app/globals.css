@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf7f1;
+    color: #1f2e3d;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(
+      180deg,
+      #eaf3fb 0%,
+      #f4f9fd 24%,
+      #faf7f1 56%,
+      #faf7f1 100%
+    );
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #c8e2f5;
+    color: #1b3a57;
+  }
+}
+
+/* Hide scrollbar for horizontal category pills on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,7 @@
+scripts/
+data/
+.github/
+.env.example
+start.sh
+deploy.sh
+README.md

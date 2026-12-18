@@ -1,0 +1,4488 @@
+{
+  "meta": {
+    "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
+    "lastUpdated": "2026-12-19T01:16:00+09:00"
+  },
+  "items": {
+    "youtube:GukhfIrY3rU": {
+      "type": "youtube",
+      "title": "성경의 난해구절이 전부 풀어지는 만능황금열쇠를 공개합니다!",
+      "url": "https://www.youtube.com/watch?v=GukhfIrY3rU",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "pro-01"
+      ]
+    },
+    "youtube:tGqoHyJJdUw": {
+      "type": "youtube",
+      "title": "하나님은 왜 구약에서 그렇게 무서웠을까? (공포가 사랑이 되기까지의 비밀)",
+      "url": "https://www.youtube.com/watch?v=tGqoHyJJdUw",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "pro-02"
+      ]
+    },
+    "youtube:WA4JkI9BXQs": {
+      "type": "youtube",
+      "title": "옛언약을 주신 진짜 이유 (ft.충격반전주의!!) [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=WA4JkI9BXQs",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "pro-03"
+      ]
+    },
+    "youtube:wo9ER3kexSo": {
+      "type": "youtube",
+      "title": "아무도 없던 우주, 하나님은 혼자 누구를 사랑했을까? | 조건 없는 아가페의 본질",
+      "url": "https://www.youtube.com/watch?v=wo9ER3kexSo",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "theo-01"
+      ]
+    },
+    "youtube:2Ax-0FtINWM": {
+      "type": "youtube",
+      "title": "삼위일체를 설명하는 가장 탁월한 비유 (영화촬영 드림팀이라고?)",
+      "url": "https://www.youtube.com/watch?v=2Ax-0FtINWM",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "theo-02"
+      ]
+    },
+    "youtube:S8u5nZVsXBo": {
+      "type": "youtube",
+      "title": "아가페 사랑으로 푸는 신정론 (지금까지 이런 신정론은 없었다!!)",
+      "url": "https://www.youtube.com/watch?v=S8u5nZVsXBo",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "theo-03"
+      ]
+    },
+    "youtube:04ghDjQ8Ye0": {
+      "type": "youtube",
+      "title": "배신할 걸 다 아시면서도 우리를 만드신 진짜 이유 (창세전 언약) [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=04ghDjQ8Ye0",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "chr-01"
+      ]
+    },
+    "youtube:KMr_Sbw0EFg": {
+      "type": "youtube",
+      "title": "대림절 묵상 제13일 | 수천 년 언약을 일점일획도 남김없이 이루신 신실하신 하나님",
+      "url": "https://www.youtube.com/watch?v=KMr_Sbw0EFg",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "chr-02"
+      ]
+    },
+    "youtube:-zyzSBiwj-c": {
+      "type": "youtube",
+      "title": "똑같은 예수님인데 왜 기록은 4개일까요? 그 속에 담긴 아가페의 비밀",
+      "url": "https://www.youtube.com/watch?v=-zyzSBiwj-c",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "chr-03"
+      ]
+    },
+    "youtube:c1Gs64A0zN8": {
+      "type": "youtube",
+      "title": "성령께서 주도하시는 '새 언약 말씀묵상' 가이드 (말씀묵상, 내가 하는 것이 아닙니다!)",
+      "url": "https://www.youtube.com/watch?v=c1Gs64A0zN8",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "pneu-01"
+      ]
+    },
+    "youtube:cfV2_3xkB68": {
+      "type": "youtube",
+      "title": "새언약 시스템으로 바꾸면 아가페 사랑이 흐릅니다!",
+      "url": "https://www.youtube.com/watch?v=cfV2_3xkB68",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "pneu-02"
+      ]
+    },
+    "youtube:VqslJzemkAk": {
+      "type": "youtube",
+      "title": "'용서받은 죄인'이 아닌 '완전케 된 의인'- 창세이래 한번도 존재하지 않았던 새로운 피조물",
+      "url": "https://www.youtube.com/watch?v=VqslJzemkAk",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "anth-01"
+      ]
+    },
+    "youtube:24tJaLH5FxI": {
+      "type": "youtube",
+      "title": "'자기비하'는 겸손이 아니라 교만일 수 있습니다. (feat. 영혼몸 진리로 푸는 크리스천의 자기사랑)",
+      "url": "https://www.youtube.com/watch?v=24tJaLH5FxI",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "anth-02"
+      ]
+    },
+    "youtube:yGlf7LRKlfo": {
+      "type": "youtube",
+      "title": "믿음이 인간의 파트? 설마..믿음조차 선물?",
+      "url": "https://www.youtube.com/watch?v=yGlf7LRKlfo",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "sot-01"
+      ]
+    },
+    "youtube:dw49Si0o2IM": {
+      "type": "youtube",
+      "title": "구원의 확신, 이 영상 하나로 종결합니다!",
+      "url": "https://www.youtube.com/watch?v=dw49Si0o2IM",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "sot-02"
+      ]
+    },
+    "youtube:TUNpUbXf44A": {
+      "type": "youtube",
+      "title": "지독한 죄책감의 굴레를 단번에 끊어내는 '존재'의 비밀 (더 이상 자책하지 마세요)",
+      "url": "https://www.youtube.com/watch?v=TUNpUbXf44A",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "sot-03"
+      ]
+    },
+    "youtube:T_HAzKSPk_I": {
+      "type": "youtube",
+      "title": "대림절 묵상 제12일 | 서로를 내 몸처럼 사랑하는 조건없는 아가페 사랑",
+      "url": "https://www.youtube.com/watch?v=T_HAzKSPk_I",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "ecc-01"
+      ]
+    },
+    "youtube:M2gUqkIaQbk": {
+      "type": "youtube",
+      "title": "새언약, 새하늘과새땅 - 정통교회가 되찾아와야 할 복음! [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=M2gUqkIaQbk",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "ecc-02"
+      ]
+    },
+    "youtube:9wDfQz9kNB8": {
+      "type": "youtube",
+      "title": "서신서, 아직도 어렵고 딱딱한 교리로만 읽으시나요?",
+      "url": "https://www.youtube.com/watch?v=9wDfQz9kNB8",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "ecc-02"
+      ]
+    },
+    "youtube:0y6PFEzQ5sc": {
+      "type": "youtube",
+      "title": "사랑의 하나님이라면서 왜 지옥을? 찜찜했던 이 질문, 오늘 끝장내 드립니다.",
+      "url": "https://www.youtube.com/watch?v=0y6PFEzQ5sc",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "esc-01"
+      ]
+    },
+    "youtube:RDBLFf-PS2o": {
+      "type": "youtube",
+      "title": "세상은 끝을 말하는데 왜 12월이 새해일까? 영원한 하나님 나라를 여는 대림절 4주 기다림의 비밀 | 2026 대림절 성경필사",
+      "url": "https://www.youtube.com/watch?v=RDBLFf-PS2o",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "esc-02"
+      ]
+    },
+    "youtube:oW0GNGdLsfQ": {
+      "type": "youtube",
+      "title": "🤫 사탄이 가장 두려워하는 유튜브 영상 1위 (클릭 주의) | 새언약의 무시무시한 1급 비밀 폭로",
+      "url": "https://www.youtube.com/watch?v=oW0GNGdLsfQ",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-18T16:50:00+09:00",
+      "qaIds": [
+        "esc-02"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224521067560": {
+      "type": "blog",
+      "title": "일상의 예배를 잔치로 바꾸다! (민29:1-11)",
+      "url": "https://blog.naver.com/gomtinghouse/224521067560",
+      "publishedAt": "2026-12-18",
+      "processedAt": "2026-12-19T00:50:00+09:00",
+      "qaIds": [
+        "esc-03"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224516506455": {
+      "type": "blog",
+      "title": "두번 째 인구조사를 통한 새 언약의 예표 (민26:35-65)",
+      "url": "https://blog.naver.com/gomtinghouse/224516506455",
+      "publishedAt": "2026-12-15",
+      "processedAt": "2026-12-19T00:50:00+09:00",
+      "qaIds": [
+        "chr-04"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224511920588": {
+      "type": "blog",
+      "title": "나의 '복술'을 내려놓을 때 열리는 진짜 기도 (민24장)",
+      "url": "https://blog.naver.com/gomtinghouse/224511920588",
+      "publishedAt": "2026-12-11",
+      "processedAt": "2026-12-19T00:50:00+09:00",
+      "qaIds": [
+        "pneu-03"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224510594471": {
+      "type": "blog",
+      "title": "조건적 정죄는 언약적 사랑을 이길 수 없다 (민23장)",
+      "url": "https://blog.naver.com/gomtinghouse/224510594471",
+      "publishedAt": "2026-12-10",
+      "processedAt": "2026-12-19T00:50:00+09:00",
+      "qaIds": [
+        "sot-04"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224499151250": {
+      "type": "blog",
+      "title": "십일조와 물질사용에 대한 유용한 개념 (민18:21-32)",
+      "url": "https://blog.naver.com/gomtinghouse/224499151250",
+      "publishedAt": "2026-12-01",
+      "processedAt": "2026-12-19T00:50:00+09:00",
+      "qaIds": [
+        "ecc-03"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224495382209": {
+      "type": "blog",
+      "title": "새 언약 안에서 심장이식수술이 필요한 이유 (민17장)",
+      "url": "https://blog.naver.com/gomtinghouse/224495382209",
+      "publishedAt": "2026-11-28",
+      "processedAt": "2026-12-19T00:50:00+09:00",
+      "qaIds": [
+        "anth-03"
+      ]
+    },
+    "youtube:2QNNyvl1vWM": {
+      "type": "youtube",
+      "title": "심판보다 먼저 도착한 사랑을 마주합니다 (마태복음 3장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=2QNNyvl1vWM",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-05"
+      ]
+    },
+    "youtube:sXRJ9LeVT5c": {
+      "type": "youtube",
+      "title": "대림절 묵상 제9일 | 영혼몸의 전인격적 회복을 위해 오신 왕",
+      "url": "https://www.youtube.com/watch?v=sXRJ9LeVT5c",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-05"
+      ]
+    },
+    "youtube:6RFY3Kx3RYQ": {
+      "type": "youtube",
+      "title": "대림절 묵상 제10일 | 죄사함이라는 근원적인 치유",
+      "url": "https://www.youtube.com/watch?v=6RFY3Kx3RYQ",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-06"
+      ]
+    },
+    "youtube:667tjrm5mZ8": {
+      "type": "youtube",
+      "title": "완전한 항복이 주께서 일하시기 가장 좋은 환경이기 때문입니다 (창세기47장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=667tjrm5mZ8",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-07"
+      ]
+    },
+    "youtube:OPEz1ne3370": {
+      "type": "youtube",
+      "title": "대림절 묵상 제3일 | 아브라함의 손은 멈추시고 독생자를 내어주신 조건 없는 아가페 사랑",
+      "url": "https://www.youtube.com/watch?v=OPEz1ne3370",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-06"
+      ]
+    },
+    "youtube:owlFa-nHQMw": {
+      "type": "youtube",
+      "title": "완벽한 복수의 자리에서 용서를 택하신 예수님의 사랑 (창세기42장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=owlFa-nHQMw",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-04"
+      ]
+    },
+    "youtube:PjjEb7_IAiQ": {
+      "type": "youtube",
+      "title": "언약을 이해하면 큰 그림이 보입니다!  | 창세기41장",
+      "url": "https://www.youtube.com/watch?v=PjjEb7_IAiQ",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-04"
+      ]
+    },
+    "youtube:XalRH0ktkmg": {
+      "type": "youtube",
+      "title": "솔직히 '창세기'만 n회차... 2026년엔 제발 '모세오경' 좀 끝내봅시다! 🙏",
+      "url": "https://www.youtube.com/watch?v=XalRH0ktkmg",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-05"
+      ]
+    },
+    "youtube:DPVZD9KCG-E": {
+      "type": "youtube",
+      "title": "내가 이런 존재였다고? 천사가 경악할만큼 존귀하게 만들어진 '나' (충격주의)",
+      "url": "https://www.youtube.com/watch?v=DPVZD9KCG-E",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-04"
+      ]
+    },
+    "youtube:XIgf7lwzXb4": {
+      "type": "youtube",
+      "title": "\"하나님이 선하다면 왜 고통이 있을까?\" C.S. 루이스가 답하다 📢",
+      "url": "https://www.youtube.com/watch?v=XIgf7lwzXb4",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-05"
+      ]
+    },
+    "youtube:74TNDvmNU3w": {
+      "type": "youtube",
+      "title": "비기독교인도 당장 성경 읽고 싶어지는 영상 [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=74TNDvmNU3w",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-06"
+      ]
+    },
+    "youtube:fQYHvkHxT60": {
+      "type": "youtube",
+      "title": "우리가 흙먼지로 만들어져야만 인식할 수 있는 조건없는 사랑이기에... | 창세기2장",
+      "url": "https://www.youtube.com/watch?v=fQYHvkHxT60",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-05"
+      ]
+    },
+    "youtube:papdx05jU2Y": {
+      "type": "youtube",
+      "title": "하나님은 왜 가인의 제사를 거절하셨을까? (창세기4장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=papdx05jU2Y",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-08"
+      ]
+    },
+    "youtube:S7hzx3JRgIE": {
+      "type": "youtube",
+      "title": "비둘기의 영성으로 살게하소서 (창세기8장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=S7hzx3JRgIE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-04"
+      ]
+    },
+    "youtube:qgF9lzGJMa8": {
+      "type": "youtube",
+      "title": "우리의 믿음을 만들어가시는 하나님의 열심 (창세기12장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=qgF9lzGJMa8",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-09"
+      ]
+    },
+    "youtube:FJsTqL_o1sA": {
+      "type": "youtube",
+      "title": "아브람을 빚어가시는 하나님의 사랑 (창세기14 장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=FJsTqL_o1sA",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-10"
+      ]
+    },
+    "youtube:wdc4C1j03NE": {
+      "type": "youtube",
+      "title": "나를 안아주는 '토닥편지'! 삶을 송두리째 바꿀 챌린지를 소개합니다.",
+      "url": "https://www.youtube.com/watch?v=wdc4C1j03NE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-06"
+      ]
+    },
+    "youtube:r3ovHQGDDyE": {
+      "type": "youtube",
+      "title": "열국의 부모를 빚어가시는 하나님의 열심 (창세기21장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=r3ovHQGDDyE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-11"
+      ]
+    },
+    "youtube:yHOP0CcF2lA": {
+      "type": "youtube",
+      "title": "원수의 성 문을 얻으리라 (창세기24:28-67) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=yHOP0CcF2lA",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-12"
+      ]
+    },
+    "youtube:A2Hv6JKvbkY": {
+      "type": "youtube",
+      "title": "하나님의 사랑이 우리의 믿음없음보다 크기 때문입니다 | 창세기28장",
+      "url": "https://www.youtube.com/watch?v=A2Hv6JKvbkY",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-05"
+      ]
+    },
+    "youtube:JeWdzo_KYKs": {
+      "type": "youtube",
+      "title": "'언약'은 하나님이 우리 삶에 자유롭게 개입하시는 가장 강력한 통로입니다  | 창세기31장",
+      "url": "https://www.youtube.com/watch?v=JeWdzo_KYKs",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-07"
+      ]
+    },
+    "youtube:Wa_0otFJIwg": {
+      "type": "youtube",
+      "title": "아무리해도 풀리지 않는 트라우마를 주님께 가져오세요 | 창세기37장",
+      "url": "https://www.youtube.com/watch?v=Wa_0otFJIwg",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-08"
+      ]
+    },
+    "youtube:vXYQHoPNnzk": {
+      "type": "youtube",
+      "title": "대림절 묵상 제11일 | 우리가 들어가야 할 무덤에 대신 들어가신 사랑",
+      "url": "https://www.youtube.com/watch?v=vXYQHoPNnzk",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-07"
+      ]
+    },
+    "youtube:AJscpq7qjfA": {
+      "type": "youtube",
+      "title": "당신은 지금 '조건의 감옥'에 갇혀 있기 때문입니다 (창세기50장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=AJscpq7qjfA",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-13"
+      ]
+    },
+    "youtube:Bbtfa6ohlFg": {
+      "type": "youtube",
+      "title": "낮은 곳으로 흐르는 파격적인 은혜 (창세기48장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=Bbtfa6ohlFg",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-09"
+      ]
+    },
+    "youtube:vOVVotzzS_Y": {
+      "type": "youtube",
+      "title": "대림절 묵상 제6일 | 우리를 품으시기 위해 비천한 몸을 입고 오셨습니다",
+      "url": "https://www.youtube.com/watch?v=vOVVotzzS_Y",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-08"
+      ]
+    },
+    "youtube:fzGcUVE8M_0": {
+      "type": "youtube",
+      "title": "성부와 성자의 치열한 사랑이 나를 살렸습니다. (창세기 44장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=fzGcUVE8M_0",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-09"
+      ]
+    },
+    "youtube:taBHC9j0uio": {
+      "type": "youtube",
+      "title": "대림절 묵상 제1일 | 우리의 모든 죄를 집어삼키는 '창세 전 언약'의 놀라운 비밀",
+      "url": "https://www.youtube.com/watch?v=taBHC9j0uio",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-10"
+      ]
+    },
+    "youtube:yUNa_zKS6AQ": {
+      "type": "youtube",
+      "title": "세상적 탁월함과 유능함이 아닌, 그리스도의 압도적 임재입니다. | 창세기39장",
+      "url": "https://www.youtube.com/watch?v=yUNa_zKS6AQ",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-07"
+      ]
+    },
+    "youtube:toHWKihRe68": {
+      "type": "youtube",
+      "title": "하나님 앞에서는 다 울어도 됩니다.\" 당신의 모든 감정을 받아내시는 아가페 사랑 (시가서 통독 가이드)",
+      "url": "https://www.youtube.com/watch?v=toHWKihRe68",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-06"
+      ]
+    },
+    "youtube:JUISGAk3YG8": {
+      "type": "youtube",
+      "title": "왜 언약이었나? 사탄의 외통수를 박살 낸 단 하나의 전략",
+      "url": "https://www.youtube.com/watch?v=JUISGAk3YG8",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-14"
+      ]
+    },
+    "youtube:2Cyj8Qzbp7w": {
+      "type": "youtube",
+      "title": "아직도 '거지의 정체성'으로 구걸하나요? 하늘에서 땅으로 내리꽂는 새로운 피조물의 융단폭격기도를 소개합니다. (충격주의!)",
+      "url": "https://www.youtube.com/watch?v=2Cyj8Qzbp7w",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-06"
+      ]
+    },
+    "youtube:UP_1UHDfmA8": {
+      "type": "youtube",
+      "title": "이걸 알면 영적전투가 완전히 다르게 보여요. [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=UP_1UHDfmA8",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-15"
+      ]
+    },
+    "youtube:FaGb7fU6UFM": {
+      "type": "youtube",
+      "title": "타락의 현장에서 빛나는 하나님의 사랑 (창세기3장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=FaGb7fU6UFM",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-11"
+      ]
+    },
+    "youtube:lfxlUZzjEaQ": {
+      "type": "youtube",
+      "title": "죽음의 공식을 깨뜨린 아가페 (창세기5장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=lfxlUZzjEaQ",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-08"
+      ]
+    },
+    "youtube:To3oNOMrKA0": {
+      "type": "youtube",
+      "title": "홍수 이후 전개되는 두 개의 물줄기 (창세기10장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=To3oNOMrKA0",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "ecc-04"
+      ]
+    },
+    "youtube:S3xfQ35roRM": {
+      "type": "youtube",
+      "title": "자아를 내려놓을 때 비로소 시작되는 진짜 말씀과 기도의 삶! [새언약 칼럼]",
+      "url": "https://www.youtube.com/watch?v=S3xfQ35roRM",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-07"
+      ]
+    },
+    "youtube:g8EfswQ0LNQ": {
+      "type": "youtube",
+      "title": "하나님의 믿음 (창세기17 장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=g8EfswQ0LNQ",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-16"
+      ]
+    },
+    "youtube:ZDUMXgWhKBY": {
+      "type": "youtube",
+      "title": "자격과 윤리를 초월한 언약적 사랑 (창세기20장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=ZDUMXgWhKBY",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-17"
+      ]
+    },
+    "youtube:V6tbILDdlDU": {
+      "type": "youtube",
+      "title": "내 안의 막벨라 굴 (창세기23장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=V6tbILDdlDU",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-09"
+      ]
+    },
+    "youtube:ld-qNNSRYyk": {
+      "type": "youtube",
+      "title": "지금 부어주시는 현재진행형의 은혜만이 오늘을 보장합니다. | 창세기26장",
+      "url": "https://www.youtube.com/watch?v=ld-qNNSRYyk",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-18"
+      ]
+    },
+    "youtube:pS0bfX7gLTs": {
+      "type": "youtube",
+      "title": "불안과 두려움에서 완전히 벗어나는 첫 단추 - 완전한 굴복 | 창세기32장",
+      "url": "https://www.youtube.com/watch?v=pS0bfX7gLTs",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-10"
+      ]
+    },
+    "youtube:DBCZ8HMT3yI": {
+      "type": "youtube",
+      "title": "은혜받고도 왜 또 잔머리 굴리며 불안해하나요? 신실하신 언약안에서 평안하세요. | 창세기33장",
+      "url": "https://www.youtube.com/watch?v=DBCZ8HMT3yI",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-19"
+      ]
+    },
+    "youtube:0KHPmzBG8ks": {
+      "type": "youtube",
+      "title": "\"너는 한 번도 야곱이었던 적이 없다, 나의 이스라엘아.\" 연약한 나를 부르시는 하나님의 약속 | 창세기35장",
+      "url": "https://www.youtube.com/watch?v=0KHPmzBG8ks",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-11"
+      ]
+    },
+    "youtube:Hgttix4eokg": {
+      "type": "youtube",
+      "title": "소년가장으로 목수일로 가족을 부양하신 예수님 (마태복음2장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=Hgttix4eokg",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-10"
+      ]
+    },
+    "youtube:C0OInRk_-ds": {
+      "type": "youtube",
+      "title": "대림절 묵상 제8일 | 사망권세 한복판에서 부활생명으로 피어난 사랑",
+      "url": "https://www.youtube.com/watch?v=C0OInRk_-ds",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-11"
+      ]
+    },
+    "youtube:3D6oSxae6LU": {
+      "type": "youtube",
+      "title": "대림절 묵상 제7일 | 옛 본성 수선 대신, 새 마음과 새 영으로 교체만이 답입니다",
+      "url": "https://www.youtube.com/watch?v=3D6oSxae6LU",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-08"
+      ]
+    },
+    "youtube:G5RSmml0_-E": {
+      "type": "youtube",
+      "title": "아가페 사랑이 아니면 절대 해결 안됩니다 (창세기45장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=G5RSmml0_-E",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-20"
+      ]
+    },
+    "youtube:GUo76UkcZ7g": {
+      "type": "youtube",
+      "title": "대림절 묵상 제2일 | 뒷수습이 아닌 처음부터 철저히 계획된 언약적 사랑",
+      "url": "https://www.youtube.com/watch?v=GUo76UkcZ7g",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-12"
+      ]
+    },
+    "youtube:KekodoeiCFw": {
+      "type": "youtube",
+      "title": "오직 불쌍하고 가련해서 택하신 것입니다 (창세기 43장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=KekodoeiCFw",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-21"
+      ]
+    },
+    "youtube:zF88fds3Szk": {
+      "type": "youtube",
+      "title": "하나님은 완벽한 의인이 아니라 ‘정직한 죄인’을 쓰십니다! | 창세기38장",
+      "url": "https://www.youtube.com/watch?v=zF88fds3Szk",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-22"
+      ]
+    },
+    "youtube:0qqxyl7kaJk": {
+      "type": "youtube",
+      "title": "읽다가 울컥하는 구약 통독의 끝판왕: 피 묻은 러브레터",
+      "url": "https://www.youtube.com/watch?v=0qqxyl7kaJk",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-07"
+      ]
+    },
+    "youtube:FTKpXqQcnSE": {
+      "type": "youtube",
+      "title": "성경을 관통하는 7대 언약 | 하나님은 당신을 창조하기 전, 이미 죽기로 결단하셨습니다.",
+      "url": "https://www.youtube.com/watch?v=FTKpXqQcnSE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-08"
+      ]
+    },
+    "youtube:ncIW51gBJcY": {
+      "type": "youtube",
+      "title": "영적 전투의 본질을 제대로 이해하면 백전백승!!",
+      "url": "https://www.youtube.com/watch?v=ncIW51gBJcY",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-23",
+        "pneu-09"
+      ]
+    },
+    "youtube:sAlexjbmVF8": {
+      "type": "youtube",
+      "title": "언약을 알아야 하나님의 사랑이 열려요! [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=sAlexjbmVF8",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-12"
+      ]
+    },
+    "youtube:9DLCyGwdvus": {
+      "type": "youtube",
+      "title": "하나님의 초자연적인 기쁨으로 매일 하루를 시작하세요! | 창세기1장",
+      "url": "https://www.youtube.com/watch?v=9DLCyGwdvus",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-13"
+      ]
+    },
+    "youtube:T8EP4epr7zI": {
+      "type": "youtube",
+      "title": "홍수 속에 감추어진 하나님의 눈물 (창세기6장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=T8EP4epr7zI",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-14"
+      ]
+    },
+    "youtube:_ioxHyTlIqg": {
+      "type": "youtube",
+      "title": "내버려두면 자멸하는 우리를 끝까지 붙드시는 신비 (창세기9장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=_ioxHyTlIqg",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-15"
+      ]
+    },
+    "youtube:5IzW-Pne_ps": {
+      "type": "youtube",
+      "title": "롯이 아브람을 떠난 후에 (창세기13장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=5IzW-Pne_ps",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-12"
+      ]
+    },
+    "youtube:q2N_VbfMAZc": {
+      "type": "youtube",
+      "title": "종교와 이념을 초월한 하나님의 사랑 (창세기16장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=q2N_VbfMAZc",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-16"
+      ]
+    },
+    "youtube:nCdqnGAxpZc": {
+      "type": "youtube",
+      "title": "창세전 언약부터 새 언약까지 [언약시리즈 완결판] 무한반복 들으세요.",
+      "url": "https://www.youtube.com/watch?v=nCdqnGAxpZc",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-09"
+      ]
+    },
+    "youtube:nDwy8jq-uVE": {
+      "type": "youtube",
+      "title": "대적의 성문을 취하는 아가페의 반격 (창세기22장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=nDwy8jq-uVE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-13"
+      ]
+    },
+    "youtube:jC8jk4jC1l4": {
+      "type": "youtube",
+      "title": "나를 바라보시는 하나님의 시선 (창세기25장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=jC8jk4jC1l4",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-13"
+      ]
+    },
+    "youtube:lg8QJxwVlHE": {
+      "type": "youtube",
+      "title": "결핍이 찬송으로 바뀌는 놀라운 은혜를 경험하세요! | 창세기29장",
+      "url": "https://www.youtube.com/watch?v=lg8QJxwVlHE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-24"
+      ]
+    },
+    "youtube:oJy8pPUFRDw": {
+      "type": "youtube",
+      "title": "오직 하나님의 언약만이 첫사랑을 다시 회복시켜주십니다. | 창세기 34장",
+      "url": "https://www.youtube.com/watch?v=oJy8pPUFRDw",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-25"
+      ]
+    },
+    "youtube:dFSkQHDOKMM": {
+      "type": "youtube",
+      "title": "죄인들의 더러운 이름을 영원히 덮어버린 예수 그 이름 (마태복음 1장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=dFSkQHDOKMM",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-14"
+      ]
+    },
+    "youtube:8sxPdcJjAYo": {
+      "type": "youtube",
+      "title": "영적인 사망신고를 안 했기 때문입니다! (창세기49장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=8sxPdcJjAYo",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-14"
+      ]
+    },
+    "youtube:5-rHnLP9HB4": {
+      "type": "youtube",
+      "title": "대림절 묵상 제5일 꿈에도 생각지 못한 하나님의 통치방식",
+      "url": "https://www.youtube.com/watch?v=5-rHnLP9HB4",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-15"
+      ]
+    },
+    "youtube:TlmNDG0FTkc": {
+      "type": "youtube",
+      "title": "조급한 내 계산보다 하나님의 결재가 우선입니다 (창세기 46장) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=TlmNDG0FTkc",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-17"
+      ]
+    },
+    "youtube:McoLYhFUgu4": {
+      "type": "youtube",
+      "title": "대림절 묵상 제4일 | 우리의 감사까지 집어삼킨 아가페 사랑",
+      "url": "https://www.youtube.com/watch?v=McoLYhFUgu4",
+      "publishedAt": "2026-12",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "chr-16"
+      ]
+    },
+    "youtube:kThcpTKj_ww": {
+      "type": "youtube",
+      "title": "내 안에  가장 중요한 수술이 집도되는 시간이라는 믿음입니다. | 창세기40장",
+      "url": "https://www.youtube.com/watch?v=kThcpTKj_ww",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-18"
+      ]
+    },
+    "youtube:pkTvTOLYh3c": {
+      "type": "youtube",
+      "title": "\"하나님도 이제 저한테 질리셨겠죠?\"라고 묻는 당신에게...(역사서통독가이드)",
+      "url": "https://www.youtube.com/watch?v=pkTvTOLYh3c",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-10"
+      ]
+    },
+    "youtube:eDIwFneYOSs": {
+      "type": "youtube",
+      "title": "왜 천사가 타락하여 마귀가 되었는가? | 영적전투의 본질",
+      "url": "https://www.youtube.com/watch?v=eDIwFneYOSs",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-26"
+      ]
+    },
+    "youtube:GcnXSjd-AjM": {
+      "type": "youtube",
+      "title": "아내를 잃고 지른 비명, C.S. 루이스가 헤아려 본 슬픔",
+      "url": "https://www.youtube.com/watch?v=GcnXSjd-AjM",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-19"
+      ]
+    },
+    "youtube:JJehvAT9aZU": {
+      "type": "youtube",
+      "title": "30년 신앙의 방황 끝에 도달한 단 하나의 문장 [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=JJehvAT9aZU",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pro-11"
+      ]
+    },
+    "youtube:76VtymEXIyU": {
+      "type": "youtube",
+      "title": "넷플릭스보다 흥미진진한 새언약! 이 영상으로 종결! [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=76VtymEXIyU",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-27"
+      ]
+    },
+    "youtube:cCJRsRLwCYs": {
+      "type": "youtube",
+      "title": "7,500일 큐티 끝에 남은 단 하나의 인생 묵상법 [새언약칼럼]",
+      "url": "https://www.youtube.com/watch?v=cCJRsRLwCYs",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-10"
+      ]
+    },
+    "youtube:fUTrDvKgAjM": {
+      "type": "youtube",
+      "title": "회개의 대홍수 (창세기7장) | 하늘우체통 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=fUTrDvKgAjM",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-28"
+      ]
+    },
+    "youtube:bud9OdMF04o": {
+      "type": "youtube",
+      "title": "바벨탑에 담긴 사탄의 세계관 (창세기11장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=bud9OdMF04o",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-29"
+      ]
+    },
+    "youtube:mhZPb5aegxs": {
+      "type": "youtube",
+      "title": "횃불언약 (창세기15장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=mhZPb5aegxs",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-30"
+      ]
+    },
+    "youtube:cRIYvqe4TgY": {
+      "type": "youtube",
+      "title": "중보기도에 헌신할 수 밖에 없는 이유 (창세기18장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=cRIYvqe4TgY",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "pneu-11"
+      ]
+    },
+    "youtube:GqHvwfMxelc": {
+      "type": "youtube",
+      "title": "롯을 향한 하나님의 집요한 사랑 (창세기19장) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=GqHvwfMxelc",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-31"
+      ]
+    },
+    "youtube:hV9EYGvmBoQ": {
+      "type": "youtube",
+      "title": "사랑의 통로로 부름받은 신부의 영성 (창세기24:1-27) | 하나님의 러브레터, 새언약 큐티",
+      "url": "https://www.youtube.com/watch?v=hV9EYGvmBoQ",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "ecc-05"
+      ]
+    },
+    "youtube:4jGuSFMd2l0": {
+      "type": "youtube",
+      "title": "실수와 허물마저 기가막힌 역전 드라마로 바꾸시는 하나님의 은혜 | 창세기 27장",
+      "url": "https://www.youtube.com/watch?v=4jGuSFMd2l0",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "theo-20"
+      ]
+    },
+    "youtube:ZGaGQ32MgoE": {
+      "type": "youtube",
+      "title": "우리의 연약함을 다 아시고 처음부터 감안해 부르신 은혜이기 때문입니다 | 창세기 30장",
+      "url": "https://www.youtube.com/watch?v=ZGaGQ32MgoE",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "sot-32"
+      ]
+    },
+    "youtube:IPv69b5oVU8": {
+      "type": "youtube",
+      "title": "꿈에도 예상치 못한 사랑, 한 영혼도 잊지 않으신 세밀한 돌보심 | 창세기36장",
+      "url": "https://www.youtube.com/watch?v=IPv69b5oVU8",
+      "publishedAt": "2026",
+      "processedAt": "2026-12-19T01:05:00+09:00",
+      "qaIds": [
+        "anth-15"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224519697419": {
+      "type": "blog",
+      "title": "영적인 습관과 루틴의 중요성 (민28장)",
+      "url": "https://blog.naver.com/gomtinghouse/224519697419",
+      "publishedAt": "2026-12-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-033"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224497608487": {
+      "type": "blog",
+      "title": "레위인을 통해 계시된 언약적 사랑 (민18:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224497608487",
+      "publishedAt": "2026-11-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-006"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224479966895": {
+      "type": "blog",
+      "title": "사랑의 은나팔 (민10장)",
+      "url": "https://blog.naver.com/gomtinghouse/224479966895",
+      "publishedAt": "2026-11-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-021"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224465441989": {
+      "type": "blog",
+      "title": "아론과 레위 자손을 통해 계시된 영적 조감도 (민3:27-51)",
+      "url": "https://blog.naver.com/gomtinghouse/224465441989",
+      "publishedAt": "2026-11-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-007"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224451893769": {
+      "type": "blog",
+      "title": "겟세마네에서 집행된 위대한 교환 (막14:27-42)",
+      "url": "https://blog.naver.com/gomtinghouse/224451893769",
+      "publishedAt": "2026-10-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-017"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224440885032": {
+      "type": "blog",
+      "title": "성부 하나님께서 두번 확증하신 아들의 정체성 (막9:1-29)",
+      "url": "https://blog.naver.com/gomtinghouse/224440885032",
+      "publishedAt": "2026-10-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-018"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224427783454": {
+      "type": "blog",
+      "title": "씨 뿌리는 비유에서 '좋은 땅'이란? (막4:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224427783454",
+      "publishedAt": "2026-10-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-012"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224416650573": {
+      "type": "blog",
+      "title": "거짓 교사들에게는 없었던 두 가지 (고후11:16-33)",
+      "url": "https://blog.naver.com/gomtinghouse/224416650573",
+      "publishedAt": "2026-09-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-008"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224404287105": {
+      "type": "blog",
+      "title": "몸에 대한 성경적 이해 (고후5:1-10)",
+      "url": "https://blog.naver.com/gomtinghouse/224404287105",
+      "publishedAt": "2026-09-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-016"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224391310318": {
+      "type": "blog",
+      "title": "사랑으로 재정의하는 성령의 은사 (고전14:26-40)",
+      "url": "https://blog.naver.com/gomtinghouse/224391310318",
+      "publishedAt": "2026-08-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-013"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224379182469": {
+      "type": "blog",
+      "title": "바른 지식이 사랑을 잃어버릴 때 생기는 일 (고전8장)",
+      "url": "https://blog.naver.com/gomtinghouse/224379182469",
+      "publishedAt": "2026-08-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-009"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224367350512": {
+      "type": "blog",
+      "title": "조건없는 사랑으로 빚어진 두 동역자(고전1:1-17)",
+      "url": "https://blog.naver.com/gomtinghouse/224367350512",
+      "publishedAt": "2026-08-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-010"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224355002137": {
+      "type": "blog",
+      "title": "구약의 율법이 '규범'이 아니라 '언약'인 이유 (레22장)",
+      "url": "https://blog.naver.com/gomtinghouse/224355002137",
+      "publishedAt": "2026-07-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-012"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224343068194": {
+      "type": "blog",
+      "title": "'몸의 정결'에서 '혼의 거룩'으로! (레13장)",
+      "url": "https://blog.naver.com/gomtinghouse/224343068194",
+      "publishedAt": "2026-07-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-017"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224330111995": {
+      "type": "blog",
+      "title": "자신을 소제로 드리신 예수님의 성육신 (레2장) / 십자가의 피와 성령의 기름으로 완성된 화목제(레3장)",
+      "url": "https://blog.naver.com/gomtinghouse/224330111995",
+      "publishedAt": "2026-06-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-019"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224318313838": {
+      "type": "blog",
+      "title": "반역의 현장에 세워진 십자가 (출32:15-35)",
+      "url": "https://blog.naver.com/gomtinghouse/224318313838",
+      "publishedAt": "2026-06-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-034"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224306455439": {
+      "type": "blog",
+      "title": "성소에 담긴 하나님의 설레임(출25장)",
+      "url": "https://blog.naver.com/gomtinghouse/224306455439",
+      "publishedAt": "2026-06-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-022"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224295675073": {
+      "type": "blog",
+      "title": "만나에 담긴 새 언약의 그림자 (출16장)",
+      "url": "https://blog.naver.com/gomtinghouse/224295675073",
+      "publishedAt": "2026-05-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-035"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224283637939": {
+      "type": "blog",
+      "title": "열 재앙 속에 담긴 하나님의 사랑과 구원으로의 초대 (출8:1-15)",
+      "url": "https://blog.naver.com/gomtinghouse/224283637939",
+      "publishedAt": "2026-05-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-023"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224271216465": {
+      "type": "blog",
+      "title": "거대한 시대의 변화에 대처하는 법 (출1장)",
+      "url": "https://blog.naver.com/gomtinghouse/224271216465",
+      "publishedAt": "2026-05-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-024"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224258203169": {
+      "type": "blog",
+      "title": "AI시대, 마지막 때를 살아가는 법(마24:1-38)",
+      "url": "https://blog.naver.com/gomtinghouse/224258203169",
+      "publishedAt": "2026-04-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-004"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224244689989": {
+      "type": "blog",
+      "title": "참된 용서의 뿌리는 '긍휼' (마18:15-35)",
+      "url": "https://blog.naver.com/gomtinghouse/224244689989",
+      "publishedAt": "2026-04-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-036"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224230983960": {
+      "type": "blog",
+      "title": "가라지의 정체와 본질 (마13:24-58)",
+      "url": "https://blog.naver.com/gomtinghouse/224230983960",
+      "publishedAt": "2026-03-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-005"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224217746595": {
+      "type": "blog",
+      "title": "인생의 풍랑을 잠재우는 유일한 방법 (마8:18-34)",
+      "url": "https://blog.naver.com/gomtinghouse/224217746595",
+      "publishedAt": "2026-03-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-014"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224203418535": {
+      "type": "blog",
+      "title": "세례 요한이 바라본 예수님 (마3장)",
+      "url": "https://blog.naver.com/gomtinghouse/224203418535",
+      "publishedAt": "2026-03-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-020"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224518085409": {
+      "type": "blog",
+      "title": "슬로브핫의 딸들을 향한 하나님의 사랑 (민27장)",
+      "url": "https://blog.naver.com/gomtinghouse/224518085409",
+      "publishedAt": "2026-12-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-025"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224493954218": {
+      "type": "blog",
+      "title": "회개는 없었고 사랑만이 있었다 (민16:36-50)",
+      "url": "https://blog.naver.com/gomtinghouse/224493954218",
+      "publishedAt": "2026-11-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-037"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224478526442": {
+      "type": "blog",
+      "title": "구름 불기둥으로 함께 하신 하나님의 임재 (민9장)",
+      "url": "https://blog.naver.com/gomtinghouse/224478526442",
+      "publishedAt": "2026-11-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-015"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224464172971": {
+      "type": "blog",
+      "title": "레위 자손의 인구조사에 대한 고찰 (민3:1-26)",
+      "url": "https://blog.naver.com/gomtinghouse/224464172971",
+      "publishedAt": "2026-11-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-038"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224450859193": {
+      "type": "blog",
+      "title": "하나님의 음성을 듣는 법 (막14:1-26)",
+      "url": "https://blog.naver.com/gomtinghouse/224450859193",
+      "publishedAt": "2026-10-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-016"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224438560166": {
+      "type": "blog",
+      "title": "예수님의 두 가지 질문 (막8:22-38)",
+      "url": "https://blog.naver.com/gomtinghouse/224438560166",
+      "publishedAt": "2026-10-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-026"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224426560995": {
+      "type": "blog",
+      "title": "바리새인들에 대한 고찰 (막3:1-12)",
+      "url": "https://blog.naver.com/gomtinghouse/224426560995",
+      "publishedAt": "2026-09-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-039"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224415570407": {
+      "type": "blog",
+      "title": "죄인 앞에 무릎을 꿇으신 사랑 (고후11:1-15)",
+      "url": "https://blog.naver.com/gomtinghouse/224415570407",
+      "publishedAt": "2026-09-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-027"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224403301969": {
+      "type": "blog",
+      "title": "모든 환난을 통째로 집어삼키는 새 언약 (고후4장)",
+      "url": "https://blog.naver.com/gomtinghouse/224403301969",
+      "publishedAt": "2026-09-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-040"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224390377280": {
+      "type": "blog",
+      "title": "사랑을 누리고 나누기 위한 은사 (고전14:1-25)",
+      "url": "https://blog.naver.com/gomtinghouse/224390377280",
+      "publishedAt": "2026-08-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-017"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224378100400": {
+      "type": "blog",
+      "title": "사랑의 시선으로 바라본 종말의 의미 (고전7:25-40)",
+      "url": "https://blog.naver.com/gomtinghouse/224378100400",
+      "publishedAt": "2026-08-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-006"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224366231020": {
+      "type": "blog",
+      "title": "우리는 역사상 가장 축복받은 세대 (학2장)",
+      "url": "https://blog.naver.com/gomtinghouse/224366231020",
+      "publishedAt": "2026-08-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-011"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224353918255": {
+      "type": "blog",
+      "title": "제사장 규례에 예표된 그리스도 (레21장)",
+      "url": "https://blog.naver.com/gomtinghouse/224353918255",
+      "publishedAt": "2026-07-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-021"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224342108211": {
+      "type": "blog",
+      "title": "정결 규례에 담긴 하나님의 배려 (레12장)",
+      "url": "https://blog.naver.com/gomtinghouse/224342108211",
+      "publishedAt": "2026-07-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-041"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224328573764": {
+      "type": "blog",
+      "title": "하나님과의 친밀한 동행 매뉴얼 - 레위기 (레1장)",
+      "url": "https://blog.naver.com/gomtinghouse/224328573764",
+      "publishedAt": "2026-06-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-013"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224317150680": {
+      "type": "blog",
+      "title": "멸망의 자식에서 하나님의 백성으로 (출32:1-14)",
+      "url": "https://blog.naver.com/gomtinghouse/224317150680",
+      "publishedAt": "2026-06-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-018"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224305306694": {
+      "type": "blog",
+      "title": "'언약'을 '명령'으로 받아들인 백성들 (출24장)",
+      "url": "https://blog.naver.com/gomtinghouse/224305306694",
+      "publishedAt": "2026-06-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-042"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224294069625": {
+      "type": "blog",
+      "title": "죄의 악순환을 끝장내는 가장 확실한 처방전 (출15장)",
+      "url": "https://blog.naver.com/gomtinghouse/224294069625",
+      "publishedAt": "2026-05-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-019"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224282505136": {
+      "type": "blog",
+      "title": "노예를 '나의 군대'로 부르시는 하나님 (출7장)",
+      "url": "https://blog.naver.com/gomtinghouse/224282505136",
+      "publishedAt": "2026-05-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-020"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224269962114": {
+      "type": "blog",
+      "title": "이렇게 인격적인 신이 세상에 또 어디 있을까?(마28장)",
+      "url": "https://blog.naver.com/gomtinghouse/224269962114",
+      "publishedAt": "2026-04-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-022"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224256425512": {
+      "type": "blog",
+      "title": "유대 종교지도자들을 향한 주님의 사랑 (마23장)",
+      "url": "https://blog.naver.com/gomtinghouse/224256425512",
+      "publishedAt": "2026-04-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-023"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224243408921": {
+      "type": "blog",
+      "title": "숨만 쉬어도 소중한 존재인 나 (마18:1-14)",
+      "url": "https://blog.naver.com/gomtinghouse/224243408921",
+      "publishedAt": "2026-04-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-021"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224229806761": {
+      "type": "blog",
+      "title": "종자씨를 무제한으로 뿌리는 농부 (마13:1-23)",
+      "url": "https://blog.naver.com/gomtinghouse/224229806761",
+      "publishedAt": "2026-03-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-028"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224215885149": {
+      "type": "blog",
+      "title": "하나님의 사랑에 정복당한 사람 (마8:1-17)",
+      "url": "https://blog.naver.com/gomtinghouse/224215885149",
+      "publishedAt": "2026-03-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-043"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224202097924": {
+      "type": "blog",
+      "title": "요셉과 마리아의 아들 (마2장)",
+      "url": "https://blog.naver.com/gomtinghouse/224202097924",
+      "publishedAt": "2026-03-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-024"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224513128481": {
+      "type": "blog",
+      "title": "옛 언약의 창 끝과 새 언약의 창 끝 (민25장)",
+      "url": "https://blog.naver.com/gomtinghouse/224513128481",
+      "publishedAt": "2026-12-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-025"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224492389543": {
+      "type": "blog",
+      "title": "조건적 세계관의 쿠데타 (민16:1-35)",
+      "url": "https://blog.naver.com/gomtinghouse/224492389543",
+      "publishedAt": "2026-11-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-044"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224476424697": {
+      "type": "blog",
+      "title": "레위인들에게 부어진 하나님의 은혜 (민8장)",
+      "url": "https://blog.naver.com/gomtinghouse/224476424697",
+      "publishedAt": "2026-11-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-045"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224462978016": {
+      "type": "blog",
+      "title": "이스라엘 진영 배치에 담긴 하나님의 꿈 (민2장)",
+      "url": "https://blog.naver.com/gomtinghouse/224462978016",
+      "publishedAt": "2026-11-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-012"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224449694256": {
+      "type": "blog",
+      "title": "깨어 있는 삶이란? (막13:14-37)",
+      "url": "https://blog.naver.com/gomtinghouse/224449694256",
+      "publishedAt": "2026-10-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-007"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224437971496": {
+      "type": "blog",
+      "title": "오병이어와 칠병이어 속에 담긴 복음 (막8:1-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224437971496",
+      "publishedAt": "2026-10-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-013"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224426951410": {
+      "type": "blog",
+      "title": "바리새인들 배후에 벌어지는 영적 전투 (막3:13-35)",
+      "url": "https://blog.naver.com/gomtinghouse/224426951410",
+      "publishedAt": "2026-09-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-014"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224414420089": {
+      "type": "blog",
+      "title": "우리의 싸우는 진짜 무기 (고후10장)",
+      "url": "https://blog.naver.com/gomtinghouse/224414420089",
+      "publishedAt": "2026-09-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-014"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224401489492": {
+      "type": "blog",
+      "title": "하나님의 사랑의 클라이막스 - 새 언약 (고후3장)",
+      "url": "https://blog.naver.com/gomtinghouse/224401489492",
+      "publishedAt": "2026-09-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-046"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224389205587": {
+      "type": "blog",
+      "title": "신의 성품(사랑)에 참여하는 삶 (고전13장)",
+      "url": "https://blog.naver.com/gomtinghouse/224389205587",
+      "publishedAt": "2026-08-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-015"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224376932188": {
+      "type": "blog",
+      "title": "현실적인 문제를 사랑으로 다루는 법 (고전7:1-24)",
+      "url": "https://blog.naver.com/gomtinghouse/224376932188",
+      "publishedAt": "2026-08-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-022"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224364565276": {
+      "type": "blog",
+      "title": "마음의 성전을 돌아보고 살피는 신앙 (학1장)",
+      "url": "https://blog.naver.com/gomtinghouse/224364565276",
+      "publishedAt": "2026-08-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-018"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224352721219": {
+      "type": "blog",
+      "title": "몰렉 인신제사와 접신 행위에 담긴 사탄의 속성 (레20장)",
+      "url": "https://blog.naver.com/gomtinghouse/224352721219",
+      "publishedAt": "2026-07-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-029"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224341171449": {
+      "type": "blog",
+      "title": "만물 속에 담겨있는 창조와 거룩의 질서 (레11장)",
+      "url": "https://blog.naver.com/gomtinghouse/224341171449",
+      "publishedAt": "2026-07-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-030"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224327585732": {
+      "type": "blog",
+      "title": "성막을 지으시며 하나님은 무슨 생각을 하셨을까? (출40장)",
+      "url": "https://blog.naver.com/gomtinghouse/224327585732",
+      "publishedAt": "2026-06-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-031"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224316351533": {
+      "type": "blog",
+      "title": "하나님 나라에서의 '일'과 '쉼'이란? (출31장)",
+      "url": "https://blog.naver.com/gomtinghouse/224316351533",
+      "publishedAt": "2026-06-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-023"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224304425167": {
+      "type": "blog",
+      "title": "답이 없는 죄인을 끝까지 책임지신 사랑 (출22-23장)",
+      "url": "https://blog.naver.com/gomtinghouse/224304425167",
+      "publishedAt": "2026-06-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-047"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224293064729": {
+      "type": "blog",
+      "title": "가만히 있는 믿음 vs 앞으로 나아가는 믿음 (출14장)",
+      "url": "https://blog.naver.com/gomtinghouse/224293064729",
+      "publishedAt": "2026-05-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-048"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224281273491": {
+      "type": "blog",
+      "title": "순종했는데 상황이 거꾸로 돌아갈 때... (출6:14-30)",
+      "url": "https://blog.naver.com/gomtinghouse/224281273491",
+      "publishedAt": "2026-05-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-032"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224268682479": {
+      "type": "blog",
+      "title": "하나님을 '아버지'라 부를 수 있다는 것 (마27:27-66)",
+      "url": "https://blog.naver.com/gomtinghouse/224268682479",
+      "publishedAt": "2026-04-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-026"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224255201271": {
+      "type": "blog",
+      "title": "땅의 세계관 vs 하늘의 세계관 (마22:23-46)",
+      "url": "https://blog.naver.com/gomtinghouse/224255201271",
+      "publishedAt": "2026-04-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-015"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224242288896": {
+      "type": "blog",
+      "title": "내 믿음이 아닌, 하나님의 믿음으로 (마17:14-27)",
+      "url": "https://blog.naver.com/gomtinghouse/224242288896",
+      "publishedAt": "2026-04-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-049"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224228556966": {
+      "type": "blog",
+      "title": "성령의 찔림 앞에 이를 갈 것인가? 마음을 찢을 것인가? (마12:22-50)",
+      "url": "https://blog.naver.com/gomtinghouse/224228556966",
+      "publishedAt": "2026-03-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-019"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224214621033": {
+      "type": "blog",
+      "title": "산상수훈에 나타난 새 언약의 본질 (마7:15-29)",
+      "url": "https://blog.naver.com/gomtinghouse/224214621033",
+      "publishedAt": "2026-03-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-050"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224200880474": {
+      "type": "blog",
+      "title": "죄인들의 이름을 영원히 덮어버린 그 이름(마1장)",
+      "url": "https://blog.naver.com/gomtinghouse/224200880474",
+      "publishedAt": "2026-03-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-027"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224509809762": {
+      "type": "blog",
+      "title": "오직 새 창조만이 답입니다 (민22:21-41)",
+      "url": "https://blog.naver.com/gomtinghouse/224509809762",
+      "publishedAt": "2026-12-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-051"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224490730730": {
+      "type": "blog",
+      "title": "옛 사람과 새 사람의 불편한 동거 (민15:22-41)",
+      "url": "https://blog.naver.com/gomtinghouse/224490730730",
+      "publishedAt": "2026-11-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-024"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224475143785": {
+      "type": "blog",
+      "title": "은혜의 보좌 앞에서... (민7:48-89)",
+      "url": "https://blog.naver.com/gomtinghouse/224475143785",
+      "publishedAt": "2026-11-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-025"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224461763341": {
+      "type": "blog",
+      "title": "'거친 세상'이라는 광야의 시작 (민1장)",
+      "url": "https://blog.naver.com/gomtinghouse/224461763341",
+      "publishedAt": "2026-11-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-016"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224448424216": {
+      "type": "blog",
+      "title": "마지막 때를 살아내는 4가지 지침 (막13:1-13)",
+      "url": "https://blog.naver.com/gomtinghouse/224448424216",
+      "publishedAt": "2026-10-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-008"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224435887568": {
+      "type": "blog",
+      "title": "탄식과 신음으로 공감하시는 하나님 (막7:24-37)",
+      "url": "https://blog.naver.com/gomtinghouse/224435887568",
+      "publishedAt": "2026-10-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-028"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224424330336": {
+      "type": "blog",
+      "title": "답이 없는 죄인을 불러주신 은혜 (막2:13-28)",
+      "url": "https://blog.naver.com/gomtinghouse/224424330336",
+      "publishedAt": "2026-09-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-052"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224413196204": {
+      "type": "blog",
+      "title": "드리는 삶이 부담이 아니라 축복인 이유 (고후9장)",
+      "url": "https://blog.naver.com/gomtinghouse/224413196204",
+      "publishedAt": "2026-09-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-016"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224400400644": {
+      "type": "blog",
+      "title": "십자가에 못박힌 사랑의 포로들 (고후2:12-17)",
+      "url": "https://blog.naver.com/gomtinghouse/224400400644",
+      "publishedAt": "2026-09-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-017"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224388015485": {
+      "type": "blog",
+      "title": "사랑의 띠로 한 몸된 교회 공동체 (고전12:12-31)",
+      "url": "https://blog.naver.com/gomtinghouse/224388015485",
+      "publishedAt": "2026-08-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-018"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224375807711": {
+      "type": "blog",
+      "title": "우리의 몸에 대한 하나님의 시선 (고전6:12-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224375807711",
+      "publishedAt": "2026-08-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-026"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224363436559": {
+      "type": "blog",
+      "title": "'드리는 삶'의 패러다임이 바뀌다! (레27장)",
+      "url": "https://blog.naver.com/gomtinghouse/224363436559",
+      "publishedAt": "2026-07-31",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-053"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224351584461": {
+      "type": "blog",
+      "title": "사랑으로 완성되는 거룩 (레19장)",
+      "url": "https://blog.naver.com/gomtinghouse/224351584461",
+      "publishedAt": "2026-07-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-054"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224339867303": {
+      "type": "blog",
+      "title": "하나님께서 명하시지 않은 다른 불 (레10장)",
+      "url": "https://blog.naver.com/gomtinghouse/224339867303",
+      "publishedAt": "2026-07-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-033"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224326493825": {
+      "type": "blog",
+      "title": "왕같은 제사장의 가슴에 박힌 '신의 성품' (출39장)",
+      "url": "https://blog.naver.com/gomtinghouse/224326493825",
+      "publishedAt": "2026-06-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-020"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224314596897": {
+      "type": "blog",
+      "title": "하나님께서 흠향하시는 기도의 품격 (출30:22-38)",
+      "url": "https://blog.naver.com/gomtinghouse/224314596897",
+      "publishedAt": "2026-06-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-021"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224303349679": {
+      "type": "blog",
+      "title": "'조건 엔진'에서 '아가페 엔진'으로의 교체 (출21:16-36)",
+      "url": "https://blog.naver.com/gomtinghouse/224303349679",
+      "publishedAt": "2026-06-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-055"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224291976074": {
+      "type": "blog",
+      "title": "은혜망각증을 치료하는 소중한 기억도구들 (출13장)",
+      "url": "https://blog.naver.com/gomtinghouse/224291976074",
+      "publishedAt": "2026-05-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-019"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224279644128": {
+      "type": "blog",
+      "title": "주님의 마음을 알고 정확한 음성을 들으려면?(출6:1-13)",
+      "url": "https://blog.naver.com/gomtinghouse/224279644128",
+      "publishedAt": "2026-05-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-017"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224267497048": {
+      "type": "blog",
+      "title": "주님은 나의 왕되심을 끝까지 포기하지 않으셨다 (마27:1-26)",
+      "url": "https://blog.naver.com/gomtinghouse/224267497048",
+      "publishedAt": "2026-04-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-029"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224253974116": {
+      "type": "blog",
+      "title": "아가페 사랑의 두 얼굴 (마22:1-22)",
+      "url": "https://blog.naver.com/gomtinghouse/224253974116",
+      "publishedAt": "2026-04-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-034"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224240294383": {
+      "type": "blog",
+      "title": "나는 하나님의 '기쁨'입니다!(마17:1-13)",
+      "url": "https://blog.naver.com/gomtinghouse/224240294383",
+      "publishedAt": "2026-04-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-027"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224227352599": {
+      "type": "blog",
+      "title": "심판하여 이길 때까지 하리니 (마12:1-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224227352599",
+      "publishedAt": "2026-03-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-030"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224213366862": {
+      "type": "blog",
+      "title": "하나님께서 주기 원하시는 '좋은 것' (마7:1-14)",
+      "url": "https://blog.naver.com/gomtinghouse/224213366862",
+      "publishedAt": "2026-03-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-022"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224508012558": {
+      "type": "blog",
+      "title": "내 안의 발람을 십자가에 못박다 (민22:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224508012558",
+      "publishedAt": "2026-12-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-056"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224489282270": {
+      "type": "blog",
+      "title": "하나님께서 구약내내 제사법을 가르치신 이유 (민15:1-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224489282270",
+      "publishedAt": "2026-11-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-057"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224473746222": {
+      "type": "blog",
+      "title": "가성비를 추구하지 않는 사랑 (민7:1-47)",
+      "url": "https://blog.naver.com/gomtinghouse/224473746222",
+      "publishedAt": "2026-11-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-035"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224459725831": {
+      "type": "blog",
+      "title": "부족한 모습 그대로 쓰시는 주님 (막16:14-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224459725831",
+      "publishedAt": "2026-10-31",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-020"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224447248328": {
+      "type": "blog",
+      "title": "옛 계명과 새 계명, 무엇이 다른가? (막12:28-44)",
+      "url": "https://blog.naver.com/gomtinghouse/224447248328",
+      "publishedAt": "2026-10-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-058"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224434787013": {
+      "type": "blog",
+      "title": "사람의 계명 vs 하나님의 계명 (막7:1-23)",
+      "url": "https://blog.naver.com/gomtinghouse/224434787013",
+      "publishedAt": "2026-10-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-059"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224422861549": {
+      "type": "blog",
+      "title": "은혜 뒤에 따라오는 선물같은 믿음 (막2:1-12)",
+      "url": "https://blog.naver.com/gomtinghouse/224422861549",
+      "publishedAt": "2026-09-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-060"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224411949821": {
+      "type": "blog",
+      "title": "사랑의 수로공사를 하는 영적 배관공 (고후8:16-24)",
+      "url": "https://blog.naver.com/gomtinghouse/224411949821",
+      "publishedAt": "2026-09-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-021"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224399246405": {
+      "type": "blog",
+      "title": "동전의 양면같은 징계와 긍휼 (고후2:1-11)",
+      "url": "https://blog.naver.com/gomtinghouse/224399246405",
+      "publishedAt": "2026-09-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-022"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224386371907": {
+      "type": "blog",
+      "title": "초월과 일상을 넘나드는 아가페 (고전12:1-11)",
+      "url": "https://blog.naver.com/gomtinghouse/224386371907",
+      "publishedAt": "2026-08-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-023"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224374671281": {
+      "type": "blog",
+      "title": "아가페 사랑의 두가지 측면 (고전6:1-11)",
+      "url": "https://blog.naver.com/gomtinghouse/224374671281",
+      "publishedAt": "2026-08-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-036"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224362411334": {
+      "type": "blog",
+      "title": "성경의 모든 조건문은 '약속'이다! (레26장)",
+      "url": "https://blog.naver.com/gomtinghouse/224362411334",
+      "publishedAt": "2026-07-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-018"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224349866615": {
+      "type": "blog",
+      "title": "가나안 땅을 진멸하라고 명하신 이유 (레18장)",
+      "url": "https://blog.naver.com/gomtinghouse/224349866615",
+      "publishedAt": "2026-07-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-037"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224338782082": {
+      "type": "blog",
+      "title": "첫 제사의 감격 (레9장)",
+      "url": "https://blog.naver.com/gomtinghouse/224338782082",
+      "publishedAt": "2026-07-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-031"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224325239558": {
+      "type": "blog",
+      "title": "평범한 일상으로 드리는 삶의 예배 (출38장)",
+      "url": "https://blog.naver.com/gomtinghouse/224325239558",
+      "publishedAt": "2026-06-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-023"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224313513104": {
+      "type": "blog",
+      "title": "분향단 규례에 계시된 기도의 원리 (출30:1-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224313513104",
+      "publishedAt": "2026-06-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-024"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224302238217": {
+      "type": "blog",
+      "title": "송곳으로 귀를 뚫은 사랑 (출21:1-15)",
+      "url": "https://blog.naver.com/gomtinghouse/224302238217",
+      "publishedAt": "2026-06-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-032"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224290835797": {
+      "type": "blog",
+      "title": "너무나 섬세하고 인격적인 하나님 (출12:29-51)",
+      "url": "https://blog.naver.com/gomtinghouse/224290835797",
+      "publishedAt": "2026-05-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-038"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224278501851": {
+      "type": "blog",
+      "title": "조건적 세상으로부터의 출애굽 (출5장)",
+      "url": "https://blog.naver.com/gomtinghouse/224278501851",
+      "publishedAt": "2026-05-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-028"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224266197203": {
+      "type": "blog",
+      "title": "규범신앙에서 관계신앙으로의 도약 (마26:47-75)",
+      "url": "https://blog.naver.com/gomtinghouse/224266197203",
+      "publishedAt": "2026-04-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-039"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224252718496": {
+      "type": "blog",
+      "title": "깨어진다는 것... (마21:23-46)",
+      "url": "https://blog.naver.com/gomtinghouse/224252718496",
+      "publishedAt": "2026-04-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-061"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224239045473": {
+      "type": "blog",
+      "title": "왕권을 위임받은 그리스도의 대사 (마16:13-28)",
+      "url": "https://blog.naver.com/gomtinghouse/224239045473",
+      "publishedAt": "2026-04-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-033"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224226040382": {
+      "type": "blog",
+      "title": "수고하고 무거운 짐진 자들 (마11:20-30)",
+      "url": "https://blog.naver.com/gomtinghouse/224226040382",
+      "publishedAt": "2026-03-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-062"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224212040193": {
+      "type": "blog",
+      "title": "거듭난 영으로 살아가는 초월적 삶(마6:19-34)",
+      "url": "https://blog.naver.com/gomtinghouse/224212040193",
+      "publishedAt": "2026-03-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-029"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224506667940": {
+      "type": "blog",
+      "title": "내면의 거인을 무너뜨리는 복음의 능력 (민21:21-35)",
+      "url": "https://blog.naver.com/gomtinghouse/224506667940",
+      "publishedAt": "2026-12-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-063"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224487794603": {
+      "type": "blog",
+      "title": "표면적 회개 속에 박혀 있는 뿌리깊은 자기중심성 (민14:26-45)",
+      "url": "https://blog.naver.com/gomtinghouse/224487794603",
+      "publishedAt": "2026-11-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-030"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224472384738": {
+      "type": "blog",
+      "title": "나실인 규례에 담긴 복음 (민6장)",
+      "url": "https://blog.naver.com/gomtinghouse/224472384738",
+      "publishedAt": "2026-11-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-034"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224458537570": {
+      "type": "blog",
+      "title": "부활의 첫 증인 - 막달라 마리아 (막16:1-13)",
+      "url": "https://blog.naver.com/gomtinghouse/224458537570",
+      "publishedAt": "2026-10-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-035"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224446052570": {
+      "type": "blog",
+      "title": "인간의 지독한 자기중심성과 하나님의 무조건적 사랑 (막12:1-27)",
+      "url": "https://blog.naver.com/gomtinghouse/224446052570",
+      "publishedAt": "2026-10-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-040"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224433595915": {
+      "type": "blog",
+      "title": "하나님의 성품에 초점을 둔 신앙 (막6:30-56)",
+      "url": "https://blog.naver.com/gomtinghouse/224433595915",
+      "publishedAt": "2026-10-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-041"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224422389238": {
+      "type": "blog",
+      "title": "백성들이 전율한 예수님의 권위 (막1:21-45)",
+      "url": "https://blog.naver.com/gomtinghouse/224422389238",
+      "publishedAt": "2026-09-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-036"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224410715599": {
+      "type": "blog",
+      "title": "누리는 삶에서 나누는 삶으로의 도약 (고후12:1-15)",
+      "url": "https://blog.naver.com/gomtinghouse/224410715599",
+      "publishedAt": "2026-09-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-064"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224398021391": {
+      "type": "blog",
+      "title": "사랑의 리더십으로 변화된 바울 (고후1:12-24)",
+      "url": "https://blog.naver.com/gomtinghouse/224398021391",
+      "publishedAt": "2026-09-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-024"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224385146851": {
+      "type": "blog",
+      "title": "성만찬의 본질적 의미 (고전11:17-34)",
+      "url": "https://blog.naver.com/gomtinghouse/224385146851",
+      "publishedAt": "2026-08-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-025"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224373493077": {
+      "type": "blog",
+      "title": "진리와 함께 기뻐하는 아가페 (고전5장)",
+      "url": "https://blog.naver.com/gomtinghouse/224373493077",
+      "publishedAt": "2026-08-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-026"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224361402189": {
+      "type": "blog",
+      "title": "아들의 피값을 지불하고 되찾아 온 땅 (레25:23-55)",
+      "url": "https://blog.naver.com/gomtinghouse/224361402189",
+      "publishedAt": "2026-07-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-042"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224349074484": {
+      "type": "blog",
+      "title": "피 규례에 담긴 연합의 신비 (레17장)",
+      "url": "https://blog.naver.com/gomtinghouse/224349074484",
+      "publishedAt": "2026-07-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-065"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224335903713": {
+      "type": "blog",
+      "title": "완전한 대제사장, 완전한 대속제물되신 예수님 (레8장)",
+      "url": "https://blog.naver.com/gomtinghouse/224335903713",
+      "publishedAt": "2026-07-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-037"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224324124557": {
+      "type": "blog",
+      "title": "조각목을 뚫고 들어온 순금의 은혜 (출37장)",
+      "url": "https://blog.naver.com/gomtinghouse/224324124557",
+      "publishedAt": "2026-06-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-025"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224312722908": {
+      "type": "blog",
+      "title": "진 밖으로 내버려진 사랑 (출29장)",
+      "url": "https://blog.naver.com/gomtinghouse/224312722908",
+      "publishedAt": "2026-06-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-038"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224300638966": {
+      "type": "blog",
+      "title": "종의 규례 속에 담긴 아가페 사랑 (출21장)",
+      "url": "https://blog.naver.com/gomtinghouse/224300638966",
+      "publishedAt": "2026-05-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-043"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224289759013": {
+      "type": "blog",
+      "title": "사랑의 연합이 일어난 유월절의 밤 (출12:1-28)",
+      "url": "https://blog.naver.com/gomtinghouse/224289759013",
+      "publishedAt": "2026-05-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-066"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224277249075": {
+      "type": "blog",
+      "title": "하나님의 왜 모세를 죽이려 하셨나? (출4:18-31)",
+      "url": "https://blog.naver.com/gomtinghouse/224277249075",
+      "publishedAt": "2026-05-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-067"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224264505297": {
+      "type": "blog",
+      "title": "예수님의 고통을 헤아려보다 (마26:17-46)",
+      "url": "https://blog.naver.com/gomtinghouse/224264505297",
+      "publishedAt": "2026-04-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-039"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224251450173": {
+      "type": "blog",
+      "title": "무화과나무가 마른 사건에 대한 고찰 (마21:1-22)",
+      "url": "https://blog.naver.com/gomtinghouse/224251450173",
+      "publishedAt": "2026-04-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-027"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224237781559": {
+      "type": "blog",
+      "title": "내 삶을 풍부하게 만드는 아가페의 누룩 (마16:1-12)",
+      "url": "https://blog.naver.com/gomtinghouse/224237781559",
+      "publishedAt": "2026-04-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-019"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224224297475": {
+      "type": "blog",
+      "title": "가장 큰 자의 기준 (마11:1-19)",
+      "url": "https://blog.naver.com/gomtinghouse/224224297475",
+      "publishedAt": "2026-03-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-031"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224210825366": {
+      "type": "blog",
+      "title": "자기 증명이 아닌 은밀한 사랑의 동행 (마6:1-18)",
+      "url": "https://blog.naver.com/gomtinghouse/224210825366",
+      "publishedAt": "2026-03-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-032"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224504688724": {
+      "type": "blog",
+      "title": "놋뱀 사건과 브엘의 우물에 담긴 구속사의 큰 그림 (민21:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224504688724",
+      "publishedAt": "2026-12-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-068"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224485544171": {
+      "type": "blog",
+      "title": "가나안 정탐사건을 통해 배우는 믿음의 원리 (민14:1-25)",
+      "url": "https://blog.naver.com/gomtinghouse/224485544171",
+      "publishedAt": "2026-11-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-069"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224471088228": {
+      "type": "blog",
+      "title": "십자가의 돋보기로 들여다 볼 때 보이는 사랑 (민5장)",
+      "url": "https://blog.naver.com/gomtinghouse/224471088228",
+      "publishedAt": "2026-11-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-020"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224457319386": {
+      "type": "blog",
+      "title": "자기 증명이 아닌, 자기 비움의 십자가 (막15:16-47)",
+      "url": "https://blog.naver.com/gomtinghouse/224457319386",
+      "publishedAt": "2026-10-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-040"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224444336557": {
+      "type": "blog",
+      "title": "나는 주님을 태운 새끼 나귀입니다. (막11장)",
+      "url": "https://blog.naver.com/gomtinghouse/224444336557",
+      "publishedAt": "2026-10-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-026"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224433565601": {
+      "type": "blog",
+      "title": "영원히 타성에 젖지 않는 신앙이 되려면?(막6:1-29)",
+      "url": "https://blog.naver.com/gomtinghouse/224433565601",
+      "publishedAt": "2026-10-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-021"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224421526843": {
+      "type": "blog",
+      "title": "내가 너를 기뻐하노라 (막1:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224421526843",
+      "publishedAt": "2026-09-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-033"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224408929558": {
+      "type": "blog",
+      "title": "새 언약 안에서 피어나는 ‘생명에 이르는 근심’ (고후7장)",
+      "url": "https://blog.naver.com/gomtinghouse/224408929558",
+      "publishedAt": "2026-09-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-070"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224396814093": {
+      "type": "blog",
+      "title": "죽은 자를 살리는 아가페의 승리 (고후1:1-11)",
+      "url": "https://blog.naver.com/gomtinghouse/224396814093",
+      "publishedAt": "2026-09-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-044"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224383995285": {
+      "type": "blog",
+      "title": "가장 높은 차원의 압도적 참 자유 (고전11:1-16)",
+      "url": "https://blog.naver.com/gomtinghouse/224383995285",
+      "publishedAt": "2026-08-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-028"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224371712410": {
+      "type": "blog",
+      "title": "바울의 사도권을 의심하는 성도들에게... (고전4장)",
+      "url": "https://blog.naver.com/gomtinghouse/224371712410",
+      "publishedAt": "2026-08-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-029"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224360025086": {
+      "type": "blog",
+      "title": "창조의 목적이요 구원의 완성인 '안식' (레25:1-22)",
+      "url": "https://blog.naver.com/gomtinghouse/224360025086",
+      "publishedAt": "2026-07-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-009"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224347993167": {
+      "type": "blog",
+      "title": "대속죄일의 두 염소에 담긴 아가페 사랑 (레16장)",
+      "url": "https://blog.naver.com/gomtinghouse/224347993167",
+      "publishedAt": "2026-07-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-071"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224335449306": {
+      "type": "blog",
+      "title": "5대 제사에 담긴 그리스도의 완전한 구원 (레7장)",
+      "url": "https://blog.naver.com/gomtinghouse/224335449306",
+      "publishedAt": "2026-07-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-041"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224322982996": {
+      "type": "blog",
+      "title": "나로부터 시작되는 하나님 나라 (출36장)",
+      "url": "https://blog.naver.com/gomtinghouse/224322982996",
+      "publishedAt": "2026-06-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-030"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224311259509": {
+      "type": "blog",
+      "title": "지성소 방울소리에 대한 오해 (출28:31-37)",
+      "url": "https://blog.naver.com/gomtinghouse/224311259509",
+      "publishedAt": "2026-06-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-072"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224299645793": {
+      "type": "blog",
+      "title": "눈물없이는 읽을 수 없는 모세의 십계명 (출20장)",
+      "url": "https://blog.naver.com/gomtinghouse/224299645793",
+      "publishedAt": "2026-05-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-073"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224288627246": {
+      "type": "blog",
+      "title": "끝까지 하나님의 본심은 오직 구원과 사랑뿐! (출11장)",
+      "url": "https://blog.naver.com/gomtinghouse/224288627246",
+      "publishedAt": "2026-05-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-045"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224276005300": {
+      "type": "blog",
+      "title": "뱀의 꼬리를 잡으라! (출4:1-17)",
+      "url": "https://blog.naver.com/gomtinghouse/224276005300",
+      "publishedAt": "2026-05-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-042"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224263318703": {
+      "type": "blog",
+      "title": "사랑은 모든 것을 안다 (마26:1-30)",
+      "url": "https://blog.naver.com/gomtinghouse/224263318703",
+      "publishedAt": "2026-04-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-046"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224250182358": {
+      "type": "blog",
+      "title": "하나님 나라의 통치 원리(마20:17-34)",
+      "url": "https://blog.naver.com/gomtinghouse/224250182358",
+      "publishedAt": "2026-04-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-010"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224236517885": {
+      "type": "blog",
+      "title": "오병이어의 정답을 알면서도 칠병이어 앞에 무력해지는 이유 (마15:21-39)",
+      "url": "https://blog.naver.com/gomtinghouse/224236517885",
+      "publishedAt": "2026-04-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-074"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224222992775": {
+      "type": "blog",
+      "title": "참새 한 마리도 먹이시는 하나님 (마10:24-42)",
+      "url": "https://blog.naver.com/gomtinghouse/224222992775",
+      "publishedAt": "2026-03-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-047"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224209434883": {
+      "type": "blog",
+      "title": "절망의 계명인가, 재창조의 약속인가?(마5:27-48)",
+      "url": "https://blog.naver.com/gomtinghouse/224209434883",
+      "publishedAt": "2026-03-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-075"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224503446207": {
+      "type": "blog",
+      "title": "머리속 계산기와 내 시간표를 내려놓다 (민20:14-29)",
+      "url": "https://blog.naver.com/gomtinghouse/224503446207",
+      "publishedAt": "2026-12-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-043"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224484171240": {
+      "type": "blog",
+      "title": "몰아가지 않으시는 인격적인 사랑 (민13장)",
+      "url": "https://blog.naver.com/gomtinghouse/224484171240",
+      "publishedAt": "2026-11-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-048"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224469762164": {
+      "type": "blog",
+      "title": "함께 살고 함께 무너지는 운명 공동체 (민4:34-49)",
+      "url": "https://blog.naver.com/gomtinghouse/224469762164",
+      "publishedAt": "2026-11-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-031"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224456128619": {
+      "type": "blog",
+      "title": "성부 하나님이 최종적으로 선택한 아들 (막15:1-15)",
+      "url": "https://blog.naver.com/gomtinghouse/224456128619",
+      "publishedAt": "2026-10-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-076"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224443441314": {
+      "type": "blog",
+      "title": "무엇을 하여 주기를 원하느냐?(막10:32-52)",
+      "url": "https://blog.naver.com/gomtinghouse/224443441314",
+      "publishedAt": "2026-10-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-044"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224431581771": {
+      "type": "blog",
+      "title": "두려워 하지 말고 믿기만 하라! (막5:21-43)",
+      "url": "https://blog.naver.com/gomtinghouse/224431581771",
+      "publishedAt": "2026-10-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-045"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224420437698": {
+      "type": "blog",
+      "title": "약함 중에 나타나는 강함의 신비 (고후13장)",
+      "url": "https://blog.naver.com/gomtinghouse/224420437698",
+      "publishedAt": "2026-09-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-049"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224407906703": {
+      "type": "blog",
+      "title": "두가지 시선으로 바라본 '영접'의 의미 (고후6:14-18)",
+      "url": "https://blog.naver.com/gomtinghouse/224407906703",
+      "publishedAt": "2026-09-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-077"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224395558876": {
+      "type": "blog",
+      "title": "남자답게 강건하여라 (고전16장)",
+      "url": "https://blog.naver.com/gomtinghouse/224395558876",
+      "publishedAt": "2026-08-31",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-027"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224382845016": {
+      "type": "blog",
+      "title": "조건을 내려놓고, 사랑으로 하나 되는 성숙 (고전10:23-33)",
+      "url": "https://blog.naver.com/gomtinghouse/224382845016",
+      "publishedAt": "2026-08-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-032"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224371686851": {
+      "type": "blog",
+      "title": "바울이 선포한 '성도의 정체성' (고전3장)",
+      "url": "https://blog.naver.com/gomtinghouse/224371686851",
+      "publishedAt": "2026-08-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-034"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224358869587": {
+      "type": "blog",
+      "title": "동해보복법에 대한 새 언약적 이해 (레24장)",
+      "url": "https://blog.naver.com/gomtinghouse/224358869587",
+      "publishedAt": "2026-07-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-078"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224346927190": {
+      "type": "blog",
+      "title": "부정을 '피하는 삶'에서 '정결케 하는 삶'으로 (레15장)",
+      "url": "https://blog.naver.com/gomtinghouse/224346927190",
+      "publishedAt": "2026-07-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-035"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224335394610": {
+      "type": "blog",
+      "title": "구약의 제사는 우리의 죄를 어디까지 덮을 수 있는가?(레6장)",
+      "url": "https://blog.naver.com/gomtinghouse/224335394610",
+      "publishedAt": "2026-07-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-079"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224321459458": {
+      "type": "blog",
+      "title": "참된 안식 위에 지어져가는 하나님 나라 (출35장)",
+      "url": "https://blog.naver.com/gomtinghouse/224321459458",
+      "publishedAt": "2026-06-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-033"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224310145817": {
+      "type": "blog",
+      "title": "왕같은 제사장에게 입혀주신 사랑의 에봇(출28:1-30)",
+      "url": "https://blog.naver.com/gomtinghouse/224310145817",
+      "publishedAt": "2026-06-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-046"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224298573281": {
+      "type": "blog",
+      "title": "무조건적 사랑을 모르는 백성에게 '조건문'을 던지신 이유 (출19장)",
+      "url": "https://blog.naver.com/gomtinghouse/224298573281",
+      "publishedAt": "2026-05-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-080"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224287069948": {
+      "type": "blog",
+      "title": "영원한 운명을 가르는 겸손의 중요성 (출10장)",
+      "url": "https://blog.naver.com/gomtinghouse/224287069948",
+      "publishedAt": "2026-05-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-081"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224275054336": {
+      "type": "blog",
+      "title": "인간의 이성과 논리를 깨부수는 성경의 화법 (출3장)",
+      "url": "https://blog.naver.com/gomtinghouse/224275054336",
+      "publishedAt": "2026-05-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-022"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224262007469": {
+      "type": "blog",
+      "title": "사랑이 전부다! (마25:31-46)",
+      "url": "https://blog.naver.com/gomtinghouse/224262007469",
+      "publishedAt": "2026-04-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-011"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224248483114": {
+      "type": "blog",
+      "title": "은혜의 본질 (마20:1-16)",
+      "url": "https://blog.naver.com/gomtinghouse/224248483114",
+      "publishedAt": "2026-04-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-082"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224236516857": {
+      "type": "blog",
+      "title": "전통이라는 이름의 양날의 검 (마15:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224236516857",
+      "publishedAt": "2026-04-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-034"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224221719469": {
+      "type": "blog",
+      "title": "성경읽기가 숙제가 아닌 축제가 되는 법(마10:1-23)",
+      "url": "https://blog.naver.com/gomtinghouse/224221719469",
+      "publishedAt": "2026-03-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-023"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224207726551": {
+      "type": "blog",
+      "title": "새 언약의 스포일러 - 산상수훈 (마5:1-26)",
+      "url": "https://blog.naver.com/gomtinghouse/224207726551",
+      "publishedAt": "2026-03-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-083"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224502073300": {
+      "type": "blog",
+      "title": "38년간 하나도 변하지 않은 백성들 (민20:1-13)",
+      "url": "https://blog.naver.com/gomtinghouse/224502073300",
+      "publishedAt": "2026-12-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-084"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224482882612": {
+      "type": "blog",
+      "title": "높아지려는 인간, 낮은 곳으로 흐르는 아가페 (민12장)",
+      "url": "https://blog.naver.com/gomtinghouse/224482882612",
+      "publishedAt": "2026-11-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-035"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224467934247": {
+      "type": "blog",
+      "title": "광야학교의 필수 과목 - 이동 (민4:21-33)",
+      "url": "https://blog.naver.com/gomtinghouse/224467934247",
+      "publishedAt": "2026-11-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-050"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224454865722": {
+      "type": "blog",
+      "title": "주님의 침묵과 베드로의 통곡이 만났을 때 (막14:53-72)",
+      "url": "https://blog.naver.com/gomtinghouse/224454865722",
+      "publishedAt": "2026-10-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-085"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224442035524": {
+      "type": "blog",
+      "title": "아가페 사랑의 관점에서 바라본 지옥 (막9:30-50)",
+      "url": "https://blog.naver.com/gomtinghouse/224442035524",
+      "publishedAt": "2026-10-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-012"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224430148053": {
+      "type": "blog",
+      "title": "고통받는 한 사람을 향한 사랑 (막5:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224430148053",
+      "publishedAt": "2026-10-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-047"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224419373071": {
+      "type": "blog",
+      "title": "유일한 사도의 표 - 인내하는 사랑 (고후12:11-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224419373071",
+      "publishedAt": "2026-09-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-036"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224406663207": {
+      "type": "blog",
+      "title": "과거와 미래를 바꾸는 영원한 현재 (고후6:1-13)",
+      "url": "https://blog.naver.com/gomtinghouse/224406663207",
+      "publishedAt": "2026-09-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-028"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224393646644": {
+      "type": "blog",
+      "title": "'해와 달과 별의 영광이 다르다'는 말씀의 의미 (고전15:35-58)",
+      "url": "https://blog.naver.com/gomtinghouse/224393646644",
+      "publishedAt": "2026-08-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-013"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224381710545": {
+      "type": "blog",
+      "title": "아가페 사랑을 담는 겸손한 그릇 (고전10:1-22)",
+      "url": "https://blog.naver.com/gomtinghouse/224381710545",
+      "publishedAt": "2026-08-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-037"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224369534282": {
+      "type": "blog",
+      "title": "그리스도의 마음을 가진 자 (고전2장)",
+      "url": "https://blog.naver.com/gomtinghouse/224369534282",
+      "publishedAt": "2026-08-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-024"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224357143441": {
+      "type": "blog",
+      "title": "가을 절기에 담긴 재림의 복음 (레23:23-44)",
+      "url": "https://blog.naver.com/gomtinghouse/224357143441",
+      "publishedAt": "2026-07-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-014"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224345820302": {
+      "type": "blog",
+      "title": "마음의 곰팡이를 경계하라! (레14:33-57)",
+      "url": "https://blog.naver.com/gomtinghouse/224345820302",
+      "publishedAt": "2026-07-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-029"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224334905922": {
+      "type": "blog",
+      "title": "수동적 방어를 넘어 능동적 산 제사로 (레5장)",
+      "url": "https://blog.naver.com/gomtinghouse/224334905922",
+      "publishedAt": "2026-07-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-086"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224320426982": {
+      "type": "blog",
+      "title": "규범 신앙에서 관계 신앙으로 (출34장)",
+      "url": "https://blog.naver.com/gomtinghouse/224320426982",
+      "publishedAt": "2026-06-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-087"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224309022134": {
+      "type": "blog",
+      "title": "십자가의 형틀에서 짜낸 성령의 기름 (출27장)",
+      "url": "https://blog.naver.com/gomtinghouse/224309022134",
+      "publishedAt": "2026-06-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-048"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224297572260": {
+      "type": "blog",
+      "title": "하나님의 맞춤형 사랑 : 기다림과 포용의 아가페 (출18장)",
+      "url": "https://blog.naver.com/gomtinghouse/224297572260",
+      "publishedAt": "2026-05-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-051"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224285977204": {
+      "type": "blog",
+      "title": "바로왕이 끝까지 항복하지 못한 두 가지 이유(출9장)",
+      "url": "https://blog.naver.com/gomtinghouse/224285977204",
+      "publishedAt": "2026-05-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-036"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224273891466": {
+      "type": "blog",
+      "title": "하나님께서 일하시는 타이밍 (출2:11-25)",
+      "url": "https://blog.naver.com/gomtinghouse/224273891466",
+      "publishedAt": "2026-05-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-052"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224260733393": {
+      "type": "blog",
+      "title": "재림 앞에 중요한 건... 주님과의 관계 (마25:1-30)",
+      "url": "https://blog.naver.com/gomtinghouse/224260733393",
+      "publishedAt": "2026-04-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-015"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224247247682": {
+      "type": "blog",
+      "title": "돌직구가 아닌... 여백이 있는 전도 (마19:1-30)",
+      "url": "https://blog.naver.com/gomtinghouse/224247247682",
+      "publishedAt": "2026-04-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-038"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224235527963": {
+      "type": "blog",
+      "title": "육신의 동행에서 성령의 내주로 (마14:22-36)",
+      "url": "https://blog.naver.com/gomtinghouse/224235527963",
+      "publishedAt": "2026-03-31",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pneu-030"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224220413128": {
+      "type": "blog",
+      "title": "예수님의 사역의 본질 - 긍휼 (마9:18-38)",
+      "url": "https://blog.naver.com/gomtinghouse/224220413128",
+      "publishedAt": "2026-03-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-049"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224206199185": {
+      "type": "blog",
+      "title": "영,혼,몸을 회복시키는 전인격적인 사역 (마4:12-25)",
+      "url": "https://blog.naver.com/gomtinghouse/224206199185",
+      "publishedAt": "2026-03-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-037"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224500613981": {
+      "type": "blog",
+      "title": "붉은 암송아지 규례에 계시된 새 언약 (민19장)",
+      "url": "https://blog.naver.com/gomtinghouse/224500613981",
+      "publishedAt": "2026-12-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-088"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224481358312": {
+      "type": "blog",
+      "title": "내 안에서 벌어지는 보이지 않는 영적 전투 (민11장)",
+      "url": "https://blog.naver.com/gomtinghouse/224481358312",
+      "publishedAt": "2026-11-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-038"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224466709889": {
+      "type": "blog",
+      "title": "목숨을 건 고핫 자손의 직무 (민4:1-20)",
+      "url": "https://blog.naver.com/gomtinghouse/224466709889",
+      "publishedAt": "2026-11-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-053"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224453619660": {
+      "type": "blog",
+      "title": "마가를 품으시고 세우신 하나님의 사랑 (막14:43-52)",
+      "url": "https://blog.naver.com/gomtinghouse/224453619660",
+      "publishedAt": "2026-10-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-089"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224442077106": {
+      "type": "blog",
+      "title": "어린 아이의 믿음으로 살아간다는 것 (막10:1-31)",
+      "url": "https://blog.naver.com/gomtinghouse/224442077106",
+      "publishedAt": "2026-10-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-090"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224428957490": {
+      "type": "blog",
+      "title": "하나님 나라의 복음 (막4:21-41)",
+      "url": "https://blog.naver.com/gomtinghouse/224428957490",
+      "publishedAt": "2026-10-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-016"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224418208975": {
+      "type": "blog",
+      "title": "삼층천의 환상과 육체의 가시를 주신 이유 (고후12:1-10)",
+      "url": "https://blog.naver.com/gomtinghouse/224418208975",
+      "publishedAt": "2026-09-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-091"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224405605419": {
+      "type": "blog",
+      "title": "내가 그리스도 안에, 그리스도께서 내 안에 (고후5:12-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224405605419",
+      "publishedAt": "2026-09-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-054"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224392015383": {
+      "type": "blog",
+      "title": "부활이 소망이 되는 진짜 이유 (고전15:1-34)",
+      "url": "https://blog.naver.com/gomtinghouse/224392015383",
+      "publishedAt": "2026-08-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-017"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224380333979": {
+      "type": "blog",
+      "title": "율법을 벗고 사랑으로 거듭난 사도 (고전9장)",
+      "url": "https://blog.naver.com/gomtinghouse/224380333979",
+      "publishedAt": "2026-08-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-092"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224368494970": {
+      "type": "blog",
+      "title": "십자가의 도에 담긴 하나님의 능력과 지혜 (고전1:18-31)",
+      "url": "https://blog.naver.com/gomtinghouse/224368494970",
+      "publishedAt": "2026-08-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-050"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224356182364": {
+      "type": "blog",
+      "title": "봄 절기에 담긴 초림의 복음 (레23:1-22)",
+      "url": "https://blog.naver.com/gomtinghouse/224356182364",
+      "publishedAt": "2026-07-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-051"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224345031772": {
+      "type": "blog",
+      "title": "영적 나병환자를 찾아오신 대제사장 (레14:1-32)",
+      "url": "https://blog.naver.com/gomtinghouse/224345031772",
+      "publishedAt": "2026-07-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "chr-052"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224333754105": {
+      "type": "blog",
+      "title": "속죄에 오랜 세월이 필요했던 이유 (레4장)",
+      "url": "https://blog.naver.com/gomtinghouse/224333754105",
+      "publishedAt": "2026-07-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-093"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224319473577": {
+      "type": "blog",
+      "title": "반석의 틈에서 삼위 하나님의 품으로 (출33장)",
+      "url": "https://blog.naver.com/gomtinghouse/224319473577",
+      "publishedAt": "2026-06-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-094"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224307455214": {
+      "type": "blog",
+      "title": "복음을 관통하는 성막의 신비 (출26장)",
+      "url": "https://blog.naver.com/gomtinghouse/224307455214",
+      "publishedAt": "2026-06-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "ecc-039"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224296551376": {
+      "type": "blog",
+      "title": "지팡이를 내려놓고 말씀을 선포하라! (출17장)",
+      "url": "https://blog.naver.com/gomtinghouse/224296551376",
+      "publishedAt": "2026-05-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-095"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224284862495": {
+      "type": "blog",
+      "title": "완악함을 허무는 유일한 망치-아가페 (출8:16-32)",
+      "url": "https://blog.naver.com/gomtinghouse/224284862495",
+      "publishedAt": "2026-05-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-039"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224272146278": {
+      "type": "blog",
+      "title": "치밀하게 준비된 믿음... 그리고 맡김(출2:1-10)",
+      "url": "https://blog.naver.com/gomtinghouse/224272146278",
+      "publishedAt": "2026-05-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-096"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224259453388": {
+      "type": "blog",
+      "title": "사랑의 시선으로 바라본 종말과 심판 (마24:29-51)",
+      "url": "https://blog.naver.com/gomtinghouse/224259453388",
+      "publishedAt": "2026-04-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "esc-018"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224245942859": {
+      "type": "blog",
+      "title": "세 부류의 고자에 대한 묵상 (마19:1-15)",
+      "url": "https://blog.naver.com/gomtinghouse/224245942859",
+      "publishedAt": "2026-04-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "anth-040"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224232102807": {
+      "type": "blog",
+      "title": "세상이 이해 못 할 '아가페의 경제학' (마14:1-21)",
+      "url": "https://blog.naver.com/gomtinghouse/224232102807",
+      "publishedAt": "2026-03-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "sot-097"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224219094484": {
+      "type": "blog",
+      "title": "전지(全知)하심 속에 담긴 사랑 (마9:1-17)",
+      "url": "https://blog.naver.com/gomtinghouse/224219094484",
+      "publishedAt": "2026-03-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "theo-055"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224204880893": {
+      "type": "blog",
+      "title": "조건문과 선포문의 언어전쟁 (마4:1-11)",
+      "url": "https://blog.naver.com/gomtinghouse/224204880893",
+      "publishedAt": "2026-03-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [
+        "pro-025"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224516488328": {
+      "type": "blog",
+      "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
+      "url": "https://blog.naver.com/gomtinghouse/224516488328",
+      "publishedAt": "2026-12-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224508042640": {
+      "type": "blog",
+      "title": "[듣는 큐티] 창세기 몰아듣기 | 아가페 사랑으로 무의식까지 물들이세요.",
+      "url": "https://blog.naver.com/gomtinghouse/224508042640",
+      "publishedAt": "2026-12-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224487800448": {
+      "type": "blog",
+      "title": "2026 대림절 디지털 필사노트 출시!",
+      "url": "https://blog.naver.com/gomtinghouse/224487800448",
+      "publishedAt": "2026-11-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224462176634": {
+      "type": "blog",
+      "title": "[새언약칼럼] 성경 전체에 흐르는 하나님의 언약 (한 편으로 끝내기)",
+      "url": "https://blog.naver.com/gomtinghouse/224462176634",
+      "publishedAt": "2026-11-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224459153106": {
+      "type": "blog",
+      "title": "[새언약칼럼] 나를 안아주는 '토닥편지'! 삶을 송두리째 바꿀 챌린지를 소개합니다.",
+      "url": "https://blog.naver.com/gomtinghouse/224459153106",
+      "publishedAt": "2026-10-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224452062369": {
+      "type": "blog",
+      "title": "[새언약칼럼] 이 영상을 전후로 당신의 말씀과 기도의 삶이 완전히 뒤바뀔 것입니다.",
+      "url": "https://blog.naver.com/gomtinghouse/224452062369",
+      "publishedAt": "2026-10-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224430797566": {
+      "type": "blog",
+      "title": "[새언약칼럼] 30년간 온 몸으로 체득한 새언약! 이 영상 하나로 종결합니다!",
+      "url": "https://blog.naver.com/gomtinghouse/224430797566",
+      "publishedAt": "2026-10-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224418730609": {
+      "type": "blog",
+      "title": "[새언약칼럼] 옛언약을 주신 진짜 이유(반전주의!)",
+      "url": "https://blog.naver.com/gomtinghouse/224418730609",
+      "publishedAt": "2026-09-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224417071037": {
+      "type": "blog",
+      "title": "📮카이로스 저널 <출애굽기 편> 출시!",
+      "url": "https://blog.naver.com/gomtinghouse/224417071037",
+      "publishedAt": "2026-09-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224409965380": {
+      "type": "blog",
+      "title": "[새언약칼럼] 창세전 언약에 담긴 하나님의 조건없는 사랑 (배신할 걸 알면서도 우리를 낳으신 이유)",
+      "url": "https://blog.naver.com/gomtinghouse/224409965380",
+      "publishedAt": "2026-09-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224401877544": {
+      "type": "blog",
+      "title": "[새언약칼럼] 언약을 알아야 하나님의 사랑이 열려요!",
+      "url": "https://blog.naver.com/gomtinghouse/224401877544",
+      "publishedAt": "2026-09-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224389684348": {
+      "type": "blog",
+      "title": "📮카이로스 저널 <마태복음 편> 출시!",
+      "url": "https://blog.naver.com/gomtinghouse/224389684348",
+      "publishedAt": "2026-08-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224386667580": {
+      "type": "blog",
+      "title": "[새언약칼럼] 새언약, 새하늘과새땅 - 정통교회가 되찾아와야 할 복음!",
+      "url": "https://blog.naver.com/gomtinghouse/224386667580",
+      "publishedAt": "2026-08-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224380297958": {
+      "type": "blog",
+      "title": "[새언약칼럼] 사탄은 왜 교만해졌을까? (이걸 알면 영적 전투가 다르게 보입니다)",
+      "url": "https://blog.naver.com/gomtinghouse/224380297958",
+      "publishedAt": "2026-08-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224372734321": {
+      "type": "blog",
+      "title": "[새언약칼럼] 신학책 100권보다 강력한 한 단어! (이 단어 하나로 삼위일체가 바로 풀리다!)",
+      "url": "https://blog.naver.com/gomtinghouse/224372734321",
+      "publishedAt": "2026-08-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224366604047": {
+      "type": "blog",
+      "title": "[새언약칼럼] 30년 신앙 여정 끝에 도달한 단 하나의 문장",
+      "url": "https://blog.naver.com/gomtinghouse/224366604047",
+      "publishedAt": "2026-08-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224359467186": {
+      "type": "blog",
+      "title": "📮카이로스 저널 출시 및 커뮤니티 운영 공지!",
+      "url": "https://blog.naver.com/gomtinghouse/224359467186",
+      "publishedAt": "2026-07-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224353938964": {
+      "type": "blog",
+      "title": "카이로스 저널 커뮤니티 운영관련 공지",
+      "url": "https://blog.naver.com/gomtinghouse/224353938964",
+      "publishedAt": "2026-07-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224347638946": {
+      "type": "blog",
+      "title": "[카이로스 저널 무료샘플 출시] 설문에 꼭 참여해주세요.",
+      "url": "https://blog.naver.com/gomtinghouse/224347638946",
+      "publishedAt": "2026-07-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224345862667": {
+      "type": "blog",
+      "title": "[피아노소품] 주님과 같이",
+      "url": "https://blog.naver.com/gomtinghouse/224345862667",
+      "publishedAt": "2026-07-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224343865174": {
+      "type": "blog",
+      "title": "[아가페아카이브] 시스템을 바꾸면 아가페 사랑이 흐릅니다!!",
+      "url": "https://blog.naver.com/gomtinghouse/224343865174",
+      "publishedAt": "2026-07-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224321834597": {
+      "type": "blog",
+      "title": "[아가페아카이브] 하나님의 반어법 (구약의 하나님이 여전히 두려우신가요?)",
+      "url": "https://blog.naver.com/gomtinghouse/224321834597",
+      "publishedAt": "2026-06-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224315287771": {
+      "type": "blog",
+      "title": "[아가페아카이브] 크리스천이 나를 사랑하는 것, 죄인가요?",
+      "url": "https://blog.naver.com/gomtinghouse/224315287771",
+      "publishedAt": "2026-06-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224307784868": {
+      "type": "blog",
+      "title": "[아가페아카이브] 영적 전투의 본질을 제대로 이해하면 백전백승!!",
+      "url": "https://blog.naver.com/gomtinghouse/224307784868",
+      "publishedAt": "2026-06-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224301366453": {
+      "type": "blog",
+      "title": "[아가페아카이브] 지독한 죄책감의 굴레를 단번에 끊어내는 '존재'의 비밀 (더 이상 자책하지 마세요)",
+      "url": "https://blog.naver.com/gomtinghouse/224301366453",
+      "publishedAt": "2026-05-31",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224294386927": {
+      "type": "blog",
+      "title": "[아가페아카이브] 성령께서 주도하시는 '새 언약 말씀묵상' 가이드 (말씀묵상, 내가 하는 것이 아닙니다!)",
+      "url": "https://blog.naver.com/gomtinghouse/224294386927",
+      "publishedAt": "2026-05-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224287927007": {
+      "type": "blog",
+      "title": "[아가페아카이브] 구걸하지 말고, 선포하세요!(새 언약 안의 기도)",
+      "url": "https://blog.naver.com/gomtinghouse/224287927007",
+      "publishedAt": "2026-05-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224280676597": {
+      "type": "blog",
+      "title": "[아가페아카이브] 아가페로 종결짓는 <구원의 확신>",
+      "url": "https://blog.naver.com/gomtinghouse/224280676597",
+      "publishedAt": "2026-05-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224273270503": {
+      "type": "blog",
+      "title": "[아가페아카이브]믿음의 주체는 나일까?하나님일까?",
+      "url": "https://blog.naver.com/gomtinghouse/224273270503",
+      "publishedAt": "2026-05-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224264811885": {
+      "type": "blog",
+      "title": "[아가페아카이브] 삼위일체를 설명하는 가장 탁월한 비유 ('영화촬영 드림팀'이라고?)",
+      "url": "https://blog.naver.com/gomtinghouse/224264811885",
+      "publishedAt": "2026-04-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224257633657": {
+      "type": "blog",
+      "title": "[아가페아카이브] 아가페신정론 (지금껏 존재했던 모든 신정론의 종결판!)",
+      "url": "https://blog.naver.com/gomtinghouse/224257633657",
+      "publishedAt": "2026-04-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224254012799": {
+      "type": "blog",
+      "title": "[뮤직비디오] 숯 불 (베드로의 눈물로 쓴 회복의 노래)",
+      "url": "https://blog.naver.com/gomtinghouse/224254012799",
+      "publishedAt": "2026-04-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224248825050": {
+      "type": "blog",
+      "title": "[아가페아카이브] 아내를 잃고 지른 비명, C.S. 루이스가 헤아려 본 슬픔",
+      "url": "https://blog.naver.com/gomtinghouse/224248825050",
+      "publishedAt": "2026-04-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224240595170": {
+      "type": "blog",
+      "title": "[아가페아카이브] 하나님이 정말 선하시다면, 왜 세상엔 고통이 존재할까? (C.S. 루이스의 답변)",
+      "url": "https://blog.naver.com/gomtinghouse/224240595170",
+      "publishedAt": "2026-04-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224232351709": {
+      "type": "blog",
+      "title": "[아가페아카이브] '용서받은 죄인'이 아닌 '완전케 된 의인'- 창세이래 한번도 존재하지 않았던 새 피조물",
+      "url": "https://blog.naver.com/gomtinghouse/224232351709",
+      "publishedAt": "2026-03-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224232346772": {
+      "type": "blog",
+      "title": "[아가페아카이브] 새 언약에 담긴 무시무시한 사랑 (모든 유튜브 영상들 중 사탄이 가장 싫어할 영상)",
+      "url": "https://blog.naver.com/gomtinghouse/224232346772",
+      "publishedAt": "2026-03-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224225403584": {
+      "type": "blog",
+      "title": "📮하늘우체통 뉴스레터를 시작합니다.",
+      "url": "https://blog.naver.com/gomtinghouse/224225403584",
+      "publishedAt": "2026-03-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224223694796": {
+      "type": "blog",
+      "title": "하늘우체통 크티샵 오픈! 전 품목 50% 감사 이벤트 진행합니다 🌿",
+      "url": "https://blog.naver.com/gomtinghouse/224223694796",
+      "publishedAt": "2026-03-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224216355062": {
+      "type": "blog",
+      "title": "[아가페아카이브] 하나님은 당신을 창조하기 전, 이미 죽기로 결단하셨습니다 🩸(성경의 7대언약)",
+      "url": "https://blog.naver.com/gomtinghouse/224216355062",
+      "publishedAt": "2026-03-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224212732416": {
+      "type": "blog",
+      "title": "[고난주간/부활절] 10% 할인이벤트 & 신상 필사노트 출시",
+      "url": "https://blog.naver.com/gomtinghouse/224212732416",
+      "publishedAt": "2026-03-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224208466906": {
+      "type": "blog",
+      "title": "[아가페아카이브] 왜 언약이었나? 사탄의 외통수를 박살 낸 단 하나의 전략",
+      "url": "https://blog.naver.com/gomtinghouse/224208466906",
+      "publishedAt": "2026-03-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224199870330": {
+      "type": "blog",
+      "title": "[아가페아카이브] 영,혼,몸의 비밀 => 내가 이런 존재였다고? 천사들도 질투할만한 존귀한 '나'",
+      "url": "https://blog.naver.com/gomtinghouse/224199870330",
+      "publishedAt": "2026-03-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224198886203": {
+      "type": "blog",
+      "title": "조건과 무조건, 두 세계관의 갈림길에서... (창50장)",
+      "url": "https://blog.naver.com/gomtinghouse/224198886203",
+      "publishedAt": "2026-02-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224197569983": {
+      "type": "blog",
+      "title": "사망 신고 (창49장)",
+      "url": "https://blog.naver.com/gomtinghouse/224197569983",
+      "publishedAt": "2026-02-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224196237894": {
+      "type": "blog",
+      "title": "낮은 곳으로 흐르는 파격적인 은혜 (창48장)",
+      "url": "https://blog.naver.com/gomtinghouse/224196237894",
+      "publishedAt": "2026-02-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224194901614": {
+      "type": "blog",
+      "title": "하나님 나라의 확장 원리 - 완전한 항복 (창47장)",
+      "url": "https://blog.naver.com/gomtinghouse/224194901614",
+      "publishedAt": "2026-02-25",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224193643728": {
+      "type": "blog",
+      "title": "하나님의 '결재'를 기다리는 신앙 (창46장)",
+      "url": "https://blog.naver.com/gomtinghouse/224193643728",
+      "publishedAt": "2026-02-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224192161787": {
+      "type": "blog",
+      "title": "인과응보의 감옥인가? 아가페의 바다인가? (창45장)",
+      "url": "https://blog.naver.com/gomtinghouse/224192161787",
+      "publishedAt": "2026-02-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224191415749": {
+      "type": "blog",
+      "title": "[아가페아카이브] 기독교인의 가장 큰 착각, \"하나님은 사랑이 많으신 분?\" | 조건 없는 아가페의 본질",
+      "url": "https://blog.naver.com/gomtinghouse/224191415749",
+      "publishedAt": "2026-02-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224190464338": {
+      "type": "blog",
+      "title": "베냐민의 눈 앞에 펼쳐진 복음의 진리 (창44장)",
+      "url": "https://blog.naver.com/gomtinghouse/224190464338",
+      "publishedAt": "2026-02-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224188926423": {
+      "type": "blog",
+      "title": "요셉 이야기의 진짜 주인공 (창43장)",
+      "url": "https://blog.naver.com/gomtinghouse/224188926423",
+      "publishedAt": "2026-02-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224187682004": {
+      "type": "blog",
+      "title": "하나됨을 위한 해산의 고통 (창42장)",
+      "url": "https://blog.naver.com/gomtinghouse/224187682004",
+      "publishedAt": "2026-02-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224186346228": {
+      "type": "blog",
+      "title": "언약 백성을 만들어 가시는 하나님의 큰 그림 (창41장)",
+      "url": "https://blog.naver.com/gomtinghouse/224186346228",
+      "publishedAt": "2026-02-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224186017888": {
+      "type": "blog",
+      "title": "침묵 속에서 이루어지는 하나님의 역사 (창40장)",
+      "url": "https://blog.naver.com/gomtinghouse/224186017888",
+      "publishedAt": "2026-02-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224185185801": {
+      "type": "blog",
+      "title": "그리스도와 연합된 자의식으로 사는 삶 (창39장)",
+      "url": "https://blog.naver.com/gomtinghouse/224185185801",
+      "publishedAt": "2026-02-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224184421989": {
+      "type": "blog",
+      "title": "[아가페아카이브] 왜 천사가 타락하여 마귀가 되었는가?",
+      "url": "https://blog.naver.com/gomtinghouse/224184421989",
+      "publishedAt": "2026-02-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224183422172": {
+      "type": "blog",
+      "title": "메시아의 계보로 유다가 택함받은 이유 (창38장)",
+      "url": "https://blog.naver.com/gomtinghouse/224183422172",
+      "publishedAt": "2026-02-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224183400404": {
+      "type": "blog",
+      "title": "하나님만이 풀 수 있는 뒤엉킨 실타래 (창37장)",
+      "url": "https://blog.naver.com/gomtinghouse/224183400404",
+      "publishedAt": "2026-02-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224180947837": {
+      "type": "blog",
+      "title": "족보를 초월하여 흐르는 아가페 사랑 (창36장)",
+      "url": "https://blog.naver.com/gomtinghouse/224180947837",
+      "publishedAt": "2026-02-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224179515981": {
+      "type": "blog",
+      "title": "너는 한 번도 야곱이었던 적이 없다, 나의 이스라엘아 (창35장)",
+      "url": "https://blog.naver.com/gomtinghouse/224179515981",
+      "publishedAt": "2026-02-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224178227489": {
+      "type": "blog",
+      "title": "다시 원점으로 (34장)",
+      "url": "https://blog.naver.com/gomtinghouse/224178227489",
+      "publishedAt": "2026-02-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224178175016": {
+      "type": "blog",
+      "title": "개떡같은 삶을 찰떡같이 빚으시는 사랑 (창33장)",
+      "url": "https://blog.naver.com/gomtinghouse/224178175016",
+      "publishedAt": "2026-02-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224175983546": {
+      "type": "blog",
+      "title": "[아가페아카이브] 하나님은 사랑이신데, 왜 지옥이 있는거죠?",
+      "url": "https://blog.naver.com/gomtinghouse/224175983546",
+      "publishedAt": "2026-02-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224174782074": {
+      "type": "blog",
+      "title": "완전한 굴복 (창32장)",
+      "url": "https://blog.naver.com/gomtinghouse/224174782074",
+      "publishedAt": "2026-02-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224173484776": {
+      "type": "blog",
+      "title": "하나님께서 우리의 삶에 개입하시는 강력한 명분 - 언약 (창31장)",
+      "url": "https://blog.naver.com/gomtinghouse/224173484776",
+      "publishedAt": "2026-02-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224172180159": {
+      "type": "blog",
+      "title": "괜찮다, 다 알고 불렀단다 (창30장)",
+      "url": "https://blog.naver.com/gomtinghouse/224172180159",
+      "publishedAt": "2026-02-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224170936788": {
+      "type": "blog",
+      "title": "결핍이 찬송이 되기까지... (창29장)",
+      "url": "https://blog.naver.com/gomtinghouse/224170936788",
+      "publishedAt": "2026-02-04",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224169563350": {
+      "type": "blog",
+      "title": "조건부 서원조차 기쁘게 받으시는 하나님 (창28장)",
+      "url": "https://blog.naver.com/gomtinghouse/224169563350",
+      "publishedAt": "2026-02-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224168228618": {
+      "type": "blog",
+      "title": "위대한 시나리오 작가이신 하나님 (창27장)",
+      "url": "https://blog.naver.com/gomtinghouse/224168228618",
+      "publishedAt": "2026-02-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224166230727": {
+      "type": "blog",
+      "title": "과거의 믿음이 오늘을 대신할 수 없다 (창26장)",
+      "url": "https://blog.naver.com/gomtinghouse/224166230727",
+      "publishedAt": "2026-01-31",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224164917122": {
+      "type": "blog",
+      "title": "나를 바라보시는 하나님의 시선 (창25장)",
+      "url": "https://blog.naver.com/gomtinghouse/224164917122",
+      "publishedAt": "2026-01-30",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224163582337": {
+      "type": "blog",
+      "title": "원수(대적)의 성 문을 얻으리라! (창24:28-67)",
+      "url": "https://blog.naver.com/gomtinghouse/224163582337",
+      "publishedAt": "2026-01-29",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224162354311": {
+      "type": "blog",
+      "title": "사랑의 통로로 부름받은 신부의 영성 (창24:1-27)",
+      "url": "https://blog.naver.com/gomtinghouse/224162354311",
+      "publishedAt": "2026-01-28",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224160965521": {
+      "type": "blog",
+      "title": "내 안의 막벨라 굴 - 보혈로 산 사랑의 거점 (창23장)",
+      "url": "https://blog.naver.com/gomtinghouse/224160965521",
+      "publishedAt": "2026-01-27",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224159667807": {
+      "type": "blog",
+      "title": "대적의 성문을 취하는 아가페의 반격 (창22장)",
+      "url": "https://blog.naver.com/gomtinghouse/224159667807",
+      "publishedAt": "2026-01-26",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224157809295": {
+      "type": "blog",
+      "title": "열국의 부모를 빚어가시는 하나님의 열심 (창21장)",
+      "url": "https://blog.naver.com/gomtinghouse/224157809295",
+      "publishedAt": "2026-01-24",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224156572984": {
+      "type": "blog",
+      "title": "자격과 윤리를 초월한 언약적 사랑 (창20장)",
+      "url": "https://blog.naver.com/gomtinghouse/224156572984",
+      "publishedAt": "2026-01-23",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224155349728": {
+      "type": "blog",
+      "title": "롯과 그의 가족을 향한 하나님의 집요한 사랑 (창19장)",
+      "url": "https://blog.naver.com/gomtinghouse/224155349728",
+      "publishedAt": "2026-01-22",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224154054707": {
+      "type": "blog",
+      "title": "중보기도에 헌신할 수 밖에 없는 이유 (창18장)",
+      "url": "https://blog.naver.com/gomtinghouse/224154054707",
+      "publishedAt": "2026-01-21",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224153561683": {
+      "type": "blog",
+      "title": "[사순절이벤트] 올해 사순절은 하늘우체통 컨텐츠로!",
+      "url": "https://blog.naver.com/gomtinghouse/224153561683",
+      "publishedAt": "2026-01-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224152750966": {
+      "type": "blog",
+      "title": "하나님의 믿음 (창17장)",
+      "url": "https://blog.naver.com/gomtinghouse/224152750966",
+      "publishedAt": "2026-01-20",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224151423991": {
+      "type": "blog",
+      "title": "종교와 이념을 초월한 하나님의 사랑 (창16장)",
+      "url": "https://blog.naver.com/gomtinghouse/224151423991",
+      "publishedAt": "2026-01-19",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224150582393": {
+      "type": "blog",
+      "title": "[아가페아카이브] 사랑으로 읽는 신구약 66권 통독가이드",
+      "url": "https://blog.naver.com/gomtinghouse/224150582393",
+      "publishedAt": "2026-01-18",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224149603608": {
+      "type": "blog",
+      "title": "횃불 언약 (창15장)",
+      "url": "https://blog.naver.com/gomtinghouse/224149603608",
+      "publishedAt": "2026-01-17",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224148372321": {
+      "type": "blog",
+      "title": "아브람을 빚어가시는 하나님의 사랑 (창14장)",
+      "url": "https://blog.naver.com/gomtinghouse/224148372321",
+      "publishedAt": "2026-01-16",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224147097991": {
+      "type": "blog",
+      "title": "롯이 아브람을 떠난 후에... (창13장)",
+      "url": "https://blog.naver.com/gomtinghouse/224147097991",
+      "publishedAt": "2026-01-15",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224145777776": {
+      "type": "blog",
+      "title": "우리의 믿음을 만들어가시는 하나님의 열심 (창12장)",
+      "url": "https://blog.naver.com/gomtinghouse/224145777776",
+      "publishedAt": "2026-01-14",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224145246479": {
+      "type": "blog",
+      "title": "[할인이벤트] 하늘우체통 절판예정상품 50%파격세일전",
+      "url": "https://blog.naver.com/gomtinghouse/224145246479",
+      "publishedAt": "2026-01-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224144423590": {
+      "type": "blog",
+      "title": "바벨탑에 담긴 사탄의 세계관 (창11장)",
+      "url": "https://blog.naver.com/gomtinghouse/224144423590",
+      "publishedAt": "2026-01-13",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224143118936": {
+      "type": "blog",
+      "title": "홍수 이후 전개되는 두 개의 물줄기 (창10장)",
+      "url": "https://blog.naver.com/gomtinghouse/224143118936",
+      "publishedAt": "2026-01-12",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224142211906": {
+      "type": "blog",
+      "title": "[아가페아카이브] 하나님은 왜 구약에서 그렇게 무서웠을까? (하나님의 사랑에 대한 인식의 변천사)",
+      "url": "https://blog.naver.com/gomtinghouse/224142211906",
+      "publishedAt": "2026-01-11",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224141263284": {
+      "type": "blog",
+      "title": "노아 언약 (창9장)",
+      "url": "https://blog.naver.com/gomtinghouse/224141263284",
+      "publishedAt": "2026-01-10",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224139974431": {
+      "type": "blog",
+      "title": "비둘기의 영성으로 살게 하소서 (창8장)",
+      "url": "https://blog.naver.com/gomtinghouse/224139974431",
+      "publishedAt": "2026-01-09",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224139102962": {
+      "type": "blog",
+      "title": "[신상품출시] 하늘우체통 <디지털 감사일기> 굿노트템플릿 출시!",
+      "url": "https://blog.naver.com/gomtinghouse/224139102962",
+      "publishedAt": "2026-01-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "non_theological"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224138644454": {
+      "type": "blog",
+      "title": "회개의 대홍수 (창7장)",
+      "url": "https://blog.naver.com/gomtinghouse/224138644454",
+      "publishedAt": "2026-01-08",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224137231954": {
+      "type": "blog",
+      "title": "홍수 속에 감추어진 하나님의 눈물 (창6장)",
+      "url": "https://blog.naver.com/gomtinghouse/224137231954",
+      "publishedAt": "2026-01-07",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224135873269": {
+      "type": "blog",
+      "title": "죽음의 공식을 깨뜨린 아가페 (창5장)",
+      "url": "https://blog.naver.com/gomtinghouse/224135873269",
+      "publishedAt": "2026-01-06",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224134426676": {
+      "type": "blog",
+      "title": "하나님은 왜 가인의 제사를 거절하셨을까? (창4장)",
+      "url": "https://blog.naver.com/gomtinghouse/224134426676",
+      "publishedAt": "2026-01-05",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224132448773": {
+      "type": "blog",
+      "title": "타락의 현장에서 빛나는 하나님의 사랑 (창3장)",
+      "url": "https://blog.naver.com/gomtinghouse/224132448773",
+      "publishedAt": "2026-01-03",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224130528813": {
+      "type": "blog",
+      "title": "하나님이 인간을 흙으로 만드신 이유 (창2장)",
+      "url": "https://blog.naver.com/gomtinghouse/224130528813",
+      "publishedAt": "2026-01-02",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224130093732": {
+      "type": "blog",
+      "title": "하나님의 기쁨으로 시작하는 한 해 (창1장)",
+      "url": "https://blog.naver.com/gomtinghouse/224130093732",
+      "publishedAt": "2026-01-01",
+      "processedAt": "2026-12-19T01:16:00+09:00",
+      "qaIds": [],
+      "skippedReason": "overlap_with_youtube_2026"
+    }
+  }
+}
