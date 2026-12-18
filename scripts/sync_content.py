@@ -77,11 +77,10 @@ SYSTEM_PROMPT = """너는 윤홍진 선교사(하늘우체통TV)의 '아가페 �
    - ecclesiology (교회론: 아가페 공동체, 그리스도의 몸 된 교회의 본질)
    - eschatology (종말론: 이미 임한 하나님 나라, 두려움 없는 완성의 소망)
 6. 추출 개수: 일반 묵상/글은 1~2개를 추출하고, '아가페 아카이브'·'새언약 칼럼' 등 분량이 긴 심층 콘텐츠(5,000자 이상)는 중요한 고유 개념·비유·소주제(예: 하나님의 반어법, 슬픈 허용, 옹알이 교육법 등)가 빠지지 않도록 **2~4개의 세부 Q&A**로 나누어 추출한다. 만약 순수 공지/찬양 연주(B/G)/일상 인사 등으로 신학적 문답을 추출할 근거가 부족하면 `qaItems`를 빈 배열 `[]`로 반환한다.
-7. 검토 플래그(needsReview):
-   - 카테고리 판별이 애매하거나
-   - 기존 아카이브에 드문 새/민감한 주제가 등장했거나
-   - 원문이 짧거나(예: 자막 없이 설명만 존재) 근거가 다소 약한 경우
-   반드시 `needsReview: true`와 구체적인 `reviewReason`을 남겨라.
+7. 품질 필터링 및 검토 플래그(needsReview):
+   - 유튜브 설명문만 있더라도 신학적 논지가 명확하고 충분히 충실하면 정상 Q&A로 추출하고 `needsReview: false`로 둔다.
+   - 만약 원문이 너무 빈약해 근거 있는 Q&A를 만들기 어렵거나(순수 홍보/짧은 인사/자막·설명 모두 부족), 억지로 추측해야 하는 경우라면 억지로 만들지 말고 `qaItems`를 빈 배열 `[]`로 반환한다.
+   - 오직 원문 내부에 명백한 장절 오타·모순이 있거나 8대 카테고리 어디에도 정말 애매하게 걸치는 예외적인 경우에만 `needsReview: true`와 짧은 `reviewReason`을 남긴다.
 
 [출력 JSON 스키마]
 {
@@ -333,11 +332,7 @@ def extract_qa_with_gemini(
 
     client = genai.Client(api_key=api_key)
     truncated_body = item.body[:28000]
-    transcript_note = (
-        ""
-        if item.has_transcript
-        else "\n(주의: 유튜브 자막을 가져오지 못해 설명문만 포함되었습니다. 근거가 충분하면 needsReview: true로 표시하세요.)"
-    )
+    transcript_note = ""
     user_prompt = (
         f"출처 유형: {'유튜브 영상' if item.source_type == 'youtube' else '네이버 블로그 글'}\n"
         f"제목: {item.title}\n"
@@ -386,9 +381,9 @@ def extract_qa_with_gemini(
 def next_qa_id(category_id: str, existing_ids: set[str]) -> str:
     prefix = CATEGORY_PREFIX.get(category_id, "qa")
     idx = 1
-    while f"{prefix}-{idx:02d}" in existing_ids:
+    while f"{prefix}-{idx:03d}" in existing_ids or f"{prefix}-{idx:02d}" in existing_ids:
         idx += 1
-    new_id = f"{prefix}-{idx:02d}"
+    new_id = f"{prefix}-{idx:03d}"
     existing_ids.add(new_id)
     return new_id
 
@@ -484,7 +479,8 @@ def main() -> int:
 
     for content in new_candidates[: args.max_items]:
         print(f"  -> 처리 중: [{content.source_type}] {content.title}")
-        if len(content.body.strip()) < 80:
+        min_body_len = 150 if not content.has_transcript else 80
+        if len(content.body.strip()) < min_body_len:
             print("     본문이 너무 짧아 건너뜁니다 (processed로 기록).")
             processed_map[content.key] = {
                 "type": content.source_type,
@@ -516,10 +512,6 @@ def main() -> int:
                 cat_id = "prolegomena"
                 needs_review = True
                 review_reason = (review_reason + " / 카테고리 자동 보정 필요").strip(" /")
-
-            if not content.has_transcript:
-                needs_review = True
-                review_reason = (review_reason + " / 유튜브 자막 미수집(설명문 기반)").strip(" /")
 
             question = str(raw_qa.get("question", "")).strip()
             summary = str(raw_qa.get("summary", "")).strip()

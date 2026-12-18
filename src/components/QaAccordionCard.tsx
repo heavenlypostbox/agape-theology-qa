@@ -17,6 +17,7 @@ interface QaAccordionCardProps {
   category?: TheologyCategory;
   isOpen: boolean;
   isNew: boolean;
+  showReviewBadge?: boolean;
   onToggle: () => void;
   onKeywordClick: (keyword: string) => void;
 }
@@ -26,6 +27,7 @@ export default function QaAccordionCard({
   category,
   isOpen,
   isNew,
+  showReviewBadge = false,
   onToggle,
   onKeywordClick,
 }: QaAccordionCardProps) {
@@ -63,7 +65,7 @@ export default function QaAccordionCard({
                   신규 추가됨
                 </span>
               )}
-              {item.needsReview && (
+              {showReviewBadge && item.needsReview && (
                 <span
                   className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-[11px] font-medium text-amber-800"
                   title={item.reviewReason || "카테고리 또는 내용 검토가 필요합니다."}
@@ -115,8 +117,8 @@ export default function QaAccordionCard({
       >
         <div className="overflow-hidden">
           <div className="border-t border-skysoft-100 px-5 pb-6 pt-5 sm:px-6">
-            {/* Review reason notice when flagged */}
-            {item.needsReview && item.reviewReason && (
+            {/* Review reason notice when flagged (admin mode only) */}
+            {showReviewBadge && item.needsReview && item.reviewReason && (
               <div className="mb-4 flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50/90 px-4 py-3 text-xs leading-relaxed text-amber-900">
                 <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
                 <span>

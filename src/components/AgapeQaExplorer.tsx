@@ -50,11 +50,18 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
   );
   const [onlyNew, setOnlyNew] = useState(false);
   const [onlyNeedsReview, setOnlyNeedsReview] = useState(false);
+  const [isAdminMode, setIsAdminMode] = useState(false);
   const [openIds, setOpenIds] = useState<Record<string, boolean>>({});
   const [visibleCount, setVisibleCount] = useState(24);
   const [savedQuestions, setSavedQuestions] = useState<string[]>([]);
 
   useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("admin") === "1") setIsAdminMode(true);
+    } catch {
+      // Ignore URL errors
+    }
     try {
       const raw = window.localStorage.getItem(SAVED_QUESTIONS_KEY);
       if (raw) {
@@ -238,7 +245,7 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
               </button>
             )}
 
-            {needsReviewCount > 0 && (
+            {isAdminMode && needsReviewCount > 0 && (
               <button
                 type="button"
                 onClick={() => setOnlyNeedsReview((v) => !v)}
@@ -272,6 +279,7 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
                 category={categoryMap.get(item.categoryId)}
                 isOpen={Boolean(openIds[item.id])}
                 isNew={newItemIds.has(item.id)}
+                showReviewBadge={isAdminMode}
                 onToggle={() => toggleItem(item.id)}
                 onKeywordClick={handleKeywordClick}
               />

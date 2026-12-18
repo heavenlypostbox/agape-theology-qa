@@ -118,8 +118,7 @@
       "publishedAt": "2026-12-18",
       "addedAt": "2026-12-19T03:33:53+09:00",
       "updatedAt": "2026-12-19",
-      "needsReview": true,
-      "reviewReason": "유튜브 자막 없이 설명문만 제공된 단문 콘텐츠이므로, 신학적 맥락의 깊이 확인을 위해 검토가 필요합니다. / 유튜브 자막 미수집(설명문 기반)"
+      "needsReview": false
     },
     {
       "id": "sot-33",
@@ -155,8 +154,7 @@
       "publishedAt": "2026-12-17",
       "addedAt": "2026-12-19T03:33:53+09:00",
       "updatedAt": "2026-12-19",
-      "needsReview": true,
-      "reviewReason": "유튜브 자막 없이 설명문만 포함되어 있어 원문의 분량이 짧고 구체적 근거가 제한적이므로 검토가 필요합니다. / 유튜브 자막 미수집(설명문 기반)"
+      "needsReview": false
     },
     {
       "id": "esc-03",
