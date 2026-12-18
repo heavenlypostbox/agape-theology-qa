@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-19T04:37:16+09:00"
+    "lastUpdated": "2026-12-19T05:26:44+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4565,6 +4565,61 @@
       "qaIds": [
         "theo-085",
         "pneu-042"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224522358720": {
+      "type": "blog",
+      "title": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+      "url": "https://blog.naver.com/gomtinghouse/224522358720",
+      "publishedAt": "2026-12-19",
+      "processedAt": "2026-12-19T05:26:44+09:00",
+      "qaIds": [
+        "esc-026",
+        "esc-027",
+        "theo-086"
+      ]
+    },
+    "youtube:PNjaneI8nRw": {
+      "type": "youtube",
+      "title": "행위가 아니라 존재로 사랑받는 새 언약의 비밀 (마태복음 7:15-29) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=PNjaneI8nRw",
+      "publishedAt": "2026-12-19",
+      "processedAt": "2026-12-19T05:26:44+09:00",
+      "qaIds": [
+        "sot-133",
+        "anth-070"
+      ]
+    },
+    "youtube:z49NWbwN0kM": {
+      "type": "youtube",
+      "title": "완벽히 지키려 애쓰지 않아도 되는 이유, 예수님이 다 이루신 은혜 (마태복음 5:27-48) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=z49NWbwN0kM",
+      "publishedAt": "2026-12-15",
+      "processedAt": "2026-12-19T05:26:44+09:00",
+      "qaIds": [
+        "sot-134"
+      ]
+    },
+    "youtube:rEpVeimawqo": {
+      "type": "youtube",
+      "title": "대림절 묵상 제16일 | 곁에서 동행한 제자들보다 더 큰 복, 우리 안에 내주하시는 성령의 은혜",
+      "url": "https://www.youtube.com/watch?v=rEpVeimawqo",
+      "publishedAt": "2026-12-14",
+      "processedAt": "2026-12-19T05:26:44+09:00",
+      "qaIds": [
+        "pneu-043",
+        "ecc-047"
+      ]
+    },
+    "youtube:9jgFbczIb-w": {
+      "type": "youtube",
+      "title": "팔복에 담긴 그리스도의 심장과 새 언약의 놀라운 비밀 (마태복음 5:1-26) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=9jgFbczIb-w",
+      "publishedAt": "2026-12-14",
+      "processedAt": "2026-12-19T05:26:44+09:00",
+      "qaIds": [
+        "pro-043",
+        "pneu-044"
       ]
     }
   }

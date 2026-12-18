@@ -20,7 +20,7 @@
     ],
     "sourcePolicyNote": "모든 답변 본문은 2026년 이후 하늘우체통TV 유튜브 대본 및 네이버 블로그(gomtinghouse) 원문을 근거로 작성·지속 업데이트되며, 외부 신학자·교회사 인용은 보조 인용구(subQuote)로만 제한합니다.",
     "lastUpdated": "2026-12-19",
-    "lastSyncedAt": "2026-12-19T04:37:16+09:00",
+    "lastSyncedAt": "2026-12-19T05:26:44+09:00",
     "newBadgeDays": 7
   },
   "categories": [
@@ -82,6 +82,371 @@
     }
   ],
   "items": [
+    {
+      "id": "esc-026",
+      "categoryId": "eschatology",
+      "category": "종말론",
+      "question": "구약의 가을절기(나팔절, 속죄일, 장막절)는 오늘날 우리에게 어떤 의미가 있나요?",
+      "summary": "이스라엘의 가을절기는 장차 예수 그리스도의 재림과 구원의 완성을 예표하며, 성도가 마지막 때에 하나님의 타임라인을 품고 살아가야 함을 보여줍니다.",
+      "answerParagraphs": [
+        "민수기 29장에 기록된 가을절기인 나팔절, 속죄일, 장막절은 장차 예수 그리스도의 재림과 구원의 완성을 예표하는 절기입니다.",
+        "나팔절은 마지막 나팔 소리와 함께 잠든 영혼을 깨우는 그리스도의 재림을, 속죄일은 최종적인 회개와 정결을, 장막절은 하나님이 사람들과 영원히 함께 거하시는 새 하늘과 새 땅의 안식을 바라보게 합니다.",
+        "광야를 지나 영원한 본향에 들어갈 백성이라면 눈앞의 현실이 아니라 마침내 완성될 하나님 나라의 타임라인을 품고 살아가야 합니다."
+      ],
+      "scriptures": [
+        "민수기 29:12-40"
+      ],
+      "keywords": [
+        "가을절기",
+        "재림",
+        "하나님 나라"
+      ],
+      "sources": [
+        {
+          "type": "blog",
+          "year": 2026,
+          "series": "민수기",
+          "title": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+          "url": "https://blog.naver.com/gomtinghouse/224522358720"
+        }
+      ],
+      "sourceTitle": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+      "sourceUrl": "https://blog.naver.com/gomtinghouse/224522358720",
+      "publishedAt": "2026-12-19",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "esc-027",
+      "categoryId": "eschatology",
+      "category": "종말론",
+      "question": "봄절기와 가을절기 사이의 '교회 시대'는 구속사에서 어떤 의미를 가지나요?",
+      "summary": "봄절기와 가을절기 사이의 약 4개월 공백기는 복음이 온 열방으로 전파되는 은혜의 성령 시대이자, 주님의 재림을 앞둔 시점입니다.",
+      "answerParagraphs": [
+        "성경의 일곱 절기는 예수 그리스도의 초림과 재림을 잇는 거대한 구속사의 설계도입니다. 유월절, 무교절, 초실절, 오순절의 봄절기는 초림으로 이미 성취되었습니다.",
+        "반면 나팔절, 속죄일, 장막절의 가을절기는 재림으로 완성될 예표입니다.",
+        "봄절기의 마지막인 오순절과 가을절기의 시작인 나팔절 사이에는 약 4개월의 공백기가 존재하며, 이는 오늘날 우리가 살아가고 있는 성령 시대이자 복음이 온 열방으로 전파되는 은혜의 시기입니다. 현재 인류는 이 공백기의 끝자락에서 주님의 재림을 코앞에 둔 시점을 지나고 있습니다."
+      ],
+      "scriptures": [
+        "민수기 29:12"
+      ],
+      "keywords": [
+        "봄절기",
+        "가을절기",
+        "교회 시대",
+        "성령 시대"
+      ],
+      "sources": [
+        {
+          "type": "blog",
+          "year": 2026,
+          "series": "민수기",
+          "title": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+          "url": "https://blog.naver.com/gomtinghouse/224522358720"
+        }
+      ],
+      "sourceTitle": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+      "sourceUrl": "https://blog.naver.com/gomtinghouse/224522358720",
+      "publishedAt": "2026-12-19",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "theo-086",
+      "categoryId": "theology-proper",
+      "category": "신론",
+      "question": "기술이 급변하는 종말의 시대에 성도가 끝까지 붙들어야 할 본질은 무엇인가요?",
+      "summary": "초지능 AI 시대라 할지라도 스스로를 낮추고 십자가에서 피 흘리신 하나님의 조건 없는 아가페 사랑은 대체될 수 없으며, 성도는 이 사랑을 붙들고 흘려보내야 합니다.",
+      "answerParagraphs": [
+        "최근 AI가 인간의 지능과 노동을 대체하는 초월적인 문명의 시대를 맞이하고 있지만, 끝까지 AI가 정복할 수 없는 유일한 영역은 바로 '사랑'입니다.",
+        "아무리 AI가 감정을 흉내 내고 도덕성을 학습한다 하더라도, 오래 참고 기다리며 죄인 된 인간을 위해 자신의 생명을 내어주기까지 사랑하는 존재는 될 수 없습니다.",
+        "스스로를 낮추고 십자가에서 피 흘려 우리를 건져내신 주님의 희생과 대속의 아가페 사랑은 오직 살아 계신 하나님에게만 속한 것이며, 만물의 마지막이 가까운 때에 우리는 더욱 조건 없는 아가페 사랑을 풍성히 누리고 흘려보내야 합니다."
+      ],
+      "scriptures": [
+        "베드로전서 4:7-8"
+      ],
+      "keywords": [
+        "아가페 사랑",
+        "인공지능",
+        "하나님의 본질",
+        "마지막 때"
+      ],
+      "sources": [
+        {
+          "type": "blog",
+          "year": 2026,
+          "series": "민수기",
+          "title": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+          "url": "https://blog.naver.com/gomtinghouse/224522358720"
+        }
+      ],
+      "sourceTitle": "재림의 나팔 소리가 들리는 시대 (민29:12-40)",
+      "sourceUrl": "https://blog.naver.com/gomtinghouse/224522358720",
+      "publishedAt": "2026-12-19",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "sot-133",
+      "categoryId": "soteriology",
+      "category": "구원론",
+      "question": "행위가 아니라 존재로 사랑받는다는 것은 무슨 의미인가요?",
+      "summary": "우리는 화려한 사역이나 종교적 거래가 아니라, 행위(두잉)가 아니라 존재(비잉) 자체로 품어 주시는 하나님의 아가페 사랑으로 사랑받습니다.",
+      "answerParagraphs": [
+        "증명해야만 사랑받을 수 있다고 느끼며 지쳐 있는 이들에게 마태복음 7장 15-29절은 화려한 사역이나 기브 앤 테이크의 종교적 거래가 아닌 아가페 사랑을 보여줍니다.",
+        "하나님은 우리의 행위(두잉)를 보시고 조건적으로 사랑하시는 것이 아니라, 우리의 존재(비잉) 그 자체로 품어 주십니다.",
+        "오늘 애써 증명하려는 마음을 내려놓고, 이미 사랑받는 존재로 주님 안에 머물러 보십시오."
+      ],
+      "scriptures": [
+        "마태복음 7:15-29"
+      ],
+      "keywords": [
+        "행위",
+        "존재",
+        "아가페 사랑",
+        "새 언약"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "행위가 아니라 존재로 사랑받는 새 언약의 비밀 (마태복음 7:15-29) | 하나님의 러브레터",
+          "url": "https://www.youtube.com/watch?v=PNjaneI8nRw",
+          "videoId": "PNjaneI8nRw"
+        }
+      ],
+      "sourceTitle": "행위가 아니라 존재로 사랑받는 새 언약의 비밀 (마태복음 7:15-29) | 하나님의 러브레터",
+      "sourceUrl": "https://www.youtube.com/watch?v=PNjaneI8nRw",
+      "publishedAt": "2026-12-19",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "anth-070",
+      "categoryId": "anthropology",
+      "category": "인간론",
+      "question": "자기 의의 모래성과 은혜의 반석 위에 서는 것의 차이는 무엇인가요?",
+      "summary": "자기 의의 모래성 위에 서면 바람 앞에 흔들리지만, 십자가와 부활, 성령의 내주로 완성된 은혜의 반석 위에 설 때 진짜 자유와 안식을 누립니다.",
+      "answerParagraphs": [
+        "자기 의의 모래성 위에 서서 자신의 행위와 공로를 증명하려 할 때 우리는 삶의 바람 앞에서 쉽게 흔들리게 됩니다.",
+        "그러나 십자가와 부활, 그리고 성령의 내주로 이미 완성된 은혜의 반석 위에 설 때, 우리는 비로소 진짜 자유와 깊은 안식을 누리게 됩니다."
+      ],
+      "scriptures": [
+        "마태복음 7:24-27"
+      ],
+      "keywords": [
+        "자기 의",
+        "모래성",
+        "은혜의 반석",
+        "자유와 안식"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "행위가 아니라 존재로 사랑받는 새 언약의 비밀 (마태복음 7:15-29) | 하나님의 러브레터",
+          "url": "https://www.youtube.com/watch?v=PNjaneI8nRw",
+          "videoId": "PNjaneI8nRw"
+        }
+      ],
+      "sourceTitle": "행위가 아니라 존재로 사랑받는 새 언약의 비밀 (마태복음 7:15-29) | 하나님의 러브레터",
+      "sourceUrl": "https://www.youtube.com/watch?v=PNjaneI8nRw",
+      "publishedAt": "2026-12-19",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "sot-134",
+      "categoryId": "soteriology",
+      "category": "구원론",
+      "question": "산상수훈의 높은 계명들이 우리에게 절망이 아니라 해방이 되는 이유는 무엇인가요?",
+      "summary": "산상수훈의 계명들은 구원을 받기 위해 지켜야 할 조건이 아니라, 예수님께서 모든 율법을 이루시고 새 언약 안에서 우리의 새 자아를 빚으시는 약속이기 때문입니다.",
+      "answerParagraphs": [
+        "산상수훈의 넘사벽 같은 계명들 앞에서 자신의 힘으로 완벽하게 지키려 애쓰면 절망의 벽에 부딪히게 됩니다. 이는 계명을 구원받기 위한 조건이나 자격을 증명하는 수단으로 보기 때문입니다.",
+        "그러나 예수님께서 십자가에서 모든 계명을 이미 다 이루셨고, 성령으로 우리 안에 내주하신다는 새 언약의 관점에서 볼 때 이 말씀은 절망이 아니라 우리를 새롭게 빚으시는 놀라운 약속이자 자유와 해방이 됩니다.",
+        "따라서 내 힘으로 자격을 증명하려 애쓰는 자리를 내려놓고, 완성된 율법이신 주님과 한 영으로 연합하여 주의 뜻 앞에 '예' 하며 즐거이 순종하는 은혜를 누릴 수 있습니다."
+      ],
+      "scriptures": [
+        "마태복음 5:27-48"
+      ],
+      "keywords": [
+        "산상수훈",
+        "새 언약",
+        "은혜",
+        "자유와 해방",
+        "완성된 율법"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "완벽히 지키려 애쓰지 않아도 되는 이유, 예수님이 다 이루신 은혜 (마태복음 5:27-48) | 하나님의 러브레터",
+          "url": "https://www.youtube.com/watch?v=z49NWbwN0kM",
+          "videoId": "z49NWbwN0kM"
+        }
+      ],
+      "sourceTitle": "완벽히 지키려 애쓰지 않아도 되는 이유, 예수님이 다 이루신 은혜 (마태복음 5:27-48) | 하나님의 러브레터",
+      "sourceUrl": "https://www.youtube.com/watch?v=z49NWbwN0kM",
+      "publishedAt": "2026-12-15",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "pneu-043",
+      "categoryId": "pneumatology",
+      "category": "성령론",
+      "question": "예수님 곁에서 직접 걸었던 제자들보다 우리가 더 큰 복을 받았다는 것은 무슨 뜻인가요?",
+      "summary": "주님의 승천은 고아처럼 버려두신 것이 아니라, 우리 안에 내주하시는 성령님과 한 영으로 연합된 '더 좋은 것'을 주시기 위한 은혜입니다.",
+      "answerParagraphs": [
+        "예수님 곁에서 함께 걸었던 제자들이 부러울 때가 있지만, 새 언약 자녀 된 우리는 그보다 더 큰 복을 받았습니다.",
+        "주님의 승천은 우리를 고아처럼 내버려 두신 것이 아니라, '더 좋은 것'을 주시기 위한 가장 큰 은혜였습니다. 그것은 바로 십자가 대속과 부활 승천이 낳은 최고치의 축복인, 우리 안에 내주하시는 성령님과 한 영으로 연합된 은혜입니다."
+      ],
+      "scriptures": [
+        "요한복음 14:16-23"
+      ],
+      "keywords": [
+        "내주하시는 성령",
+        "한 영의 연합",
+        "승천의 은혜",
+        "새 언약"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "대림절 묵상 제16일 | 곁에서 동행한 제자들보다 더 큰 복, 우리 안에 내주하시는 성령의 은혜",
+          "url": "https://www.youtube.com/watch?v=rEpVeimawqo",
+          "videoId": "rEpVeimawqo"
+        }
+      ],
+      "sourceTitle": "대림절 묵상 제16일 | 곁에서 동행한 제자들보다 더 큰 복, 우리 안에 내주하시는 성령의 은혜",
+      "sourceUrl": "https://www.youtube.com/watch?v=rEpVeimawqo",
+      "publishedAt": "2026-12-14",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "ecc-047",
+      "categoryId": "ecclesiology",
+      "category": "교회론",
+      "question": "대림절을 보내며 우리가 구하고 행해야 할 본질적인 모습은 무엇인가요?",
+      "summary": "세상의 화려한 기적을 구하는 것이 아니라, 내 안에 거하시는 성령님과 연합하여 오직 사랑하며 살아가는 것입니다.",
+      "answerParagraphs": [
+        "대림절을 보내며 우리가 할 일은 세상의 화려한 기적이나 인정을 구하는 것이 아닙니다.",
+        "우리 안에 거하시는 성령님과 연합하여 오직 사랑하고, 또 사랑하고, 끝까지 사랑할 때 아버지의 사랑이 세상에 드러나게 됩니다."
+      ],
+      "scriptures": [
+        "요한복음 14:16-23"
+      ],
+      "keywords": [
+        "대림절 묵상",
+        "성령의 연합",
+        "아가페 사랑",
+        "아버지의 사랑"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "대림절 묵상 제16일 | 곁에서 동행한 제자들보다 더 큰 복, 우리 안에 내주하시는 성령의 은혜",
+          "url": "https://www.youtube.com/watch?v=rEpVeimawqo",
+          "videoId": "rEpVeimawqo"
+        }
+      ],
+      "sourceTitle": "대림절 묵상 제16일 | 곁에서 동행한 제자들보다 더 큰 복, 우리 안에 내주하시는 성령의 은혜",
+      "sourceUrl": "https://www.youtube.com/watch?v=rEpVeimawqo",
+      "publishedAt": "2026-12-14",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "pro-043",
+      "categoryId": "prolegomena",
+      "category": "서론",
+      "question": "팔복과 산상수훈은 우리가 내 힘으로 지켜야 할 무거운 율법의 짐인가요?",
+      "summary": "팔복과 산상수훈은 율법처럼 내 힘으로 쥐어짜 내야 하는 무거운 짐이 아니라, 예수님의 심장이 담긴 청사진이자 새 언약의 스포일러입니다.",
+      "answerParagraphs": [
+        "말씀 앞에서 숨이 막히고 절망스러울 때가 있지만, 팔복은 우리가 내 힘으로 쥐어짜 내야 하는 무거운 율법의 짐이 아닙니다.",
+        "이는 성육신하신 예수님의 심장이 담긴 청사진이자, 우리 안에 성령으로 내주하실 새 언약의 스포일러입니다.",
+        "팔복은 주님의 발자취를 보여주며, 산상수훈은 삼위 하나님과 연합된 새 피조물의 삶을 미리 보여줍니다."
+      ],
+      "scriptures": [
+        "마태복음 5:1-26"
+      ],
+      "keywords": [
+        "팔복",
+        "산상수훈",
+        "새 언약",
+        "율법",
+        "청사진"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "팔복에 담긴 그리스도의 심장과 새 언약의 놀라운 비밀 (마태복음 5:1-26) | 하나님의 러브레터",
+          "url": "https://www.youtube.com/watch?v=9jgFbczIb-w",
+          "videoId": "9jgFbczIb-w"
+        }
+      ],
+      "sourceTitle": "팔복에 담긴 그리스도의 심장과 새 언약의 놀라운 비밀 (마태복음 5:1-26) | 하나님의 러브레터",
+      "sourceUrl": "https://www.youtube.com/watch?v=9jgFbczIb-w",
+      "publishedAt": "2026-12-14",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
+    {
+      "id": "pneu-044",
+      "categoryId": "pneumatology",
+      "category": "성령론",
+      "question": "산상수훈의 삶을 살아갈 때 우리의 힘이 아닌 어떤 방식으로 순종해야 하나요?",
+      "summary": "내 힘으로 애쓰며 무너지는 자리가 아니라, 내 안에 사시는 주님의 아가페 사랑으로 기쁨의 순종을 드리는 것입니다.",
+      "answerParagraphs": [
+        "우리는 더 이상 내 힘으로 애쓰며 무너지는 자리에 머물지 않아도 됩니다.",
+        "내 안에 거하시는 예수님과 연합하여, 그분이 주시는 아가페 사랑으로 기쁨으로 순종하는 하루를 살아가게 됩니다."
+      ],
+      "scriptures": [
+        "마태복음 5:1-26"
+      ],
+      "keywords": [
+        "아가페 사랑",
+        "성령 내주",
+        "연합",
+        "기쁨의 순종",
+        "새 피조물"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "팔복에 담긴 그리스도의 심장과 새 언약의 놀라운 비밀 (마태복음 5:1-26) | 하나님의 러브레터",
+          "url": "https://www.youtube.com/watch?v=9jgFbczIb-w",
+          "videoId": "9jgFbczIb-w"
+        }
+      ],
+      "sourceTitle": "팔복에 담긴 그리스도의 심장과 새 언약의 놀라운 비밀 (마태복음 5:1-26) | 하나님의 러브레터",
+      "sourceUrl": "https://www.youtube.com/watch?v=9jgFbczIb-w",
+      "publishedAt": "2026-12-14",
+      "addedAt": "2026-12-19T05:26:44+09:00",
+      "updatedAt": "2026-12-19",
+      "needsReview": false
+    },
     {
       "id": "pneu-041",
       "categoryId": "pneumatology",
