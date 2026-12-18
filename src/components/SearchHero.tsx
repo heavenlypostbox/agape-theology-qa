@@ -92,7 +92,7 @@ export default function SearchHero({
               value={query}
               onChange={(e) => onQueryChange(e.target.value)}
               placeholder={`궁금한 질문을 편하게 물어보세요 (예: 노아의 홍수는 왜 일어났나요? · 총 ${totalCount}문답)`}
-              className="w-full rounded-2xl border border-skysoft-200 bg-white/95 py-4 pl-12 pr-11 text-sm text-ink-900 shadow-soft outline-none transition placeholder:text-ink-400 focus:border-skysoft-400 focus:ring-4 focus:ring-skysoft-200/50 sm:text-base"
+              className="w-full rounded-2xl border border-skysoft-200 bg-white/95 py-4 pl-12 pr-11 text-[16px] text-ink-900 shadow-soft outline-none transition placeholder:text-[14px] placeholder:text-ink-400 focus:border-skysoft-400 focus:ring-4 focus:ring-skysoft-200/50 sm:placeholder:text-[16px]"
             />
             {query && (
               <button
