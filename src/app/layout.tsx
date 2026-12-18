@@ -1,10 +1,20 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: "아가페 조직신학 Q&A | 하늘우체통TV",
   description:
-    "2026년 이후 하늘우체통TV·네이버 블로그 아카이브를 바탕으로 지속 업데이트되는 새 언약 · 조건 없는 아가페 사랑 조직신학 Q&A 웹 앱",
+    "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집 — 2026년 이후 하늘우체통TV·네이버 블로그 아카이브",
+  manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    title: "아가페 Q&A",
+    statusBarStyle: "default",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#EAF3FB",
 };
 
 export default function RootLayout({
