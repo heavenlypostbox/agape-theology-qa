@@ -347,15 +347,33 @@ def extract_qa_with_gemini(
         f"--- 원문 시작 ---\n{truncated_body}\n--- 원문 끝 ---"
     )
 
-    response = client.models.generate_content(
-        model=model_name,
-        contents=user_prompt,
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            temperature=0.2,
-            response_mime_type="application/json",
-        ),
-    )
+    import time as _time
+
+    last_err: Exception | None = None
+    response = None
+    for attempt in range(1, 4):
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=user_prompt,
+                config=types.GenerateContentConfig(
+                    system_instruction=SYSTEM_PROMPT,
+                    temperature=0.2,
+                    response_mime_type="application/json",
+                ),
+            )
+            break
+        except Exception as exc:
+            last_err = exc
+            if "503" in str(exc) or "429" in str(exc) or "UNAVAILABLE" in str(exc):
+                if attempt < 3:
+                    wait_s = attempt * 10
+                    print(f"     [Retry {attempt}/3] 일시적 API 혼잡, {wait_s}초 후 재시도...")
+                    _time.sleep(wait_s)
+                    continue
+            raise
+    if response is None and last_err is not None:
+        raise last_err
 
     raw_text = (response.text or "").strip()
     if not raw_text:
@@ -404,7 +422,7 @@ def main() -> int:
     yt_channel_id = os.getenv("YOUTUBE_CHANNEL_ID", "").strip()
     yt_api_key = os.getenv("YOUTUBE_API_KEY", "").strip()
     gemini_api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    gemini_model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    gemini_model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
     archive = load_json(ARCHIVE_PATH, {})
     if not archive or "items" not in archive:
