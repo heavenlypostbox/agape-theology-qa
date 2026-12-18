@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-19T06:26:40+09:00"
+    "lastUpdated": "2026-12-19T08:21:58+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4652,6 +4652,16 @@
       "processedAt": "2026-12-19T06:26:40+09:00",
       "qaIds": [
         "esc-028"
+      ]
+    },
+    "youtube:lkNUtq4zDBs": {
+      "type": "youtube",
+      "title": "대림절 묵상 제21일 | 만년 유아로 두지 않고 새 피조물로 빚으시는 성령님",
+      "url": "https://www.youtube.com/watch?v=lkNUtq4zDBs",
+      "publishedAt": "2026-12-19",
+      "processedAt": "2026-12-19T08:21:58+09:00",
+      "qaIds": [
+        "pneu-046"
       ]
     }
   }
