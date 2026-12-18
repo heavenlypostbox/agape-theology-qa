@@ -46,9 +46,7 @@ export default function SearchHero({
         <div className="mb-7 flex flex-wrap items-center justify-between gap-2.5">
           <div className="inline-flex items-center gap-2 rounded-full border border-skysoft-200 bg-white/85 px-3.5 py-1.5 text-xs font-medium text-skysoft-700 shadow-sm backdrop-blur">
             <Mail className="h-3.5 w-3.5 text-skysoft-500" />
-            <span>
-              {channelName} · {archiveStartYear}– 아카이브
-            </span>
+            <span>하늘우체통 아가페신학 아카이브</span>
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-xs text-ink-500">
