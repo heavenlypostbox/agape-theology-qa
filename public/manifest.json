@@ -4,8 +4,8 @@
   "description": "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF7F1",
-  "theme_color": "#EAF3FB",
+  "background_color": "#FAF6EE",
+  "theme_color": "#F1E6D4",
   "lang": "ko",
   "icons": [
     {

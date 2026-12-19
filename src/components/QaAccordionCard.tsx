@@ -36,10 +36,10 @@ export default function QaAccordionCard({
 
   return (
     <article
-      className={`rounded-2xl border bg-white transition-all duration-200 ${
+      className={`rounded-2xl border bg-white/95 transition-all duration-200 ${
         isOpen
           ? "border-skysoft-300 shadow-soft"
-          : "border-skysoft-200/75 shadow-card hover:border-skysoft-300/80"
+          : "border-cream-300/80 shadow-card hover:border-skysoft-300/80"
       }`}
     >
       <h2 className="m-0">
@@ -128,8 +128,8 @@ export default function QaAccordionCard({
             )}
 
             {/* Key summary callout */}
-            <div className="mb-5 rounded-xl border border-skysoft-200/70 bg-skysoft-50/75 px-4 py-3.5">
-              <p className="text-sm font-medium leading-relaxed text-skysoft-900 sm:text-[15px]">
+            <div className="mb-5 rounded-xl border border-amberlamp-100 bg-amberlamp-50/80 px-4 py-3.5">
+              <p className="text-sm font-medium leading-relaxed text-ink-900 sm:text-[15px]">
                 {item.summary}
               </p>
             </div>

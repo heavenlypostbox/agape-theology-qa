@@ -9,31 +9,40 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // Warm parchment & linen tones matching the felt study illustration
         cream: {
-          50: "#FDFCFA",
-          100: "#FAF7F1",
-          200: "#F3EDE0",
-          300: "#E8DEC9",
+          50: "#FDFBF7",
+          100: "#FAF6EE",
+          200: "#F2E9DA",
+          300: "#E4D6C0",
         },
+        // Slate denim blue & warm study accents harmonized with the plaid shirt & books
         skysoft: {
-          50: "#F2F8FD",
-          100: "#E3F0FA",
-          200: "#C8E2F5",
-          300: "#9CC9EC",
-          400: "#6CAEE0",
-          500: "#4A8FC7",
-          600: "#3774A8",
-          700: "#2B5B85",
-          800: "#224A6D",
-          900: "#1B3A57",
+          50: "#F4F7FA",
+          100: "#E8EFF5",
+          200: "#D2DEE9",
+          300: "#AFC3D6",
+          400: "#7E9BB5",
+          500: "#5A7A97",
+          600: "#46637E",
+          700: "#364E65",
+          800: "#2B3F52",
+          900: "#2E231B",
         },
+        // Rich walnut wood & espresso ink tones for refined readability
         ink: {
-          900: "#1F2E3D",
-          800: "#2D3F50",
-          700: "#3D5163",
-          600: "#506476",
-          500: "#64788A",
-          400: "#8B9DAD",
+          900: "#2E231B",
+          800: "#3F3025",
+          700: "#544234",
+          600: "#6B5747",
+          500: "#7E6A59",
+          400: "#9E8A78",
+        },
+        amberlamp: {
+          50: "#FDF7EA",
+          100: "#F9ECCE",
+          400: "#D49B4B",
+          600: "#A87028",
         },
       },
       fontFamily: {
@@ -41,8 +50,9 @@ const config: Config = {
         serif: ["'Noto Serif KR'", "AppleMyungjo", "Georgia", "serif"],
       },
       boxShadow: {
-        soft: "0 8px 30px -12px rgba(43, 91, 133, 0.10)",
-        card: "0 2px 14px -4px rgba(43, 91, 133, 0.07)",
+        soft: "0 12px 34px -14px rgba(59, 42, 30, 0.14)",
+        card: "0 3px 16px -6px rgba(59, 42, 30, 0.08)",
+        frame: "0 18px 40px -16px rgba(46, 35, 27, 0.28)",
       },
     },
   },

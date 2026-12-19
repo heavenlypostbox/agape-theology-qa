@@ -5,18 +5,18 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #faf7f1;
-    color: #1f2e3d;
+    background-color: #faf6ee;
+    color: #2e231b;
   }
 
   body {
     min-height: 100vh;
     background: linear-gradient(
       180deg,
-      #eaf3fb 0%,
-      #f4f9fd 24%,
-      #faf7f1 56%,
-      #faf7f1 100%
+      #f3e9d8 0%,
+      #f8f2e6 26%,
+      #faf6ee 58%,
+      #faf6ee 100%
     );
     background-attachment: fixed;
     -webkit-font-smoothing: antialiased;
@@ -24,8 +24,8 @@
   }
 
   ::selection {
-    background-color: #c8e2f5;
-    color: #1b3a57;
+    background-color: #e8eff5;
+    color: #2e231b;
   }
 }
 
