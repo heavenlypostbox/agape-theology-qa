@@ -4,8 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://agape-theology-qa.vercel.app"),
   title: "아가페 조직신학 Q&A | 하늘우체통TV",
-  description:
-    "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집 — 2026년 이후 하늘우체통TV·네이버 블로그 아카이브",
+  description: "조건 없는 사랑으로 푸는 성경 문답 — 하늘우체통 아가페신학 아카이브",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
@@ -18,10 +17,10 @@ export const metadata: Metadata = {
     url: "https://agape-theology-qa.vercel.app",
     siteName: "하늘우체통 아가페신학 아카이브",
     title: "아가페 조직신학 Q&A",
-    description: "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집",
+    description: "조건 없는 사랑으로 푸는 성경 문답",
     images: [
       {
-        url: "/og-image.png?v=3",
+        url: "/og-image.png?v=4",
         width: 1200,
         height: 630,
         alt: "하늘우체통 아가페신학 아카이브 — 아가페 조직신학 Q&A",
@@ -31,8 +30,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "아가페 조직신학 Q&A",
-    description: "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집",
-    images: ["/og-image.png?v=3"],
+    description: "조건 없는 사랑으로 푸는 성경 문답",
+    images: ["/og-image.png?v=4"],
   },
 };
 
