@@ -28,7 +28,7 @@ export default function SearchHero({
   onKeywordClick,
 }: SearchHeroProps) {
   return (
-    <header className="relative overflow-hidden border-b border-cream-300/80 bg-gradient-to-b from-[#F1E6D4]/90 via-[#F8F2E7]/85 to-cream-100/60 pb-9 pt-6 sm:pb-12 sm:pt-9">
+    <header className="relative overflow-hidden border-b border-cream-300/90 bg-gradient-to-b from-[#ECE0CC]/95 via-[#F5EBD9]/90 to-cream-100/70 pb-9 pt-6 sm:pb-12 sm:pt-9">
       {/* Subtle warm lamp-glow ambient accents */}
       <div
         aria-hidden="true"
@@ -64,37 +64,41 @@ export default function SearchHero({
           </div>
         </div>
 
-        {/* Editorial Hero Card: Illustration + Title */}
-        <div className="mb-7 overflow-hidden rounded-3xl border border-cream-300/90 bg-white/80 shadow-soft backdrop-blur-sm">
+        {/* Editorial Hero Card: Illustration + Needle-Felt Bold Gothic Title */}
+        <div className="mb-7 overflow-hidden rounded-3xl border-2 border-cream-300/90 bg-cream-50/90 shadow-soft backdrop-blur-sm">
           <div className="grid items-center gap-0 md:grid-cols-12">
             {/* Illustration */}
-            <div className="relative aspect-[16/10] w-full overflow-hidden bg-cream-200 md:order-2 md:col-span-6 md:aspect-auto md:h-full md:min-h-[250px]">
+            <div className="relative aspect-[16/10] w-full overflow-hidden bg-cream-200 md:order-2 md:col-span-6 md:aspect-auto md:h-full md:min-h-[256px]">
               <img
                 src="/hero-study.jpg"
                 alt="따뜻한 서재에서 예수님과 함께 성경 두루마리를 나누는 일러스트"
                 className="h-full w-full object-cover object-center"
               />
-              {/* Subtle warm vignette blend on desktop left edge */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-y-0 left-0 hidden w-12 bg-gradient-to-r from-white/50 to-transparent md:block"
+                className="pointer-events-none absolute inset-y-0 left-0 hidden w-10 bg-gradient-to-r from-[#FFFDF9]/55 to-transparent md:block"
               />
             </div>
 
             {/* Title & Subtitle */}
             <div className="flex flex-col justify-center px-6 py-6 text-center md:order-1 md:col-span-6 md:px-8 md:py-9 md:text-left">
-              <p className="mb-2 inline-flex items-center justify-center gap-1.5 text-[11px] font-semibold tracking-wider text-amberlamp-600 md:justify-start">
+              <p className="mb-2.5 inline-flex items-center justify-center gap-1.5 text-[11px] font-bold tracking-[0.14em] text-amberlamp-600 md:justify-start">
                 <span className="h-1.5 w-1.5 rounded-full bg-amberlamp-400" />
                 AGAPE SYSTEMATIC THEOLOGY
               </p>
-              <h1 className="font-serif text-[28px] font-bold leading-tight tracking-tight text-ink-900 sm:text-4xl">
+              <h1 className="felt-title font-sans text-[30px] font-black leading-[1.18] tracking-[-0.035em] sm:text-[38px]">
                 {title}
               </h1>
-              <p className="mt-3 text-sm leading-relaxed text-ink-600 sm:text-[15.5px]">
+              {/* Subtle needle-felt stitch line */}
+              <div
+                aria-hidden="true"
+                className="mx-auto mt-3.5 w-20 border-b-2 border-dashed border-skysoft-300/90 md:mx-0"
+              />
+              <p className="mt-3.5 text-sm font-medium leading-relaxed text-ink-600 sm:text-[15.5px]">
                 {subtitle}
               </p>
-              <p className="mt-4 text-xs text-ink-400">
-                현재 <strong className="font-semibold text-skysoft-700">{totalCount}개</strong>의 아가페 신학 문답이 기록되어 있습니다
+              <p className="mt-3.5 text-xs text-ink-500">
+                현재 <strong className="font-bold text-skysoft-700">{totalCount}개</strong>의 아가페 신학 문답이 기록되어 있습니다
               </p>
             </div>
           </div>

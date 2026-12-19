@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집",
     images: [
       {
-        url: "/og-image.png?v=2",
+        url: "/og-image.png?v=3",
         width: 1200,
         height: 630,
         alt: "하늘우체통 아가페신학 아카이브 — 아가페 조직신학 Q&A",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "아가페 조직신학 Q&A",
     description: "새 언약에 기초한 하나님의 조건없는 아가페 사랑 문답집",
-    images: ["/og-image.png?v=2"],
+    images: ["/og-image.png?v=3"],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F1E6D4",
+  themeColor: "#EFE2CE",
 };
 
 export default function RootLayout({
@@ -55,7 +55,13 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap"
+          rel="stylesheet"
+          as="style"
+          crossOrigin="anonymous"
+          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&family=Noto+Serif+KR:wght@500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>

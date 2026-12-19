@@ -5,18 +5,18 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #faf6ee;
-    color: #2e231b;
+    background-color: #f9f3e9;
+    color: #2f1e12;
   }
 
   body {
     min-height: 100vh;
     background: linear-gradient(
       180deg,
-      #f3e9d8 0%,
-      #f8f2e6 26%,
-      #faf6ee 58%,
-      #faf6ee 100%
+      #efe2ce 0%,
+      #f6ecdc 24%,
+      #f9f3e9 56%,
+      #f9f3e9 100%
     );
     background-attachment: fixed;
     -webkit-font-smoothing: antialiased;
@@ -24,9 +24,17 @@
   }
 
   ::selection {
-    background-color: #e8eff5;
-    color: #2e231b;
+    background-color: #e3ceb2;
+    color: #2f1e12;
   }
+}
+
+/* Tactile needle-felt bold gothic title treatment */
+.felt-title {
+  color: #4a2f1b;
+  text-shadow:
+    0 1.5px 0 rgba(255, 250, 240, 0.95),
+    0 3px 10px rgba(74, 47, 27, 0.16);
 }
 
 /* Hide scrollbar for horizontal category pills on mobile */
