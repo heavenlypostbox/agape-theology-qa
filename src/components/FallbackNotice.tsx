@@ -26,8 +26,8 @@ export default function FallbackNotice({
   };
 
   return (
-    <div className="rounded-2xl border border-skysoft-200/80 bg-white/90 px-6 py-12 text-center shadow-card">
-      <div className="mx-auto mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-skysoft-100 text-skysoft-600">
+    <div className="felt-card felt-stitch-inner rounded-3xl border border-cream-300/90 px-6 py-12 text-center">
+      <div className="mx-auto mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full border border-cream-300 bg-cream-200/80 text-skysoft-700 shadow-sm">
         <MailQuestion className="h-6 w-6" />
       </div>
 
@@ -47,10 +47,10 @@ export default function FallbackNotice({
             type="button"
             onClick={handleSave}
             disabled={saved}
-            className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium transition ${
+            className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold transition ${
               saved
-                ? "border border-skysoft-200 bg-skysoft-50 text-skysoft-700"
-                : "bg-skysoft-600 text-white hover:bg-skysoft-700"
+                ? "border border-cream-300 bg-cream-200/80 text-ink-800"
+                : "felt-pill-active bg-skysoft-600 text-cream-50 hover:bg-skysoft-700"
             }`}
           >
             {saved ? (

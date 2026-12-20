@@ -290,7 +290,7 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
                 <button
                   type="button"
                   onClick={() => setVisibleCount((prev) => prev + 24)}
-                  className="inline-flex items-center gap-2 rounded-full border border-skysoft-300 bg-white px-6 py-2.5 text-sm font-medium text-skysoft-700 shadow-card transition hover:bg-skysoft-50"
+                  className="felt-pill-idle inline-flex items-center gap-2 rounded-full border border-cream-300 bg-cream-50 px-6 py-2.5 text-sm font-semibold text-ink-800 transition hover:-translate-y-0.5 hover:border-skysoft-300 hover:bg-cream-200/70"
                 >
                   문답 더 보기 (남은 {filteredItems.length - visibleCount}개)
                 </button>
@@ -328,7 +328,7 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
         )}
       </main>
 
-      <footer className="border-t border-cream-300/70 bg-cream-100/70 py-8 text-center text-xs leading-relaxed text-ink-500">
+      <footer className="border-t border-dashed border-cream-300 bg-cream-200/45 py-8 text-center text-xs leading-relaxed text-ink-500">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <p>{archive.meta.sourcePolicyNote}</p>
           <p className="mt-2 text-ink-400">
