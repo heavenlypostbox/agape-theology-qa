@@ -94,7 +94,7 @@ export default function SearchHero({
             </h1>
             <div
               aria-hidden="true"
-              className="mx-auto mt-3.5 w-20 border-b-2 border-dashed border-[#F4CA86]/75"
+              className="mx-auto mt-3.5 w-20 border-b border-solid border-[#F4CA86]/80"
             />
             <p
               className="mt-3 text-[15px] font-semibold leading-relaxed text-[#FBF2E4] sm:text-[18px]"

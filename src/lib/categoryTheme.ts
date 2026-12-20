@@ -8,56 +8,56 @@ export interface FeltCategoryStyle {
 }
 
 /**
- * 상단 서재 일러스트의 책등·체크셔츠·등불에서 추출한
- * 차분하고 세련된 8가지 양모 펠트 실(Thread) 컬러 팔레트
+ * 바탕 베이지(#F8F1E6)와 또렷하게 구분되면서도 차분하고 세련된
+ * 8가지 양모 펠트 실(Thread) 컬러 팔레트
  */
 export const FELT_CATEGORY_STYLES: Record<CategoryId, FeltCategoryStyle> = {
   prolegomena: {
-    pillIdle: "border-[#D4DFE8] bg-[#F5F8FB] text-[#3F5970] hover:bg-[#EAF1F7]",
-    pillActive: "border-[#4A667F] bg-[#4A667F] text-[#FFFDF9]",
-    badge: "border border-[#D4DFE8] bg-[#EDF3F8] text-[#3E586F]",
-    dot: "bg-[#5D7C97]",
+    pillIdle: "border-[#B3C8DA] bg-[#E1ECF5] text-[#2D485F] hover:bg-[#D5E4F0]",
+    pillActive: "border-[#3F5C75] bg-[#3F5C75] text-[#FFFDF9]",
+    badge: "border border-[#B3C8DA] bg-[#E4EEF6] text-[#2D485F]",
+    dot: "bg-[#4A6B88]",
   },
   "theology-proper": {
-    pillIdle: "border-[#EAD8B8] bg-[#FDF8EC] text-[#8B5A1B] hover:bg-[#F8EDD6]",
-    pillActive: "border-[#A56D24] bg-[#A56D24] text-[#FFFDF9]",
-    badge: "border border-[#EAD8B8] bg-[#FBF1DC] text-[#8A5819]",
-    dot: "bg-[#C88A35]",
+    pillIdle: "border-[#DFC08A] bg-[#F6E6C6] text-[#704410] hover:bg-[#F0DAB0]",
+    pillActive: "border-[#9C641D] bg-[#9C641D] text-[#FFFDF9]",
+    badge: "border border-[#DFC08A] bg-[#F7E9CC] text-[#704410]",
+    dot: "bg-[#BD7F2B]",
   },
   christology: {
-    pillIdle: "border-[#E9D2CB] bg-[#FCF4F1] text-[#8E4635] hover:bg-[#F7E7E2]",
-    pillActive: "border-[#9C4E3B] bg-[#9C4E3B] text-[#FFFDF9]",
-    badge: "border border-[#E9D2CB] bg-[#F8EAE6] text-[#8B4332]",
-    dot: "bg-[#B5624D]",
+    pillIdle: "border-[#DEB5A9] bg-[#F3DCD5] text-[#763424] hover:bg-[#ECCEC5]",
+    pillActive: "border-[#924634] bg-[#924634] text-[#FFFDF9]",
+    badge: "border border-[#DEB5A9] bg-[#F4E0DA] text-[#763424]",
+    dot: "bg-[#AD5742]",
   },
   pneumatology: {
-    pillIdle: "border-[#D6DFCA] bg-[#F6F9F2] text-[#4F6139] hover:bg-[#ECF2E4]",
-    pillActive: "border-[#5D7045] bg-[#5D7045] text-[#FFFDF9]",
-    badge: "border border-[#D6DFCA] bg-[#EEF3E8] text-[#4C5E36]",
-    dot: "bg-[#738858]",
+    pillIdle: "border-[#B8C7A4] bg-[#E3ECD7] text-[#3C4D28] hover:bg-[#D6E3C6]",
+    pillActive: "border-[#52653B] bg-[#52653B] text-[#FFFDF9]",
+    badge: "border border-[#B8C7A4] bg-[#E6EEDB] text-[#3C4D28]",
+    dot: "bg-[#657C4B]",
   },
   anthropology: {
-    pillIdle: "border-[#E5D2BE] bg-[#FBF6F0] text-[#764D31] hover:bg-[#F4E9DC]",
-    pillActive: "border-[#845738] bg-[#845738] text-[#FFFDF9]",
-    badge: "border border-[#E5D2BE] bg-[#F5EBE0] text-[#724A2E]",
-    dot: "bg-[#9E6D4A]",
+    pillIdle: "border-[#D5B696] bg-[#EEDEC9] text-[#5E391F] hover:bg-[#E6D1B7]",
+    pillActive: "border-[#7A4E30] bg-[#7A4E30] text-[#FFFDF9]",
+    badge: "border border-[#D5B696] bg-[#F0E1CE] text-[#5E391F]",
+    dot: "bg-[#93613F]",
   },
   soteriology: {
-    pillIdle: "border-[#E2D4DF] bg-[#FAF5F9] text-[#6A4860] hover:bg-[#F2E8F0]",
-    pillActive: "border-[#78526D] bg-[#78526D] text-[#FFFDF9]",
-    badge: "border border-[#E2D4DF] bg-[#F3EBF1] text-[#66445C]",
-    dot: "bg-[#8F6583]",
+    pillIdle: "border-[#D1B9CC] bg-[#EBDFEA] text-[#55344B] hover:bg-[#E2D1E0]",
+    pillActive: "border-[#6F4A64] bg-[#6F4A64] text-[#FFFDF9]",
+    badge: "border border-[#D1B9CC] bg-[#EEE2EC] text-[#55344B]",
+    dot: "bg-[#865B7A]",
   },
   ecclesiology: {
-    pillIdle: "border-[#CEE0DC] bg-[#F3F9F8] text-[#3B6259] hover:bg-[#E7F2F0]",
-    pillActive: "border-[#467268] bg-[#467268] text-[#FFFDF9]",
-    badge: "border border-[#CEE0DC] bg-[#E9F3F1] text-[#395F56]",
-    dot: "bg-[#59887D]",
+    pillIdle: "border-[#AECAC4] bg-[#DBEBE7] text-[#2A4E46] hover:bg-[#CDE3DD]",
+    pillActive: "border-[#3E685E] bg-[#3E685E] text-[#FFFDF9]",
+    badge: "border border-[#AECAC4] bg-[#DFEEEA] text-[#2A4E46]",
+    dot: "bg-[#4F7E73]",
   },
   eschatology: {
-    pillIdle: "border-[#D6DAE8] bg-[#F5F6FA] text-[#485373] hover:bg-[#EBEEF6]",
-    pillActive: "border-[#546082] bg-[#546082] text-[#FFFDF9]",
-    badge: "border border-[#D6DAE8] bg-[#ECEFF6] text-[#465170]",
-    dot: "bg-[#6B779B]",
+    pillIdle: "border-[#B9C0D8] bg-[#E2E6F2] text-[#364060] hover:bg-[#D5DBEC]",
+    pillActive: "border-[#4B5779] bg-[#4B5779] text-[#FFFDF9]",
+    badge: "border border-[#B9C0D8] bg-[#E5E9F4] text-[#364060]",
+    dot: "bg-[#606C92]",
   },
 };

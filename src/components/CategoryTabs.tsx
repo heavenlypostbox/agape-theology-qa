@@ -27,26 +27,32 @@ export default function CategoryTabs({
 
   return (
     <section aria-label="조직신학 8대 카테고리" className="mb-6">
-      <div className="no-scrollbar flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:justify-center sm:overflow-visible sm:pb-0">
+      {/* Row 1: 전체 (1개) */}
+      <div className="mb-2.5 flex justify-center">
         <button
           type="button"
           onClick={() => onSelectCategory("all")}
-          className={`shrink-0 rounded-full border px-4 py-2 text-sm font-semibold transition duration-150 hover:-translate-y-0.5 ${
+          className={`inline-flex items-center gap-2 rounded-full border px-6 py-2 text-sm font-bold transition duration-150 hover:-translate-y-0.5 ${
             selectedCategory === "all"
               ? "felt-pill-active border-skysoft-600 bg-skysoft-600 text-cream-50"
-              : "felt-pill-idle border-cream-300 bg-cream-50/95 text-ink-700 hover:bg-cream-200/70"
+              : "felt-pill-idle border-[#C9B397] bg-[#EFE3D0] text-ink-900 hover:bg-[#E6D5BC]"
           }`}
         >
-          전체
+          <span>전체 보기</span>
           <span
-            className={`ml-1.5 text-xs ${
-              selectedCategory === "all" ? "text-cream-200" : "text-ink-400"
+            className={`rounded-full px-2 py-0.5 text-xs ${
+              selectedCategory === "all"
+                ? "bg-white/20 text-cream-50"
+                : "bg-white/70 text-ink-700"
             }`}
           >
             {totalCount}
           </span>
         </button>
+      </div>
 
+      {/* Rows 2 & 3: 8대 조직신학 (4개 + 4개, 모바일에서도 한눈에 잘림 없이) */}
+      <div className="mx-auto grid max-w-2xl grid-cols-4 gap-1.5 sm:gap-2.5">
         {categories.map((cat) => {
           const isSelected = selectedCategory === cat.id;
           const count = countsByCategory[cat.id] ?? 0;
@@ -56,24 +62,24 @@ export default function CategoryTabs({
               key={cat.id}
               type="button"
               onClick={() => onSelectCategory(cat.id)}
-              className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition duration-150 hover:-translate-y-0.5 ${
+              className={`flex flex-col items-center justify-center gap-0.5 rounded-2xl border px-1.5 py-2.5 text-center transition duration-150 hover:-translate-y-0.5 sm:flex-row sm:gap-1.5 sm:rounded-full sm:px-3 sm:py-2 ${
                 isSelected
                   ? `felt-pill-active ${theme.pillActive}`
                   : `felt-pill-idle ${theme.pillIdle}`
               }`}
             >
-              <span
-                aria-hidden="true"
-                className={`h-2 w-2 rounded-full ${
-                  isSelected ? "bg-cream-50/90" : theme.dot
-                }`}
-              />
-              <span>
-                {cat.order}. {cat.nameKo}
+              <span className="inline-flex items-center gap-1 whitespace-nowrap text-[13px] font-bold sm:text-sm">
+                <span
+                  aria-hidden="true"
+                  className={`h-1.5 w-1.5 shrink-0 rounded-full sm:h-2 sm:w-2 ${
+                    isSelected ? "bg-cream-50/90" : theme.dot
+                  }`}
+                />
+                <span>{cat.nameKo}</span>
               </span>
               <span
-                className={`text-xs ${
-                  isSelected ? "text-cream-100/90" : "opacity-65"
+                className={`text-[11px] font-semibold sm:text-xs ${
+                  isSelected ? "text-cream-100/90" : "opacity-75"
                 }`}
               >
                 {count}
