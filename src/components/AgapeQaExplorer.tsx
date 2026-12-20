@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { AlertCircle, Bookmark, Sparkles, Trash2 } from "lucide-react";
+import AppInstallPrompt from "./AppInstallPrompt";
 import CategoryTabs from "./CategoryTabs";
 import FallbackNotice from "./FallbackNotice";
 import QaAccordionCard from "./QaAccordionCard";
@@ -328,8 +329,9 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
         )}
       </main>
 
-      <footer className="border-t border-dashed border-cream-300 bg-cream-200/45 py-8 text-center text-xs leading-relaxed text-ink-500">
+      <footer className="border-t border-dashed border-cream-300 bg-cream-200/45 pb-24 pt-8 text-center text-xs leading-relaxed text-ink-500 sm:pb-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
+          <AppInstallPrompt />
           <p>{archive.meta.sourcePolicyNote}</p>
           <p className="mt-2 text-ink-400">
             © {copyrightYears} {archive.meta.channelName} · 아가페 조직신학 아카이브
