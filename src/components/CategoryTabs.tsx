@@ -1,6 +1,5 @@
 "use client";
 
-import { FELT_CATEGORY_STYLES } from "@/lib/categoryTheme";
 import type { CategoryId, TheologyCategory } from "@/types/theology";
 
 interface CategoryTabsProps {
@@ -10,6 +9,11 @@ interface CategoryTabsProps {
   countsByCategory: Record<string, number>;
   totalCount: number;
 }
+
+const ACTIVE_PILL =
+  "felt-pill-active border-[#4C311D] bg-[#4C311D] text-cream-50";
+const IDLE_PILL =
+  "felt-pill-idle border-[#B69876] bg-[#DFCBB0] text-[#3B2516] hover:bg-[#D5BC9B]";
 
 export default function CategoryTabs({
   categories,
@@ -23,8 +27,6 @@ export default function CategoryTabs({
       ? null
       : categories.find((c) => c.id === selectedCategory) ?? null;
 
-  const activeStyle = activeMeta ? FELT_CATEGORY_STYLES[activeMeta.id] : null;
-
   return (
     <section aria-label="조직신학 8대 카테고리" className="mb-6">
       {/* Row 1: 전체 (1개) */}
@@ -33,9 +35,7 @@ export default function CategoryTabs({
           type="button"
           onClick={() => onSelectCategory("all")}
           className={`inline-flex items-center gap-2 rounded-full border px-6 py-2 text-sm font-bold transition duration-150 hover:-translate-y-0.5 ${
-            selectedCategory === "all"
-              ? "felt-pill-active border-[#4C311D] bg-[#4C311D] text-cream-50"
-              : "felt-pill-idle border-[#B39674] bg-[#DFCBB0] text-[#2F1D11] hover:bg-[#D5BC9B]"
+            selectedCategory === "all" ? ACTIVE_PILL : IDLE_PILL
           }`}
         >
           <span>전체 보기</span>
@@ -43,7 +43,7 @@ export default function CategoryTabs({
             className={`rounded-full px-2 py-0.5 text-xs ${
               selectedCategory === "all"
                 ? "bg-white/20 text-cream-50"
-                : "bg-white/70 text-ink-700"
+                : "bg-white/65 text-[#4C311D]"
             }`}
           >
             {totalCount}
@@ -56,30 +56,21 @@ export default function CategoryTabs({
         {categories.map((cat) => {
           const isSelected = selectedCategory === cat.id;
           const count = countsByCategory[cat.id] ?? 0;
-          const theme = FELT_CATEGORY_STYLES[cat.id];
           return (
             <button
               key={cat.id}
               type="button"
               onClick={() => onSelectCategory(cat.id)}
               className={`flex flex-col items-center justify-center gap-0.5 rounded-2xl border px-1.5 py-2.5 text-center transition duration-150 hover:-translate-y-0.5 sm:flex-row sm:gap-1.5 sm:rounded-full sm:px-3 sm:py-2 ${
-                isSelected
-                  ? `felt-pill-active ${theme.pillActive}`
-                  : `felt-pill-idle ${theme.pillIdle}`
+                isSelected ? ACTIVE_PILL : IDLE_PILL
               }`}
             >
-              <span className="inline-flex items-center gap-1 whitespace-nowrap text-[13px] font-bold sm:text-sm">
-                <span
-                  aria-hidden="true"
-                  className={`h-1.5 w-1.5 shrink-0 rounded-full sm:h-2 sm:w-2 ${
-                    isSelected ? "bg-cream-50/90" : theme.dot
-                  }`}
-                />
-                <span>{cat.nameKo}</span>
+              <span className="whitespace-nowrap text-[13px] font-bold sm:text-sm">
+                {cat.nameKo}
               </span>
               <span
                 className={`text-[11px] font-semibold sm:text-xs ${
-                  isSelected ? "text-cream-100/90" : "opacity-75"
+                  isSelected ? "text-cream-100/90" : "text-[#5E3F29]/85"
                 }`}
               >
                 {count}
@@ -90,10 +81,10 @@ export default function CategoryTabs({
       </div>
 
       {/* Selected category description felt note */}
-      {activeMeta && activeStyle && (
+      {activeMeta && (
         <div className="felt-card felt-stitch-inner mt-4 rounded-2xl border border-cream-300/90 px-5 py-4 text-center">
           <p className="inline-flex items-center gap-2 text-sm font-bold text-ink-900 sm:text-base">
-            <span className={`h-2.5 w-2.5 rounded-full ${activeStyle.dot}`} />
+            <span className="h-2 w-2 rounded-full bg-[#4C311D]" />
             {activeMeta.nameKo}{" "}
             <span className="font-medium text-ink-400">
               ({activeMeta.nameEn})
