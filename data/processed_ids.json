@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-20T08:20:23+09:00"
+    "lastUpdated": "2026-12-21T04:34:01+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4683,6 +4683,27 @@
       "processedAt": "2026-12-20T08:20:23+09:00",
       "qaIds": [
         "anth-073"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224524502365": {
+      "type": "blog",
+      "title": "나의 서원보다 주님의 언약을 신뢰합니다 (민30장)",
+      "url": "https://blog.naver.com/gomtinghouse/224524502365",
+      "publishedAt": "2026-12-21",
+      "processedAt": "2026-12-21T04:34:01+09:00",
+      "qaIds": [
+        "sot-136",
+        "pneu-047"
+      ]
+    },
+    "youtube:l2MaREGucD8": {
+      "type": "youtube",
+      "title": "인생의 풍랑을 단번에 잠재우는 유일한 방법, 말씀선포 (마태복음 8:18-34) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=l2MaREGucD8",
+      "publishedAt": "2026-12-21",
+      "processedAt": "2026-12-21T04:34:01+09:00",
+      "qaIds": [
+        "pneu-048"
       ]
     }
   }
