@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: "조건 없는 사랑으로 푸는 성경 문답",
     images: [
       {
-        url: "/og-image.png?v=5",
+        url: "/og-image.png?v=6",
         width: 1200,
         height: 630,
         alt: "하늘우체통 아가페신학 아카이브 — 아가페 조직신학 Q&A",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "아가페 조직신학 Q&A",
     description: "조건 없는 사랑으로 푸는 성경 문답",
-    images: ["/og-image.png?v=5"],
+    images: ["/og-image.png?v=6"],
   },
 };
 
