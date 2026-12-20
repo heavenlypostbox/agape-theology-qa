@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, RefreshCw, Search, Sparkles, X } from "lucide-react";
+import { Mail, Search, X } from "lucide-react";
 
 interface SearchHeroProps {
   title: string;
@@ -19,9 +19,7 @@ interface SearchHeroProps {
 export default function SearchHero({
   title,
   subtitle,
-  lastSyncedLabel,
   totalCount,
-  newCount,
   query,
   onQueryChange,
   suggestedKeywords,
@@ -53,26 +51,10 @@ export default function SearchHero({
         {/* Cover content overlay */}
         <div className="relative z-10 mx-auto flex min-h-[420px] max-w-4xl flex-col justify-between px-4 pb-14 pt-5 sm:min-h-[490px] sm:px-6 sm:pb-16 sm:pt-7 md:min-h-[540px]">
           {/* Top bar */}
-          <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center justify-start">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#2A1B10]/55 px-3.5 py-1.5 text-xs font-bold text-[#FFF9F0] shadow-sm backdrop-blur-md">
               <Mail className="h-3.5 w-3.5 text-[#F2C37B]" />
               <span>하늘우체통 아가페신학 아카이브</span>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-2 text-xs">
-              {newCount > 0 && (
-                <span className="inline-flex items-center gap-1 rounded-full border border-[#F2C37B]/45 bg-[#C8862E]/85 px-3 py-1 font-bold text-[#FFFDF9] shadow-sm backdrop-blur-md">
-                  <Sparkles className="h-3 w-3" />
-                  신규 {newCount}건
-                </span>
-              )}
-              <span
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-[#2A1B10]/50 px-3 py-1 text-[#F6EBDC] backdrop-blur-md"
-                title="GitHub Actions 자동 동기화 기준 시각"
-              >
-                <RefreshCw className="h-3 w-3 text-[#F2C37B]" />
-                <span>마지막 동기화: {lastSyncedLabel}</span>
-              </span>
             </div>
           </div>
 
