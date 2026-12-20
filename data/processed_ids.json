@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-21T04:34:01+09:00"
+    "lastUpdated": "2026-12-21T05:35:24+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4704,6 +4704,17 @@
       "processedAt": "2026-12-21T04:34:01+09:00",
       "qaIds": [
         "pneu-048"
+      ]
+    },
+    "youtube:Ji5DFzTM_5E": {
+      "type": "youtube",
+      "title": "대림절 묵상 제23일 | 내 말과 내 힘을 내려놓고 거대한 사랑의 통로로 살아가는 법",
+      "url": "https://www.youtube.com/watch?v=Ji5DFzTM_5E",
+      "publishedAt": "2026-12-21",
+      "processedAt": "2026-12-21T05:35:24+09:00",
+      "qaIds": [
+        "anth-074",
+        "pneu-049"
       ]
     }
   }
