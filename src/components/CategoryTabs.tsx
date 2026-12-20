@@ -34,8 +34,8 @@ export default function CategoryTabs({
           onClick={() => onSelectCategory("all")}
           className={`inline-flex items-center gap-2 rounded-full border px-6 py-2 text-sm font-bold transition duration-150 hover:-translate-y-0.5 ${
             selectedCategory === "all"
-              ? "felt-pill-active border-skysoft-600 bg-skysoft-600 text-cream-50"
-              : "felt-pill-idle border-[#C9B397] bg-[#EFE3D0] text-ink-900 hover:bg-[#E6D5BC]"
+              ? "felt-pill-active border-[#4C311D] bg-[#4C311D] text-cream-50"
+              : "felt-pill-idle border-[#B39674] bg-[#DFCBB0] text-[#2F1D11] hover:bg-[#D5BC9B]"
           }`}
         >
           <span>전체 보기</span>

@@ -114,11 +114,11 @@ export default function SearchHero({
         <label htmlFor="agape-search" className="sr-only">
           궁금한 신학 질문이나 키워드 검색
         </label>
-        <div className="felt-card rounded-[24px] border-2 border-cream-300 bg-cream-50/98 p-1.5 shadow-frame">
+        <div className="felt-card rounded-full border-2 border-[#CBB497] bg-cream-50/98 p-1.5 shadow-frame">
           <div className="relative flex items-center">
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute left-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-cream-200/90 text-skysoft-600"
+              className="pointer-events-none absolute left-2.5 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#E6D4BC] text-[#4C311D]"
             >
               <Search className="h-4 w-4" />
             </span>
@@ -128,15 +128,15 @@ export default function SearchHero({
               value={query}
               onChange={(e) => onQueryChange(e.target.value)}
               placeholder="궁금한 질문을 편하게 물어보세요"
-              className="w-full rounded-[18px] border border-dashed border-transparent bg-transparent py-3.5 pr-11 text-[16px] text-ink-900 outline-none transition placeholder:text-[14.5px] placeholder:text-ink-400 focus:border-skysoft-300 focus:bg-white/80 sm:placeholder:text-[15.5px]"
-              style={{ paddingLeft: "3.5rem" }}
+              className="w-full rounded-full border border-transparent bg-transparent py-3.5 pr-12 text-[16px] text-ink-900 outline-none transition placeholder:text-[14.5px] placeholder:text-ink-400 focus:border-skysoft-300 focus:bg-white/85 sm:placeholder:text-[15.5px]"
+              style={{ paddingLeft: "3.65rem" }}
             />
             {query && (
               <button
                 type="button"
                 onClick={() => onQueryChange("")}
                 aria-label="검색어 지우기"
-                className="absolute right-2.5 inline-flex h-8 w-8 items-center justify-center rounded-full text-ink-400 transition hover:bg-cream-200/70 hover:text-ink-800"
+                className="absolute right-3 inline-flex h-8 w-8 items-center justify-center rounded-full text-ink-400 transition hover:bg-cream-200/70 hover:text-ink-800"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -159,7 +159,7 @@ export default function SearchHero({
                 className={`rounded-full border px-3 py-1 text-xs font-semibold transition duration-150 hover:-translate-y-0.5 ${
                   isActive
                     ? "felt-pill-active border-skysoft-600 bg-skysoft-600 text-cream-50"
-                    : "felt-pill-idle border-cream-300/90 bg-cream-50/95 text-ink-700 hover:border-skysoft-300 hover:bg-cream-200/70"
+                    : "felt-pill-idle border-[#CCB69A] bg-[#EFE3D1] text-ink-800 hover:border-skysoft-400 hover:bg-[#E5D3B8]"
                 }`}
               >
                 #{kw}
