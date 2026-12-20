@@ -197,7 +197,7 @@ export default function AppInstallPrompt() {
                   <p className="truncate text-[11.5px] font-medium text-[#7A5C43]">
                     {isOneTap
                       ? "터치 한 번으로 홈 화면에 바로 설치"
-                      : "무료 · 5초 만에 홈 화면 아이콘 추가"}
+                      : "무료 · 홈 화면에 아이콘 추가"}
                   </p>
                 </>
               )}
@@ -256,7 +256,7 @@ export default function AppInstallPrompt() {
                     아가페신학 앱 설치 안내
                   </h3>
                   <p className="text-xs font-medium text-[#7A5C43]">
-                    완전 무료 · 5초면 홈 화면에 아이콘이 생겨요
+                    완전 무료 · 홈 화면에 아이콘이 생겨요
                   </p>
                 </div>
               </div>
