@@ -151,19 +151,19 @@ export default function QaAccordionCard({
               </div>
             </div>
 
-            {/* Optional church history sub-quote */}
+            {/* Reformed & Evangelical theological corroboration quote */}
             {item.subQuote && (
-              <blockquote className="mt-5 rounded-2xl border border-cream-300/80 border-l-4 border-l-skysoft-400 bg-cream-100/90 px-4 py-3.5">
-                <div className="mb-1 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wide text-skysoft-700">
+              <blockquote className="mt-5 rounded-2xl border border-cream-300/90 border-l-4 border-l-[#7D5636] bg-cream-100/95 px-4 py-3.5">
+                <div className="mb-1.5 inline-flex items-center gap-1.5 text-[11px] font-bold tracking-wide text-[#5F3F26]">
                   <Quote className="h-3 w-3" />
-                  교회사 보조 인용
+                  개혁주의·복음주의 신학 확증 인용
                 </div>
-                <p className="font-serif text-sm italic leading-relaxed text-ink-800">
+                <p className="font-serif text-[13.5px] leading-relaxed text-ink-800 sm:text-sm">
                   “{item.subQuote.text}”
                 </p>
-                <footer className="mt-1.5 text-xs text-ink-500">
-                  — {item.subQuote.author}
-                  {item.subQuote.note ? ` · ${item.subQuote.note}` : ""}
+                <footer className="mt-2 text-xs font-medium text-ink-500">
+                  — <strong className="font-semibold text-ink-800">{item.subQuote.author}</strong>
+                  {item.subQuote.note ? `, ${item.subQuote.note}` : ""}
                 </footer>
               </blockquote>
             )}
