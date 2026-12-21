@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-22T07:30:30+09:00"
+    "lastUpdated": "2026-12-22T08:27:41+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4735,6 +4735,16 @@
       "processedAt": "2026-12-22T07:30:30+09:00",
       "qaIds": [
         "theo-088"
+      ]
+    },
+    "youtube:VNxQSwQ7lQE": {
+      "type": "youtube",
+      "title": "대림절 묵상 제24일 | 미움 뒤에 숨은 진짜 뿌리가 있습니다",
+      "url": "https://www.youtube.com/watch?v=VNxQSwQ7lQE",
+      "publishedAt": "2026-12-22",
+      "processedAt": "2026-12-22T08:27:41+09:00",
+      "qaIds": [
+        "theo-089"
       ]
     }
   }
