@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-21T05:35:24+09:00"
+    "lastUpdated": "2026-12-22T07:30:30+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4715,6 +4715,26 @@
       "qaIds": [
         "anth-074",
         "pneu-049"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224525975893": {
+      "type": "blog",
+      "title": "내 안의 미디안을 제거하라! (민수기 31:1-24)",
+      "url": "https://blog.naver.com/gomtinghouse/224525975893",
+      "publishedAt": "2026-12-22",
+      "processedAt": "2026-12-22T07:30:30+09:00",
+      "qaIds": [
+        "sot-137"
+      ]
+    },
+    "youtube:yprH5lDEk7o": {
+      "type": "youtube",
+      "title": "사탄이 절대 뚫지 못하는 하나님의 사랑 방화벽 (마태복음 9장 1-17절) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=yprH5lDEk7o",
+      "publishedAt": "2026-12-22",
+      "processedAt": "2026-12-22T07:30:30+09:00",
+      "qaIds": [
+        "theo-088"
       ]
     }
   }
