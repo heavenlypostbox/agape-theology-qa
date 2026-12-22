@@ -20,7 +20,7 @@
     ],
     "sourcePolicyNote": "모든 답변 본문은 2026년 이후 하늘우체통TV 유튜브 대본 및 네이버 블로그(gomtinghouse) 원문을 근거로 작성·지속 업데이트되며, 하단에는 개혁주의·복음주의 신학자 및 목회자의 확증 인용을 함께 표기합니다.",
     "lastUpdated": "2026-12-23",
-    "lastSyncedAt": "2026-12-23T05:33:46+09:00",
+    "lastSyncedAt": "2026-12-23T07:30:35+09:00",
     "newBadgeDays": 7
   },
   "categories": [
@@ -82,6 +82,89 @@
     }
   ],
   "items": [
+    {
+      "id": "esc-030",
+      "categoryId": "eschatology",
+      "category": "종말론",
+      "question": "재림의 날과 시기를 아들도 모른다는 말씀의 진짜 의미는 무엇인가요?",
+      "summary": "전지전능하신 예수님께서 그날을 모르실 리가 없기에, 마지막 재림의 날이 너무나 슬픈 날이기에 오직 아버지만 아시기로 하신 애타는 아버지의 마음을 담고 있습니다.",
+      "answerParagraphs": [
+        "재림의 날을 아들도 모른다는 말씀은 예수님이 능력이 부족해서가 아닙니다. 그날이 너무나 슬픈 날이기에, 오직 아버지만 그 아픔을 홀로 품으시기로 하신 하나님의 애타는 사랑과 합의의 표현으로 다가옵니다.",
+        "따라서 우리는 날짜를 계산하며 두려움 속에 긴장할 필요가 없습니다. 대신 남은 생애 동안 오직 하나님의 사랑을 누리고 나누는 일에 온 마음을 쏟아야 합니다."
+      ],
+      "scriptures": [
+        "마태복음 24:36"
+      ],
+      "keywords": [
+        "대림절묵상",
+        "재림의날",
+        "아버지의마음",
+        "종말론"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "대림절 묵상 제25일 | 너무나 슬픈 날이기에 아버지만 아시기로 하셨다!",
+          "url": "https://www.youtube.com/watch?v=OH1oL-T-WK0",
+          "videoId": "OH1oL-T-WK0"
+        }
+      ],
+      "sourceTitle": "대림절 묵상 제25일 | 너무나 슬픈 날이기에 아버지만 아시기로 하셨다!",
+      "sourceUrl": "https://www.youtube.com/watch?v=OH1oL-T-WK0",
+      "publishedAt": "2026-12-23",
+      "addedAt": "2026-12-23T07:30:35+09:00",
+      "updatedAt": "2026-12-23",
+      "needsReview": false,
+      "subQuote": {
+        "text": "하나님은 우리의 연약함과 슬픔을 아시며, 그분의 심판과 종말의 경륜 속에서도 아버지의 무조건적인 사랑과 긍휼이 중심을 이룬다.",
+        "author": "헤르만 바빙크 (Herman Bavinck)",
+        "note": "『개혁주의 교의학』"
+      }
+    },
+    {
+      "id": "pneu-050",
+      "categoryId": "pneumatology",
+      "category": "성령론",
+      "question": "조건 없는 아가페 사랑 안에서 살아간다는 것은 어떤 의미인가요?",
+      "summary": "조건적 세상에서 자기를 입증하던 세월을 지나, 있는 모습 그대로 나를 품으시는 조건 없는 사랑 안에 머물며 성령과 동행하는 것입니다.",
+      "answerParagraphs": [
+        "우리는 24시간 성령님과 연결되어 동행하는 창조 본연의 목적을 회복해야 합니다.",
+        "조건적 세상에서 끊임없이 자기를 입증하려 애쓰던 세월을 지나, 있는 모습 그대로 나를 품으시는 조건 없는 아가페 사랑 안에 머무는 것이 중요합니다. 오늘 하루도 그 사랑에 강권되어 만나는 이들에게 사랑을 흘려보내는 강하고 깨끗하고 넓은 통로로 살아가야 합니다."
+      ],
+      "scriptures": [
+        "로마서 5:5",
+        "요한일서 4:16"
+      ],
+      "keywords": [
+        "아가페사랑",
+        "성령동행",
+        "새사람",
+        "조건없는용납"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "대림절 묵상 제25일 | 너무나 슬픈 날이기에 아버지만 아시기로 하셨다!",
+          "url": "https://www.youtube.com/watch?v=OH1oL-T-WK0",
+          "videoId": "OH1oL-T-WK0"
+        }
+      ],
+      "sourceTitle": "대림절 묵상 제25일 | 너무나 슬픈 날이기에 아버지만 아시기로 하셨다!",
+      "sourceUrl": "https://www.youtube.com/watch?v=OH1oL-T-WK0",
+      "publishedAt": "2026-12-23",
+      "addedAt": "2026-12-23T07:30:35+09:00",
+      "updatedAt": "2026-12-23",
+      "needsReview": false,
+      "subQuote": {
+        "text": "복음은 우리가 하나님의 조건 없는 사랑과 은혜 안에 이미 완전히 품혀 있다는 사실을 발견할 때 비로소 우리의 삶을 변화시킨다.",
+        "author": "J. I. 패커 (J. I. Packer)",
+        "note": "『하나님을 아는 지식』"
+      }
+    },
     {
       "id": "sot-138",
       "categoryId": "soteriology",
