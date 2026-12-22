@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-23T07:30:35+09:00"
+    "lastUpdated": "2026-12-23T08:27:02+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -4777,6 +4777,26 @@
       "qaIds": [
         "esc-030",
         "pneu-050"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224527436136": {
+      "type": "blog",
+      "title": "예수님이 당신에게 보내신 영상편지 | 성탄감동영상",
+      "url": "https://blog.naver.com/gomtinghouse/224527436136",
+      "publishedAt": "2026-12-23",
+      "processedAt": "2026-12-23T08:27:02+09:00",
+      "qaIds": [
+        "chr-065"
+      ]
+    },
+    "youtube:-RQabeUgVCU": {
+      "type": "youtube",
+      "title": "예수님이 당신에게 보내신 영상편지 | 성탄절 감동영상",
+      "url": "https://www.youtube.com/watch?v=-RQabeUgVCU",
+      "publishedAt": "2026-12-23",
+      "processedAt": "2026-12-23T08:27:02+09:00",
+      "qaIds": [
+        "chr-066"
       ]
     }
   }
