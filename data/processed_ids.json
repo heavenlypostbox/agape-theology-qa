@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-24T06:29:24+09:00"
+    "lastUpdated": "2026-12-24T07:30:37+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6099,6 +6099,16 @@
       "qaIds": [
         "theo-091",
         "sot-140"
+      ]
+    },
+    "youtube:Dqh7GvHNt8M": {
+      "type": "youtube",
+      "title": "신랑 되신 주님과 눈 맞추는 신부의 사랑 (요한계시록 19:6-10) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=Dqh7GvHNt8M",
+      "publishedAt": "2026-12-24",
+      "processedAt": "2026-12-24T07:30:37+09:00",
+      "qaIds": [
+        "esc-031"
       ]
     }
   }
