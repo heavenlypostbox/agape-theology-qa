@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-24T04:40:12+09:00"
+    "lastUpdated": "2026-12-24T06:29:24+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6088,6 +6088,17 @@
       "qaIds": [
         "pro-044",
         "sot-139"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224528779005": {
+      "type": "blog",
+      "title": "모든 성향의 사람들을 다 품으시는 하나님 (민수32:1–27)",
+      "url": "https://blog.naver.com/gomtinghouse/224528779005",
+      "publishedAt": "2026-12-24",
+      "processedAt": "2026-12-24T06:29:24+09:00",
+      "qaIds": [
+        "theo-091",
+        "sot-140"
       ]
     }
   }
