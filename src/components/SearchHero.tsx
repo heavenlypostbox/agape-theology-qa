@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Search, X } from "lucide-react";
+import { Mail, RefreshCw, Search, X } from "lucide-react";
 
 interface SearchHeroProps {
   title: string;
@@ -14,6 +14,7 @@ interface SearchHeroProps {
   onQueryChange: (value: string) => void;
   suggestedKeywords: string[];
   onKeywordClick: (keyword: string) => void;
+  onRefreshKeywords?: () => void;
 }
 
 export default function SearchHero({
@@ -24,6 +25,7 @@ export default function SearchHero({
   onQueryChange,
   suggestedKeywords,
   onKeywordClick,
+  onRefreshKeywords,
 }: SearchHeroProps) {
   return (
     <header className="relative pb-6 sm:pb-8">
@@ -128,8 +130,19 @@ export default function SearchHero({
 
         {/* Fabric-tag suggested keyword chips */}
         <div className="mt-4 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
-          <span className="mr-1 text-xs font-medium text-ink-500">
+          <span className="inline-flex items-center gap-1 text-xs font-medium text-ink-500">
             추천 키워드
+            {onRefreshKeywords && (
+              <button
+                type="button"
+                onClick={onRefreshKeywords}
+                aria-label="다른 추천 키워드 보기"
+                title="다른 추천 키워드 보기"
+                className="inline-flex h-5 w-5 items-center justify-center rounded-full border border-[#CCB69A] bg-[#EFE3D1] text-[#6B4A2D] transition hover:rotate-90 hover:bg-[#E5D3B8] hover:text-[#3B2616]"
+              >
+                <RefreshCw className="h-2.5 w-2.5" />
+              </button>
+            )}
           </span>
           {suggestedKeywords.map((kw) => {
             const isActive = query.trim().toLowerCase() === kw.toLowerCase();

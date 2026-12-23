@@ -16,6 +16,32 @@ interface AgapeQaExplorerProps {
 
 const SAVED_QUESTIONS_KEY = "agape-qa-unrecorded-questions-v1";
 
+const THEOLOGIAN_SPOTLIGHT = [
+  "찰스 스펄전",
+  "존 칼빈",
+  "C.S. 루이스",
+  "팀 켈러",
+  "디트리히 본회퍼",
+  "아우구스티누스",
+  "헤르만 바빙크",
+  "마르틴 루터",
+  "조나단 에드워즈",
+  "J.I. 패커",
+  "존 스토트",
+  "존 파이퍼",
+  "데인 오틀런드",
+  "유진 피터슨",
+];
+
+function shufflePick<T>(list: T[], count: number): T[] {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, count);
+}
+
 function formatSyncDateKst(isoString: string): string {
   const date = new Date(isoString);
   if (Number.isNaN(date.getTime())) return isoString;
@@ -55,6 +81,40 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
   const [openIds, setOpenIds] = useState<Record<string, boolean>>({});
   const [visibleCount, setVisibleCount] = useState(24);
   const [savedQuestions, setSavedQuestions] = useState<string[]>([]);
+  const [rotatingKeywords, setRotatingKeywords] = useState<string[]>(
+    archive.meta.suggestedKeywords.slice(0, 10)
+  );
+
+  // Build dynamic topic keyword pool from archive frequency + curated base keywords
+  const topicKeywordPool = useMemo(() => {
+    const freq = new Map<string, number>();
+    for (const item of archive.items) {
+      for (const rawKw of item.keywords) {
+        const kw = rawKw.trim();
+        // Keep clean conceptual Korean tags (2-8 chars, no digits/chapters)
+        if (kw.length < 2 || kw.length > 8 || /\d/.test(kw)) continue;
+        freq.set(kw, (freq.get(kw) ?? 0) + 1);
+      }
+    }
+    const topFromArchive = Array.from(freq.entries())
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 48)
+      .map(([kw]) => kw);
+    return Array.from(
+      new Set([...archive.meta.suggestedKeywords, ...topFromArchive])
+    );
+  }, [archive.items, archive.meta.suggestedKeywords]);
+
+  const rotateSuggestedKeywords = () => {
+    const topics = shufflePick(topicKeywordPool, 8);
+    const scholars = shufflePick(THEOLOGIAN_SPOTLIGHT, 2);
+    setRotatingKeywords([...topics, ...scholars]);
+  };
+
+  useEffect(() => {
+    rotateSuggestedKeywords();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [topicKeywordPool]);
 
   useEffect(() => {
     try {
@@ -195,8 +255,9 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
         newCount={newItemIds.size}
         query={query}
         onQueryChange={setQuery}
-        suggestedKeywords={archive.meta.suggestedKeywords}
+        suggestedKeywords={rotatingKeywords}
         onKeywordClick={handleKeywordClick}
+        onRefreshKeywords={rotateSuggestedKeywords}
       />
 
       <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
