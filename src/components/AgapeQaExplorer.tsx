@@ -395,7 +395,7 @@ export default function AgapeQaExplorer({ archive }: AgapeQaExplorerProps) {
           <AppInstallPrompt />
           <p>{archive.meta.sourcePolicyNote}</p>
           <p className="mt-2 text-ink-400">
-            © {copyrightYears} {archive.meta.channelName} · 아가페 조직신학 아카이브
+            © {archive.meta.channelName} · 아가페 조직신학 아카이브
           </p>
         </div>
       </footer>
