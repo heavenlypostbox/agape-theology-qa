@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-23T08:27:02+09:00"
+    "lastUpdated": "2026-12-24T04:40:12+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6078,6 +6078,17 @@
       "title": "[은혜칼럼] 선교와 사역이라는 것...",
       "publishedAt": "2023-01-05",
       "processedAt": "2026-12-24T00:55:00+09:00"
+    },
+    "youtube:MnwkzENP4zs": {
+      "type": "youtube",
+      "title": "사탄의 정죄를 소망으로 바꾸는 치트키 (마태복음 10:1-23) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=MnwkzENP4zs",
+      "publishedAt": "2026-12-24",
+      "processedAt": "2026-12-24T04:40:12+09:00",
+      "qaIds": [
+        "pro-044",
+        "sot-139"
+      ]
     }
   }
 }
