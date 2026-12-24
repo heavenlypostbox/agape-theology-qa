@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-24T07:30:37+09:00"
+    "lastUpdated": "2026-12-25T04:37:27+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6109,6 +6109,16 @@
       "processedAt": "2026-12-24T07:30:37+09:00",
       "qaIds": [
         "esc-031"
+      ]
+    },
+    "youtube:ATrJ_n1HTeY": {
+      "type": "youtube",
+      "title": "콩알만 한 새가슴도 품으시는 세밀한 사랑 (마태복음 10:29-31) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=ATrJ_n1HTeY",
+      "publishedAt": "2026-12-25",
+      "processedAt": "2026-12-25T04:37:27+09:00",
+      "qaIds": [
+        "theo-092"
       ]
     }
   }
