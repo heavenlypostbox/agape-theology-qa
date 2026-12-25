@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-25T09:38:16+09:00"
+    "lastUpdated": "2026-12-26T06:28:28+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6140,6 +6140,16 @@
       "processedAt": "2026-12-25T09:38:16+09:00",
       "qaIds": [
         "esc-032"
+      ]
+    },
+    "youtube:eTqzrxrzHLY": {
+      "type": "youtube",
+      "title": "우주에서 가장 높은 신분 - 새로운 피조물 (마태복음11:1-19) | 하나님의 러브레터",
+      "url": "https://www.youtube.com/watch?v=eTqzrxrzHLY",
+      "publishedAt": "2026-12-26",
+      "processedAt": "2026-12-26T06:28:28+09:00",
+      "qaIds": [
+        "anth-076"
       ]
     }
   }
