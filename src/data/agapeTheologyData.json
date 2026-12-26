@@ -20,7 +20,7 @@
     ],
     "sourcePolicyNote": "모든 답변 본문은 하늘우체통TV 유튜브 대본 및 네이버 블로그(gomtinghouse) 원문을 근거로 작성·지속 업데이트되며, 하단에는 개혁주의·복음주의 신학자 및 목회자의 함께 읽는 신학노트를 표기합니다.",
     "lastUpdated": "2026-12-26",
-    "lastSyncedAt": "2026-12-26T08:27:00+09:00",
+    "lastSyncedAt": "2026-12-26T17:34:27+09:00",
     "newBadgeDays": 7
   },
   "categories": [
@@ -82,6 +82,89 @@
     }
   ],
   "items": [
+    {
+      "id": "esc-033",
+      "categoryId": "eschatology",
+      "category": "종말론",
+      "question": "에덴이 무너졌을 때 하나님은 무엇을 잃지 않으셨으며, 대림절이 보여주는 궁극적인 회복은 무엇인가요?",
+      "summary": "하나님은 사탄의 공격 속에서도 사랑으로 택하신 백성을 단 하나도 잃지 않으셨으며, 새 예루살렘에서 삼위 하나님과 연합된 새 피조물로 영원한 참빛을 누리게 하십니다.",
+      "answerParagraphs": [
+        "사탄의 공격으로 시작된 상실의 자리에서, 대림절의 마지막 장은 오래 참으신 하나님의 아가페 사랑이 거둔 궁극적인 승리를 보여줍니다.",
+        "하나님은 우리를 삼위 하나님과 연합된 새 피조물로 빚어 주시고, 죄의 가능성조차 없는 영원한 참빛의 나라에서 만유를 새롭게 하셨습니다."
+      ],
+      "scriptures": [
+        "요한계시록 22:1-7",
+        "요한계시록 22:20-21"
+      ],
+      "keywords": [
+        "대림절묵상",
+        "에덴의회복",
+        "새예루살렘",
+        "삼위하나님연합"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "대림절 묵상 제28일 | 사탄이 망가뜨린 에덴, 하나님은 단 하나도 잃지 않으셨습니다",
+          "url": "https://www.youtube.com/watch?v=FLGGXSa2W4E",
+          "videoId": "FLGGXSa2W4E"
+        }
+      ],
+      "sourceTitle": "대림절 묵상 제28일 | 사탄이 망가뜨린 에덴, 하나님은 단 하나도 잃지 않으셨습니다",
+      "sourceUrl": "https://www.youtube.com/watch?v=FLGGXSa2W4E",
+      "publishedAt": "2026-12-26",
+      "addedAt": "2026-12-26T17:34:27+09:00",
+      "updatedAt": "2026-12-26",
+      "needsReview": false,
+      "subQuote": {
+        "text": "하나님께서는 그의 영원한 작정 가운데 창세 전에 그리스도 안에서 우리를 택하사, 역사 속의 타락과 부패에도 불구하고 그의 구속 경륜을 한 치의 오차도 없이 완성하십니다.",
+        "author": "존 칼빈 (John Calvin)",
+        "note": "『기독교 강요』 3권"
+      }
+    },
+    {
+      "id": "ecc-048",
+      "categoryId": "ecclesiology",
+      "category": "교회론",
+      "question": "성경의 마지막을 장식하는 신랑과 신부의 고백은 오늘날 우리에게 어떤 친밀함을 가르쳐 주나요?",
+      "summary": "성경은 다시 오실 신랑 예수님과 아가페 사랑으로 화답하는 신부의 고백으로 마무리되며, 마지막 때 우리가 힘쓸 단 한 가지는 주님과의 친밀한 동행입니다.",
+      "answerParagraphs": [
+        "성경은 “내가 진실로 속히 오리라” 하시는 신랑 주님의 약속과, “아멘 주 예수여 오시옵소서”로 화답하는 신부의 고백으로 아름답게 마무리됩니다.",
+        "마지막 때에 우리가 힘써야 할 단 한 가지는 두려움이나 율법적 행위가 아니라, 신랑 되신 주님과의 온전하고 친밀한 동행입니다."
+      ],
+      "scriptures": [
+        "요한계시록 22:20"
+      ],
+      "keywords": [
+        "신랑과신부",
+        "주님과의동행",
+        "아가페사랑",
+        "새언약"
+      ],
+      "sources": [
+        {
+          "type": "youtube",
+          "year": 2026,
+          "series": "하늘우체통TV",
+          "title": "대림절 묵상 제28일 | 사탄이 망가뜨린 에덴, 하나님은 단 하나도 잃지 않으셨습니다",
+          "url": "https://www.youtube.com/watch?v=FLGGXSa2W4E",
+          "videoId": "FLGGXSa2W4E"
+        }
+      ],
+      "sourceTitle": "대림절 묵상 제28일 | 사탄이 망가뜨린 에덴, 하나님은 단 하나도 잃지 않으셨습니다",
+      "sourceUrl": "https://www.youtube.com/watch?v=FLGGXSa2W4E",
+      "publishedAt": "2026-12-26",
+      "addedAt": "2026-12-26T17:34:27+09:00",
+      "updatedAt": "2026-12-26",
+      "needsReview": false,
+      "subQuote": {
+        "text": "그리스도와 성도의 연합은 모든 영적 축복의 근원이며, 신랑 되신 주님은 교회를 향한 끊임없는 사랑으로 마침내 그를 영광스러운 모습으로 맞이하십니다.",
+        "author": "존 오웬 (John Owen)",
+        "note": "『그리스도의 영광』"
+      }
+    },
     {
       "id": "pneu-051",
       "categoryId": "pneumatology",
