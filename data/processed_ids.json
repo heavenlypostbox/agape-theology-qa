@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-28T04:29:56+09:00"
+    "lastUpdated": "2026-12-29T06:30:19+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6189,6 +6189,16 @@
       "processedAt": "2026-12-28T04:29:56+09:00",
       "qaIds": [
         "chr-068"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224534758617": {
+      "type": "blog",
+      "title": "혈통에 매이지 않는 아가페 (민34장)",
+      "url": "https://blog.naver.com/gomtinghouse/224534758617",
+      "publishedAt": "2026-12-29",
+      "processedAt": "2026-12-29T06:30:19+09:00",
+      "qaIds": [
+        "sot-141"
       ]
     }
   }
