@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "이미 Q&A로 처리 완료된 유튜브 영상 및 네이버 블로그 글 ID/URL 목록 (중복 방지용)",
-    "lastUpdated": "2026-12-29T06:30:19+09:00"
+    "lastUpdated": "2026-12-30T05:35:24+09:00"
   },
   "items": {
     "youtube:GukhfIrY3rU": {
@@ -6199,6 +6199,16 @@
       "processedAt": "2026-12-29T06:30:19+09:00",
       "qaIds": [
         "sot-141"
+      ]
+    },
+    "blog:https://blog.naver.com/gomtinghouse/224536130540": {
+      "type": "blog",
+      "title": "도피성의 딜레마를 해결한 사랑의 십자가 (민35장)",
+      "url": "https://blog.naver.com/gomtinghouse/224536130540",
+      "publishedAt": "2026-12-30",
+      "processedAt": "2026-12-30T05:35:24+09:00",
+      "qaIds": [
+        "chr-069"
       ]
     }
   }
